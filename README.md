@@ -165,7 +165,10 @@ sed -i "/==== AUTO adblock/,/==== end AUTO adblock ====/d" /etc/dnsmasq.conf
 
 # 订阅源（每日 08:00 自动更新）
 
-仓库同时提供四个格式的广告域名订阅文件，每天 08:00 从路由器拉取最新规则后自动更新。
+仓库同时提供四个格式的广告域名订阅文件，**每天 08:00 由路由器自动生成并推送**。
+
+更新链路完全在路由器上完成（`/etc/adblock-auto/push-subscription.sh` + 路由器 cron），
+不依赖任何外部机器：读 `/etc/dnsmasq.conf` 的 `local=/` 规则 → 生成 4 种格式 → 走 GitHub Contents API 推送。
 
 | 文件 | 格式 | 适用 |
 |---|---|---|
@@ -182,6 +185,20 @@ https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription
 https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/dnsmasq.conf
 https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/domains.txt
 ```
+
+### 备用镜像（中国大陆 `raw.githubusercontent.com` 常被重置）
+
+jsDelivr：
+
+```
+https://cdn.jsdelivr.net/gh/Litre-WU/adblock-router-scan@main/subscription/adblock.txt
+https://cdn.jsdelivr.net/gh/Litre-WU/adblock-router-scan@main/subscription/dnsmasq.conf
+```
+
+其他常用加速前缀（自行替换）：`ghproxy.net/https://raw.githubusercontent.com/...`
+
+> 实测本机网络对 `raw.githubusercontent.com` 和 `cdn.jsdelivr.net` 均返回
+> `Connection reset by peer`，如果订阅不上，先确认这两个域名的连通性。
 
 ## 用法
 
