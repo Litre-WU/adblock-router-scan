@@ -160,3 +160,66 @@ sed -i "/==== AUTO adblock/,/==== end AUTO adblock ====/d" /etc/dnsmasq.conf
 | DOUYIN | 抖音短剧 | 7 |
 
 自动发现的域名写入第 8 个段 `AUTO`，与手工段互不干扰。
+
+---
+
+# 订阅源（每日 08:00 自动更新）
+
+仓库同时提供四个格式的广告域名订阅文件，每天 08:00 从路由器拉取最新规则后自动更新。
+
+| 文件 | 格式 | 适用 |
+|---|---|---|
+| `subscription/adblock.txt` | `\|\|domain^` | AdGuard Home / uBlock Origin / AdGuard |
+| `subscription/hosts.txt` | `0.0.0.0 domain` | hosts 文件 / Pi-hole |
+| `subscription/dnsmasq.conf` | `local=/domain/` | OpenWrt dnsmasq |
+| `subscription/domains.txt` | 纯域名列表 | 自定义脚本处理 |
+
+## 订阅地址
+
+```
+https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/adblock.txt
+https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/hosts.txt
+https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/dnsmasq.conf
+https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/domains.txt
+```
+
+## 用法
+
+### AdGuard Home
+过滤器 → DNS 黑名单 → 添加 URL：
+```
+https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/adblock.txt
+```
+
+### OpenWrt dnsmasq
+```sh
+curl -sL https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/dnsmasq.conf \
+  >> /etc/dnsmasq.conf
+/etc/init.d/dnsmasq restart
+```
+
+### hosts
+```sh
+curl -sL https://raw.githubusercontent.com/Litre-WU/adblock-router-scan/main/subscription/hosts.txt \
+  | grep -v '^#' >> /etc/hosts
+```
+
+## 覆盖范围
+
+当前 90 条，来源是逐 App 逆向分析 + 路由器抓包定位：
+
+| App | 条数 | 广告来源 |
+|---|---|---|
+| 萤石云视频 | 58 | 阿里妈妈 / UBIX / Limo / 美数 / 穿山甲 / 优量汇 / 自研 adbid |
+| 咪咕视频 | 9 | 自研 `gg*` 系列 |
+| 抖音短剧 | 7 | 动态轮换 CDN（**DNS 拦截效果有限**） |
+| 番茄小说 | 6 | 穿山甲 + 字节监控 |
+| 高德地图 | 6 | 阿里妈妈 AOS（仅开屏） |
+| 央视频 | 2 | CMG ADX（**需注意 HTTPDNS 绕过**） |
+| 酷安 | 2 | 京东联盟 + 穿山甲渠道 |
+
+## 已知拦不住的场景
+
+- **HTTPDNS 绕过**：抖音、央视频、咪咕内置 HTTPDNS，按 IP 直连，本地 DNS 拦不到
+- **动态轮换域名**：抖音短剧广告 CDN 每次请求换域名
+- **广告即内容**：小米商城的"广告"就是商品本身，与业务同源
