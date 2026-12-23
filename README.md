@@ -1,0 +1,162 @@
+# 路由器广告域名自动发现与拦截
+
+每 10 分钟扫描路由器 DNS 查询日志，自动识别广告域名并追加到 dnsmasq 拦截规则。
+运行时段：**每天 06:00–22:00**（夜间不跑，省电省日志）。
+
+## 一、部署位置（网关 192.168.1.1）
+
+| 文件 | 作用 |
+|---|---|
+| `/etc/adblock-auto/scan.sh` | 主脚本（采集 + 分析 + 生效） |
+| `/etc/adblock-auto/whitelist.txt` | 业务白名单（永不拦截） |
+| `/etc/adblock-auto/domains-seen.txt` | 累计见过的域名（自动维护） |
+| `/etc/adblock-auto/auto-adblock.list` | 自动拦截清单（带时间戳分组） |
+| `/etc/adblock-auto/log/YYYYMMDD.log` | 每次运行的报告 |
+| `/etc/dnsmasq.conf` | 生成的 `==== AUTO adblock ====` 段 |
+
+cron（`/etc/crontabs/root`）：
+
+```
+*/10 6-21 * * * /bin/sh /etc/adblock-auto/scan.sh >/dev/null 2>&1
+0 22 * * *      /bin/sh /etc/adblock-auto/scan.sh >/dev/null 2>&1
+```
+
+覆盖 06:00–21:50 每 10 分钟 + 22:00 一次。
+
+## 二、工作流程
+
+```
+logread (dnsmasq query[A])
+   ↓  提取域名，去重
+domains-seen.txt（累计，上限 2 万条）
+   ↓  排除白名单（整域名+子域）
+   ↓  排除已拦（含 adblock-fast 16 万条 + 我们已有的 6 段规则）
+   ↓  命中广告特征
+auto-adblock.list
+   ↓  重建 dnsmasq 段 + 重启
+生效
+```
+
+## 三、识别规则（两档，都很保守）
+
+### 1. 已知广告联盟 / 自研平台（精确词）
+
+```
+穿山甲      pglstatp-toutiao / pangolin-sdk-toutiao / gromore.pangolin
+优量汇      gdt.qq.com / gdtimg.com / mqqad.
+快手        kwad / adkwai / ad.kuaishou
+百度        mobads / union.baidu / cpro.baidustatic
+TopOn       anythink
+其他联盟    sigmob / mbridge / mintegral / applovin / ironsource / vungle
+            chartboost / inmobi / adcolony / doubleclick / googlesyndication
+            adnxs / admaster / mmstat.com / tanx.com / alimama
+自研平台    cmgadx（央视频）/ uczzd（萤石素材）/ ad-material.ys7
+            statisticslinks / ubixioe / leadmoad / richmob / mentamob
+            yunxish / iggrowth / 58iclick / vlion.cn / advlion
+            ggadoffline / gginvasdk / ggstaticcache / ggx<数字>（咪咕）
+```
+
+### 2. 域名标签以广告词开头
+
+```
+(^|\.)ad. / ads. / ad1. / ads2.
+(^|\.)adx-* / adn-*
+(^|\.)adslot / adserver / advert / adservice / adpush / adcdn / adzone / adunit
+```
+
+**故意不匹配**（避免误伤）：
+`adobe` / `adsl` / `admin` / `advance` / `adguard`，以及 `log.` `mon.` `analytics.`
+`tracking.` `beacon.` 这类高频业务词——它们要么是业务，要么需要人工判断。
+
+## 四、白名单（永不拦截）
+
+`/etc/adblock-auto/whitelist.txt`，匹配规则为 `(^|\.)域名$`，即整域名和所有子域都跳过。
+
+已收录 80+ 个业务域名，覆盖：萤石 `ys7.com`、咪咕 `miguvideo.com/migu.cn`、
+酷安 `coolapk.com`、央视频 `yangshipin.cn/cctv.cn`、小米 `mi.com/xiaomi.com`、
+高德 `amap.com`、京东 `jd.com`、字节 `amemv.com/snssdk.com/douyinvod.com/bytetos.com`、
+腾讯 `qq.com/myqcloud.com`、阿里 `alicdn.com/alibaba.com/aliyun.com/alipay.com`、
+以及 Apple / Google / 系统基础服务。
+
+**新增业务域名**：直接往白名单文件追加一行域名即可，下次运行生效。
+
+## 五、常用操作
+
+```sh
+# 手动跑一次
+ssh root@192.168.1.1 'sh /etc/adblock-auto/scan.sh'
+
+# 只看会拦什么，不实际生效
+ssh root@192.168.1.1 'sh /etc/adblock-auto/scan.sh --dry-run'
+
+# 看今天的报告
+ssh root@192.168.1.1 'cat /etc/adblock-auto/log/$(date +%Y%m%d).log'
+
+# 看自动拦了哪些
+ssh root@192.168.1.1 'grep -v "^#" /etc/adblock-auto/auto-adblock.list'
+
+# 撤销某一条（先删清单，再重建段）
+ssh root@192.168.1.1 '
+sed -i "/^bad-domain.com$/d" /etc/adblock-auto/auto-adblock.list
+sh /etc/adblock-auto/scan.sh'
+
+# 整体关闭自动拦截
+ssh root@192.168.1.1 '
+crontab -l | grep -v adblock-auto | crontab -
+: > /etc/adblock-auto/auto-adblock.list
+sed -i "/==== AUTO adblock/,/==== end AUTO adblock ====/d" /etc/dnsmasq.conf
+/etc/init.d/dnsmasq restart'
+```
+
+## 六、安全设计
+
+| 机制 | 说明 |
+|---|---|
+| 白名单优先 | 白名单先过滤，宁可漏拦不误伤 |
+| 单次限流 | 每次最多新增 200 条（`MAX_ADD`） |
+| 备份回滚 | 写入前 `cp $BLOCK $BLOCK.bak`；dnsmasq 启动失败自动回滚 |
+| dry-run | `--dry-run` 全程只读 |
+| 分组留痕 | 每条都带 `# ---- YYYYMMDD-HHMM auto N ----` 时间戳，可定位来源 |
+| 不改基础列表 | 只写自己的 `AUTO` 段，不碰 adblock-fast 与之前 6 个手工段 |
+
+## 七、已知限制
+
+1. **HTTPDNS 绕过**：抖音、央视频、咪咕等 App 内置 HTTPDNS，本地 DNS 拦不到。
+   这类 App 的广告需要单独分析（参见各 App 的报告）。
+2. **域名轮换**：抖音短剧广告 CDN 域名服务端动态轮换，拦了会换新的。
+3. **随机域名**：广告 CDN 常用无意义域名（`x.kzgrbpzgr.com`、`qrstuvwxyzab.com`），
+   特征不明显，不在自动识别范围内——需要靠抓包人工发现。
+4. **日志窗口**：`log_size` 已调到 2048 KB（约 50 分钟），10 分钟采集间隔足够；
+   但如果路由器重启，`logread` 会清空，重启后第一轮采集的数据会偏少。
+5. **IPv6**：手机只有 ULA 地址无全局 IPv6，实际全走 IPv4，无需处理。
+
+## 八、运行示例
+
+```
+21:39:12 采集 窗口=52 新增=26 累计=57
+21:39:12 分析 候选=29 命中=1
+21:39:12 DRYRUN 未生效: adx9.tracker9.com
+```
+
+```
+21:43:53 分析 候选=39 命中=2
+21:43:59 生效 规则总数=92 新增=ads.tracker-x.com adx9.tracker9.com
+```
+
+单次运行约 14 秒（主要耗时在比对 adblock-fast 的 16 万条规则）。
+
+## 九、与手工规则的关系
+
+当前网关共 90 条手工规则，分布在 7 个段：
+
+| 段 | App | 条数 |
+|---|---|---|
+| FQ | 番茄小说 | 6 |
+| AMAP | 高德地图 | 6 |
+| EZVIZ | 萤石云视频 | 58 |
+| YSP | 央视频 | 2 |
+| MIGU | 咪咕视频 | 9 |
+| COOLAPK | 酷安 | 2 |
+| DOUYIN | 抖音短剧 | 7 |
+
+自动发现的域名写入第 8 个段 `AUTO`，与手工段互不干扰。
