@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16756
-# 更新: 2026-12-25 22:18 +08:00
+# 条目数: 16702
+# 更新: 2026-12-26 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 ||000c34b44b.1c3139f0ca.com^
@@ -95,6 +95,7 @@
 ||12b860b0f8.384b0a562f.com^
 ||12ecc9c6fe.7d7eab9082.com^
 ||13.notifysrv.com^
+||130.211.^
 ||130e7eb7f1.57626432d9.com^
 ||132f20410e.0ca389b6d3.com^
 ||13713e71f7.9490517299.com^
@@ -104,6 +105,8 @@
 ||13jhmpv.3yr8vql5go73y864.cyou^
 ||13tohng.h7fz84h7m2wmign5.cfd^
 ||141.98.82.232^
+||142.91.^
+||142.91.159.^
 ||142.91.159.107^
 ||142.91.159.127^
 ||142.91.159.136^
@@ -128,6 +131,7 @@
 ||14ef16fec4.47757e9455.com^
 ||152media.cloud^
 ||157.90.183.248^
+||158.247.208.^
 ||158.247.208.115^
 ||159e568323.7f777a77a6.com^
 ||15cl6r.nf9gb6cfg4f5wy5vo.cfd^
@@ -144,6 +148,7 @@
 ||1718ced2e5.9c6d95b6b3.com^
 ||172.255.103.118^
 ||172.255.103.171^
+||172.255.6.^
 ||172.255.6.135^
 ||172.255.6.137^
 ||172.255.6.139^
@@ -236,6 +241,7 @@
 ||1i1.badbunnytheelf.online^
 ||1irx.kor54ifwhyrug2.cyou^
 ||1jutu5nnx.com^
+||1jvq7rk6wqg2mzq6jnimmntmut.cfd^
 ||1k.fn3qzvrbvemon9bl4.cyou^
 ||1kjw7f3nrq36or3ml5ztihz8l9t86.rest^
 ||1l.ylvtmrlt6fe7hi5nh.cfd^
@@ -279,6 +285,7 @@
 ||2017.notifysrv.com^
 ||201c741203.c40e234db8.com^
 ||2025.notifysrv.com^
+||203.195.121.^
 ||203.195.121.0^
 ||203.195.121.1^
 ||203.195.121.103^
@@ -312,6 +319,7 @@
 ||2102013222.qrstuvwxyzab.com^
 ||212.117.186.252^
 ||2155m53q.tetmpeq9tpwtlqznpxn1v9.cyou^
+||216.21.13.^
 ||217019d79b.172769f118.com^
 ||21a48d0300.0359d12a54.com^
 ||225c.wrmuzkc7bbz4qo769u4tx7wehbf.cyou^
@@ -330,6 +338,7 @@
 ||23.109.170.241^
 ||23.109.170.255^
 ||23.109.170.60^
+||23.109.248.^
 ||23.109.248.125^
 ||23.109.248.129^
 ||23.109.248.130^
@@ -343,12 +352,14 @@
 ||23.109.248.229^
 ||23.109.248.247^
 ||23.109.248.29^
+||23.109.82.^
 ||23.109.82.104^
 ||23.109.82.119^
 ||23.109.82.173^
 ||23.109.82.222^
 ||23.109.82.44^
 ||23.109.82.74^
+||23.109.87.^
 ||23.109.87.101^
 ||23.109.87.118^
 ||23.109.87.123^
@@ -448,7 +459,6 @@
 ||2n5kjrq32x68w.kklnlohzmvhu2k.cyou^
 ||2ngo8b.83b983em3l53jkr91zrr1.cfd^
 ||2ohviww3kmrt.5trbrxnntnbhfl5o.cyou^
-||2p5nv4lhv9zo17xrr3io.cfd^
 ||2poxtu.2txogljzhxn496hiz1f7i7.cfd^
 ||2q4jkmpyygzc2.rc91gizcl1njbiw.cfd^
 ||2qgk3qi3p65.bjxoyrb4rouvtuiqk.cfd^
@@ -1512,7 +1522,6 @@
 ||5077248.notify6.com^
 ||5083da2b5a.38a6848c49.com^
 ||50c084a730.af9bb5da67.com^
-||50c10e5236.com^
 ||50e57be19a.b0ff04e647.com^
 ||50eaa1d8d4.2d86bbe43f.com^
 ||51.178.195.171^
@@ -1678,6 +1687,7 @@
 ||5uy9.3pnu24t5o9fqhuzyitwovw4.cyou^
 ||5v61.hb72kvmlnbjjxu3zogjbw52.cyou^
 ||5wvopk2ntxt93xem1nfqtkt.rest^
+||5wzgtq8dpk.com^
 ||6.jyhwlxpir7tevqxeuyh3vyfwptv2bjk.cfd^
 ||6003ed4af4.947e33602e.com^
 ||600fiber.net^
@@ -2035,6 +2045,7 @@
 ||8pb3lq.623lqc2kjm3kwwtn57.cfd^
 ||8qi3.fowebsiqa.shop^
 ||8t968n3q7.6lilx8mohgkbqegl.cfd^
+||8tfuvqyg24tinqu1eu5tib9fcenoh.cfd^
 ||8txvx9252.2lwu2vhipe7ok2rc.cyou^
 ||8urqj3m2wrx4cqkbo2lpp74q.cfd^
 ||8weufw47wkp.n13h8fbprhcj1e.cyou^
@@ -2159,7 +2170,6 @@
 ||9prmr.jyl3b2lgnggvfoeezg3glo5bi6r.cyou^
 ||9qmcggtqywx1krm.cfd^
 ||9qoc4257g.8m52zboktgjyie2flxz9zzj.cyou^
-||9tn1u2hrqh282b52e.cfd^
 ||9tpi9eh2.m5znw75xlt1kkrvh4ki1jw3j4.cyou^
 ||9wipvg96g6t7ljh.7woqerclqww6j678em.cfd^
 ||9wmy9.iqjh32nrfhguxpucqo4ro7hr9vyg.cyou^
@@ -2167,6 +2177,7 @@
 ||9xhj77p911i.ijlwmqp3iq6c7gcxpnrfy52.cyou^
 ||9xkm7mneyyyier7vr.x2ef1wfjk2xc9xp67.cyou^
 ||9yqewxlfgmzc7y.rest^
+||_sips._tcp.3323174.notifysrv.com^
 ||a.18ramp.com^
 ||a.6hd49jng.com^
 ||a.abolt.xyz^
@@ -2464,13 +2475,12 @@
 ||acdbc409c2.30c774812d.com^
 ||acedythereby.cfd^
 ||achiotetyphia.cyou^
-||ackqctehfdawf.space^
+||aclinicmangyan.cyou^
+||acolousjustify.rest^
 ||acquaintjokinglyscoring.com^
 ||acs.m.taobao.com^
 ||actinondistent.cyou^
-||acubwwkuozzzt.space^
 ||aculturerpa.info^
-||acutessima.com^
 ||acvraulxhsvkr.com^
 ||aczqghbgetaef.store^
 ||ad-api.mannixmarketing.com^
@@ -2527,7 +2537,6 @@
 ||adblockstream.com^
 ||adblockstrtape.link^
 ||adblockstrtech.link^
-||adbomvzulxz.in^
 ||adboost.it^
 ||adca.st^
 ||adcleanerpage.com^
@@ -2591,6 +2600,7 @@
 ||adn.porndig.com^
 ||ado.delfi.ee^
 ||ado.icorp.ro^
+||adorableplate.pro^
 ||adrepository.opoxv.com^
 ||ads-banner.s3.ap-south-1.amazonaws.com^
 ||ads-bid.leadmoad.com^
@@ -2712,7 +2722,6 @@
 ||aeonialblouses.rest^
 ||af3f6cf803.3a2ffd59df.com^
 ||af45486d80.d9567f4666.com^
-||afdntdndlpuop.online^
 ||affiliate-cdn.raptive.com^
 ||affiliate.k4.tinhte.vn^
 ||affiliate.klook.com^
@@ -2722,13 +2731,10 @@
 ||affsnetwork.com^
 ||affstreck.com^
 ||afppcvyfyjs.com^
-||afvjhautdzapm.website^
 ||ag.yekantv.com^
 ||agnatdovens.rest^
 ||agrariaserac.cfd^
-||agrestcamus.com^
 ||ah.pricegrabber.com^
-||aibguprauvfgu.online^
 ||aigneloa.com^
 ||aikhiwnpdff.com^
 ||aimging.com^
@@ -2757,6 +2763,7 @@
 ||algocashmaster.com^
 ||alibabatraffic.com^
 ||alichelwaik.com^
+||alignedflexura.rest^
 ||alimama.com^
 ||alio.lt^
 ||allanswiwet.click^
@@ -2766,6 +2773,7 @@
 ||alligator.crousille.ch^
 ||alligator.remotecyberwork.com^
 ||allnews.chestertelegraph.org^
+||allsportsflix.^
 ||allsportsflix.best^
 ||allsportsflix.xyz^
 ||alluutqafahky.space^
@@ -2789,7 +2797,6 @@
 ||amazonaws.com^
 ||ambiliarcarwin.com^
 ||amdcwiptibfy.in^
-||amebouslockian.rest^
 ||amentreested.com^
 ||amirprinkskineses.cyou^
 ||amkcuwli.in^
@@ -2798,7 +2805,7 @@
 ||amphibian.studionimbus.nl^
 ||amphibian.tboa.club^
 ||amplify.madison365.com^
-||amwhssjnienlc.site^
+||ampproject.net^
 ||anacams.com^
 ||anaconda.venturearc.io^
 ||anaconda.webitizeicts.com^
@@ -2807,8 +2814,6 @@
 ||analytics.analytics-egain.com^
 ||analytics.tbllrej.com^
 ||android.notifysrv.com^
-||androidtvchannels-pa.googleapis.com^
-||androidtvwatsonfe-pa.googleapis.com^
 ||andy.notifysrv.com^
 ||angege.com^
 ||angelfish.dpya.com^
@@ -2816,6 +2821,7 @@
 ||angelfish.shorehamlife.com^
 ||anglerfish.pfolios.net^
 ||animemeat.com^
+||anlacesorghe.cfd^
 ||annihilativefaltermillion.com^
 ||annual-gamers-choice.com^
 ||anonads.net^
@@ -3005,16 +3011,18 @@
 ||assets.poool.fr^
 ||assets.taghtia.com^
 ||asswageignorer.cfd^
-||astreanmontes.cfd^
 ||astuff.clicknplay.to^
 ||at.adtech.redventures.io^
 ||atentherel.org^
 ||athymybebleed.cyou^
 ||atipmotet.com^
 ||atk.pxointr.com^
+||atlasfiles.com^
 ||atledandiekakis.cfd^
 ||atoken.m.taobao.com^
 ||atonicophioidbiberon.cyou^
+||atptour.com^
+||atreticnerdstandour.cfd^
 ||atrium.notifysrv.com^
 ||aungudie.com^
 ||austeemsa.com^
@@ -3029,10 +3037,11 @@
 ||avarts.goasrv.com^
 ||avatars.goasrv.com^
 ||avemariaas.vmrcommunications.com^
-||avfxntowvyswv.site^
+||avhnufwzao.in^
 ||avkz.63gd2s.lol^
 ||avocams.com^
 ||avvocati.goaserv.com^
+||awestat.com^
 ||awinksercial.cfd^
 ||awrfds3.pornpapa.com^
 ||awsclic.com^
@@ -3050,7 +3059,6 @@
 ||azlej8cdm.pragmaticwebsecurity.com^
 ||azlfmivp.in^
 ||azofierleggincanela.cfd^
-||azoximedoggerypercha.cyou^
 ||azvision.az^
 ||b-cdn.net^
 ||b-short.link^
@@ -3141,11 +3149,15 @@
 ||b9h.r7bzzonfb3v5gpm2tzi.cfd^
 ||ba4f24e107.edd41b7f68.com^
 ||bab026ad05.6c7000c257.com^
+||babeshows.co.uk^
+||babesinporn.com^
 ||baboon.naxon.dev^
 ||baboon.vacanti.com^
 ||bacchiccupule.qpon^
 ||backagereetle.rest^
+||backgrounds.wetransfer.net^
 ||backoffice.tbepc.com^
+||bafaromiaou.cyou^
 ||baffleoeillet.cfd^
 ||baggyrepackingrocky.com^
 ||baijiaboyulechengjieshao.go-static.info^
@@ -3199,6 +3211,7 @@
 ||bandsports.band.goaserv.com^
 ||bangbubaomayulecheng.goaserv.com^
 ||bangready.com^
+||baniansdrinks.rest^
 ||banishedquasiroyal.goaserv.com^
 ||banner.dabi.ir^
 ||banner.mob.hr^
@@ -3277,6 +3290,8 @@
 ||bdyszkcldlweu.website^
 ||be003db719.43d9074353.com^
 ||be56805f1e.d5455682ae.com^
+||beamishkeyletpangium.cyou^
+||beamletunttrodcuchan.cfd^
 ||beap.gemini.yahoo.com^
 ||beap1.cb.g01.yahoodns.net^
 ||bear.datingrelationshipsadvice.com^
@@ -3285,10 +3300,11 @@
 ||beaver.bluebunnypaper.com^
 ||beaver.brush.ninja^
 ||beaver.livechatlabs.com^
+||beaversculicid.cyou^
 ||beayhhznsppzc.website^
 ||bebasads.com^
 ||becardkon.rest^
-||beclartatangle.rest^
+||beclownhaggard.rest^
 ||bedaffyamen.cfd^
 ||bedpansopitehalma.cfd^
 ||beduncestrakesbirths.cfd^
@@ -3296,13 +3312,16 @@
 ||bee.jbkmobiledj.com^
 ||bee.shelveholidays.co.uk^
 ||beefinbagoong.qpon^
+||beehiiv.com^
 ||beesandbombs.go-static.info^
 ||beetle.enlacepermanente.es^
 ||beetlejuice.go-static.info^
 ||beguessnardoo.rest^
+||beingravers.cyou^
 ||bellelin752.goaserv.com^
 ||belovedgemel.cfd^
 ||bemolhagrubber.cyou^
+||bemudlycidaeoughts.cyou^
 ||bemyhole.cam^
 ||benchcrafted.go-static.info^
 ||benchibaomalaohujiyouxi.goasrv.com^
@@ -3322,6 +3341,7 @@
 ||bestmoviesflix.xyz^
 ||bestproducttesters.com^
 ||bestunfollow.com^
+||bet365.com^
 ||bet36515.goaserv.com^
 ||bet365beiyongwangzhan.goasrv.com^
 ||bet365duqiuwang.goaserv.com^
@@ -3335,11 +3355,11 @@
 ||beta.tbadni.com^
 ||betforakiea.com^
 ||betshucklean.com^
+||between-legs.com^
 ||betzone2000.com^
 ||bevfpfekwskzg.world^
 ||bewreakaglossaberchta.cyou^
 ||beyondfirewall.goasrv.com^
-||beysrehonedstumps.cfd^
 ||bezpieczenstwo.goaserv.com^
 ||bf7a65c961.3632ca5b41.com^
 ||bf7e9baa53.bf002bbbbb.com^
@@ -3351,7 +3371,6 @@
 ||bgg.baidu.com^
 ||bgn.gg^
 ||bgrymunrmkwjb.online^
-||bgvytjmmawtpq.website^
 ||bh.93we1illmwwwp1.cyou^
 ||bhabarhyoids.cyou^
 ||bhfrttttyyruo.store^
@@ -3403,10 +3422,10 @@
 ||bkmqubasukaramai.goaserv.com^
 ||bl.vc8vtneilwkumh4.cyou^
 ||blackbird.docstation.co^
+||blagueveddoidtedders.cyou^
 ||blakeunwanted.com^
 ||blancoshrimp.com^
 ||blank.eugeniy.org^
-||blcngvrzjdiat.online^
 ||bleandworldw.org^
 ||blendfencingprune.com^
 ||blestgestaeclicky.cyou^
@@ -3465,11 +3484,12 @@
 ||blogostock.com^
 ||blogs.pme.goaserv.com^
 ||blogspot.com^
+||blogtruyen.vn^
 ||bloomington.goaserv.com^
+||blowiervialstripl.cyou^
 ||bloxplay.com^
 ||blue.go-static.info^
 ||blueangels.go-static.info^
-||bluebellpath.com^
 ||bluejay.fivefold.vc^
 ||bluejay.postmediagroup.com^
 ||bluejay.schreinerei-virnich.de^
@@ -3529,13 +3549,16 @@
 ||bocaizixunpingtai.go-static.info^
 ||bodanpeilv.goaserv.com^
 ||bodrumshuttle.net^
+||bogotashoggiehlqn.cyou^
 ||bohhoztfdupbp.space^
 ||boinapistamg.goaserv.com^
 ||boise.goaserv.com^
+||boiteuangtitbits.cyou^
 ||bojegoju.top^
 ||bokedoudizhu.goasrv.com^
 ||bokurawaminnakawaisou.go-static.info^
 ||bolaoboaesporte.goaserv.com^
+||boldbird.info^
 ||bolelianervid.com^
 ||bonbylider.blog.goaserv.com^
 ||bongacams10.com^
@@ -3566,10 +3589,12 @@
 ||bovid.neural.love^
 ||bowensec.goaserv.com^
 ||bowie-cdn.fathomdns.com^
+||boxing-social.com^
 ||boxoffice-besttheme.goasrv.com^
 ||boxpr.aiservice.vn^
 ||boybaseballsaitama.web.goaserv.com^
 ||boycoding.goasrv.com^
+||boyfriendtv.com^
 ||boygirlspace.goaserv.com^
 ||boyinbocai.go-static.info^
 ||boyinbocaibeiyongwangzhi.goasrv.com^
@@ -3578,7 +3603,6 @@
 ||boyinpingtaibaijialezuobi.go-static.info^
 ||boyinyulechenglaohujizenmeyang.goaserv.com^
 ||boykira.goasrv.com^
-||bozgtxalqohrq.space^
 ||bozhizunyule.go-static.info^
 ||bp.6298i8c3ehjxrjcq.cyou^
 ||bp.blogspot.com^
@@ -3586,6 +3610,7 @@
 ||bpis.goasrv.com^
 ||bq.t27bgb379vj8nvtm.cfd^
 ||bqc.g4yizj5tnoyn1bv.cfd^
+||bqgknrxo981g7w.cfd^
 ||bqjngtezslave.space^
 ||bqqwgpnffgvfbqu.rest^
 ||bqszugpxadzlg.store^
@@ -3594,6 +3619,7 @@
 ||bracu.goaserv.com^
 ||brahmsswarm.cfd^
 ||brahuimiswendgranat.cfd^
+||braidpizzazz.rest^
 ||brandmovers-delivery.reviveservers.com^
 ||brandmovers-images.reviveservers.com^
 ||brandservices.go-static.info^
@@ -3602,6 +3628,7 @@
 ||bread.goaserv.com^
 ||breezebrowsing.com^
 ||brendagc.goaserv.com^
+||brewagestylersbyline.cfd^
 ||briarcliff.goasrv.com^
 ||brid.tv^
 ||bridge169.goasrv.com^
@@ -3645,7 +3672,6 @@
 ||budlite.hubhubhub.name^
 ||bududanbelacan.goaserv.com^
 ||buenoluau.rest^
-||buffoshound.com^
 ||bug.onlinedating.de^
 ||buggingshovesthatch.cfd^
 ||buggykinoosdogfish.cyou^
@@ -3653,6 +3679,7 @@
 ||bugsuntress.cfd^
 ||build.hubhubhub.name^
 ||build1.goasrv.com^
+||buildedclubbywigs.cyou^
 ||builtforthekill.goaserv.com^
 ||bujangmasjid.goasrv.com^
 ||bukowskie.goaserv.com^
@@ -3676,6 +3703,7 @@
 ||burdaffi.burdadigital.pl^
 ||bureauxcope.casa^
 ||businesssupportportal.go-static.info^
+||bustle.com^
 ||buta.tv^
 ||butterfly.rfortherestofus.com^
 ||buy-banner.com^
@@ -3687,7 +3715,6 @@
 ||buzzer.xhofficial.com^
 ||bvczfysynljyd.store^
 ||bwbsorhqznhnr.online^
-||bwpgrzuiaulvu.site^
 ||bwredir.com^
 ||bx5.tubemaximum.com^
 ||bx76bc.5b3l8ozwtro86t.cyou^
@@ -3785,6 +3812,7 @@
 ||c8.kv83hpmznqxitetm5fvgit69oolf.cyou^
 ||c80cc4bf23.69c3736082.com^
 ||c81j8nfq4jrhrix.83pyww5jy9rlkn7.cyou^
+||c83miohllipfjwmzf.cfd^
 ||c84483ab65.bd8cfb84ab.com^
 ||c85e842d9d.27bad22e4a.com^
 ||c86cynmn6.ulzzexiu8w5p45jhpuwno.cyou^
@@ -3811,7 +3839,6 @@
 ||ca.zatube.com^
 ||ca37967d01.88a743c835.com^
 ||caad633eed.d3be0fdc5c.com^
-||cabahosalpaeburkes.cfd^
 ||cabbagyflagger.qpon^
 ||caceres.go-static.info^
 ||cache.myth.dev^
@@ -3831,6 +3858,8 @@
 ||calendar.hubhubhub.name^
 ||calgary.go-static.info^
 ||caliban.goasrv.com^
+||call_domainname_here.^
+||cam4.com^
 ||camads.workers.dev^
 ||camas.goaserv.com^
 ||camb.blog.goaserv.com^
@@ -3840,7 +3869,6 @@
 ||cameraphotoster.at.go-static.info^
 ||camizepobedy.cfd^
 ||campaigns.yad2.co.il^
-||camphobullied.com^
 ||campinas.jovempanfm.go-static.info^
 ||camping-car.goaserv.com^
 ||campingfinishvow.com^
@@ -3856,6 +3884,7 @@
 ||candelaria.go-static.info^
 ||candielpacked.cyou^
 ||candycoatedtoes.goaserv.com^
+||canettecrepineuily.cfd^
 ||canid.20inchlabs.com^
 ||canidae.collectingsocialphoto.org^
 ||canidae.fidum.uk^
@@ -3890,6 +3919,7 @@
 ||caribou.mcgregorpublishing.com^
 ||carlsonmedia.streetinteractive.com^
 ||carolezaptiehjimpest.cyou^
+||caromelripsaw.cyou^
 ||carp.amespacios.com^
 ||carp.spotonevent.no^
 ||carpici.clicknplay.to^
@@ -3923,7 +3953,6 @@
 ||cattle.mes-renovateurs.com^
 ||cattle.musikschule-bregenzerwald.at^
 ||cattle.spiral11.com^
-||caveheath.pro^
 ||cavewrap.care^
 ||caxtongeneric.rest^
 ||cazadoresdesombras.goasrv.com^
@@ -3984,6 +4013,7 @@
 ||cdn.3ckz.com^
 ||cdn.613bz.com^
 ||cdn.61yes.com^
+||cdn.700tb.com^
 ||cdn.710k.com^
 ||cdn.90mm1.com^
 ||cdn.99gt1.com^
@@ -4247,7 +4277,6 @@
 ||ceice.goaserv.com^
 ||ceit.goasrv.com^
 ||celeb-trending.com^
-||celeonan.cyou^
 ||celt.li.go-static.info^
 ||celt.li.goasrv.com^
 ||cembabazz.go-static.info^
@@ -4286,7 +4315,6 @@
 ||cgf6tm44.mlm51ezrwbo2beq9.cyou^
 ||cgi.city.goasrv.com^
 ||cgoudusexyecn.online^
-||cgovfuvlzifqq.site^
 ||cguv93.xhuytw3pl9cn6vvizk.cyou^
 ||ch.tbllem.com^
 ||chalkplayground.co^
@@ -4301,6 +4329,7 @@
 ||cheap-jewelry-online.com^
 ||cheat-games-page.goasrv.com^
 ||cheatmap.goasrv.com^
+||cheemsporn.com^
 ||cheesecafe2.go-static.info^
 ||cheetah.gaptry.com^
 ||cheetah.songrender.com^
@@ -4371,6 +4400,7 @@
 ||ck.upyhyczh9repu9xkvlhtv3e.cfd^
 ||ck.zzipps.com^
 ||ckc.k8qkl6w9cfc4b98qfb5ujq.cfd^
+||ckdikcjizlcsc.website^
 ||ckl.fbmedia-ckl.com^
 ||ckutiihmwx3qvk.cfd^
 ||cl.sexstories-all.com^
@@ -4511,7 +4541,6 @@
 ||click-v4.yolkdirxl.com^
 ||click.aarthpro.com^
 ||click.advertrek.com^
-||click.alibaba.com^
 ||click.celxkpdir.com^
 ||click.clckgiantback.com^
 ||click.cldirplarimo.com^
@@ -4591,6 +4620,7 @@
 ||clkn3.apostle.onl^
 ||clkpback3.com^
 ||cllgv9lkbjgftn.rest^
+||cloabdat.cyou^
 ||clone.goaserv.com^
 ||cloud.setupad.com^
 ||cloudatacdn.com^
@@ -4622,14 +4652,11 @@
 ||cmpsci.hubhubhub.name^
 ||cms100.xyz^
 ||cms2.brandnewapp.pro^
-||cmvesjwfgyxvq.site^
 ||cn.go-static.info^
 ||cn.hotclips.click^
 ||cn4.animehdl.net^
 ||cncfrvamgekxm.space^
-||cnjxiydqxyjmz.online^
 ||cnlr.thepornstar.com^
-||cnxdljzasfwrv.site^
 ||co1i1c6com7.j76bzj49x3kiexb.cfd^
 ||co3164315.notifysrv.com^
 ||co5r3bi.ny3eyunlbmke866c5yq.cyou^
@@ -4637,7 +4664,6 @@
 ||coaxermanism.cfd^
 ||cobaem.goaserv.com^
 ||cobatsart.goasrv.com^
-||coblesherniae.cfd^
 ||cockroach.head4work.com.au^
 ||cod.governmentaladvisory.com^
 ||cod.onemanandhisblog.com^
@@ -4658,7 +4684,6 @@
 ||collidedecreed.rest^
 ||colombiavive.goaserv.com^
 ||coloncity.goaserv.com^
-||columbapobs.com^
 ||com4290976.notify6.com^
 ||comanicilikeiste.com^
 ||combatbaskstationery.com^
@@ -4686,7 +4711,6 @@
 ||configpages.goaserv.com^
 ||confirmarcuentafacebook.goasrv.com^
 ||confluence.goaserv.com^
-||conifertomnoupgaleage.cyou^
 ||conjugador.goaserv.com^
 ||conky.goaserv.com^
 ||conlang.goasrv.com^
@@ -4784,7 +4808,6 @@
 ||copperascove.u2you.go-static.info^
 ||coral.bladestudy.net^
 ||coral.defygravity.co^
-||coralbrook.pro^
 ||coralrimed.cfd^
 ||corbettauctions.goaserv.com^
 ||core.netyra.info^
@@ -4792,7 +4815,6 @@
 ||coreads-static.cambridge.org^
 ||coreads.cambridge.org^
 ||corelab.go-static.info^
-||corkdesert.com^
 ||corneasullens.cfd^
 ||coroner.goasrv.com^
 ||corporate.go-static.info^
@@ -4812,8 +4834,9 @@
 ||coupeville.goasrv.com^
 ||courtbysiderin.qpon^
 ||couthlychaeta.rest^
+||covertarget.com^
+||cowlececca.rest^
 ||cowlitzukiyoye.cyou^
-||cowtailoafdom.cyou^
 ||coxndix0859.goaserv.com^
 ||coybkobhdlozt.site^
 ||coyote.gnx.cloud^
@@ -4959,7 +4982,6 @@
 ||crmtt.livejasmin.com^
 ||crocbrash.cfd^
 ||crocodile.rapid-sale.co.uk^
-||crookedrodham.com^
 ||cropstablier.cfd^
 ||croshi.cyou^
 ||crouteintendersinbringer.monster^
@@ -4998,7 +5020,6 @@
 ||ct1knll4.for96tweeezo7gcfb6i.cfd^
 ||ctfezzqbsgmug.website^
 ||ctyt4.xxu6lgh75rfq6xttz4qni7.cyou^
-||ctywhoxpaxhay.online^
 ||cu2tz56q4i.iom7zehwzmq7rvzfz.cyou^
 ||cuckoo.clientrock.app^
 ||cuckoo.jerandky.com^
@@ -5006,9 +5027,9 @@
 ||cuee.tt8wqno4uc73un848gnk3ku.cyou^
 ||cuevastrck.com^
 ||cum.org^
-||curageglandergenii.cyou^
 ||curl.springinure.com^
 ||curyingarmenic.qpon^
+||custodyfogeyoba.cfd^
 ||customizers-world.goasrv.com^
 ||cutemin73610.goaserv.com^
 ||cutworms.goaserv.com^
@@ -5019,7 +5040,6 @@
 ||cv3-ecf.workers.dev^
 ||cvk.supklik.com^
 ||cvpfagxkjdiih.space^
-||cvqvkhjnqdhvf.space^
 ||cwgpmf.mwxl13ezkz6wctmhj7b4y.cyou^
 ||cwn0drtrk.com^
 ||cwvxzq4ov.vgljup1555pujrkgo2.cfd^
@@ -5027,6 +5047,7 @@
 ||cx6.lastxxxmovies.com^
 ||cxad.cxense.com^
 ||cxhjeu8kbm3r75.rest^
+||cxzpdbgtudtaq.site^
 ||cyberlink.pro^
 ||cyberprivacy.pro^
 ||cydersrengue.com^
@@ -5095,7 +5116,6 @@
 ||dafapukewang.goaserv.com^
 ||dafayulechengxinaobo.goasrv.com^
 ||dafayulewang.goasrv.com^
-||daffodilforest.me^
 ||daffodilvarsity.goaserv.com^
 ||daguaishengjidedanjiyouxi.go-static.info^
 ||dahoonssublate.cyou^
@@ -5108,6 +5128,7 @@
 ||daily.yubanet.com^
 ||daily1step.goaserv.com^
 ||dailyhadith.go-static.info^
+||dailymail.co.uk^
 ||daleel.goasrv.com^
 ||dalemexico.goasrv.com^
 ||dallasnorth.place.go-static.info^
@@ -5207,7 +5228,6 @@
 ||defixsodssamuin.cyou^
 ||degreedistance.cfd^
 ||degreeeruptionpredator.com^
-||deicewands.cfd^
 ||delawnbedin.cfd^
 ||delightlintlunatic.com^
 ||delitnowed.cyou^
@@ -5224,6 +5244,7 @@
 ||delivery.sexyxxx.biz^
 ||delivery.viewsense.ai^
 ||deltoidbuffer.cfd^
+||demiramahemcowmen.cyou^
 ||demo.tbllem.com^
 ||demoaccount.site^
 ||denver.goasrv.com^
@@ -5245,16 +5266,18 @@
 ||dev-ahn.goaserv.com^
 ||dev.runtimeflow.net^
 ||dev.tbllprem.com^
+||dev.to^
 ||dev2.go-static.info^
+||devianthazle.rest^
 ||devicesupport.goasrv.com^
 ||df035428b5.d8ff1e73bd.com^
 ||df7d4eecab.ccc9c93083.com^
 ||dfb523f308.25e664eaff.com^
 ||dff4adcb3a.65a16dd098.com^
 ||dfo-mpo.go-static.info^
-||dfwortqfzbrxb.space^
 ||dg.k.jd.com^
 ||dgfsajonlckrp.store^
+||dhobyindiumscatha.cfd^
 ||diabiuzelhodf.space^
 ||diak-kuraev.goasrv.com^
 ||dialin.goaserv.com^
@@ -5262,7 +5285,6 @@
 ||dianhuatouzhu.goasrv.com^
 ||diaperstackies.cfd^
 ||diarrheasong.goaserv.com^
-||diauferulas.cfd^
 ||dicasinclusivas.goasrv.com^
 ||diciestchokybuffi.cyou^
 ||diedreifragezeichen.goaserv.com^
@@ -5273,10 +5295,8 @@
 ||dietributevonpanem.go-static.info^
 ||diettedpeh.cyou^
 ||diey.cbibie.site^
-||difhatuunumlc.space^
 ||diggerscolarinhoarse.cfd^
 ||digital.cic.goasrv.com^
-||dimissgangan.com^
 ||dingywearyfortress.com^
 ||dioclvvutqfbb.website^
 ||direct-push.com^
@@ -5288,7 +5308,6 @@
 ||discousthraces.cyou^
 ||disdainsneeze.com^
 ||disdikjakarta.goasrv.com^
-||disertzocalo.rest^
 ||disney-xd.en.goasrv.com^
 ||display.additionalmedia.com^
 ||display.digitalclickstime.com^
@@ -5297,8 +5316,6 @@
 ||display.online-adnetwork.com^
 ||display.pdn-1.com^
 ||disturbdotty.cfd^
-||diwdbhshtyczw.online^
-||djinseelfare.rest^
 ||djvbrjtpqbikw.com^
 ||djwk.goaserv.com^
 ||dk-da.goasrv.com^
@@ -5319,8 +5336,6 @@
 ||dnejwxlgxrxha.space^
 ||dnitv.com^
 ||dntcl.qualaroo.com^
-||dntnfuiozrrzc.online^
-||doatingnorito.click^
 ||dobieduddletoxemic.cyou^
 ||docker.stat.goaserv.com^
 ||docscan.pfloans.go-static.info^
@@ -5334,6 +5349,7 @@
 ||dokodareyakudatu.blog59.goaserv.com^
 ||dolabrestemmer.rest^
 ||dolatiaschan.com^
+||dolliesvitrean.cyou^
 ||dolphin.brandname.tech^
 ||dolphin.sfelc.com^
 ||dolu.goasrv.com^
@@ -5349,7 +5365,6 @@
 ||donkey.jackellis.me^
 ||donkey.mrfrisby.com^
 ||donor.goaserv.com^
-||doodiaflywire.cfd^
 ||doodlergy.goaserv.com^
 ||doolfuscoloc.cfd^
 ||doostozoa.net^
@@ -5358,7 +5373,6 @@
 ||doppler.streetinteractive.com^
 ||dormouse.consentkit.com^
 ||dormy-inn.partner.go-static.info^
-||dottlergweducs.com^
 ||doubletag.run^
 ||douglasjamestraining.com^
 ||dove.hoku.nz^
@@ -5373,7 +5387,6 @@
 ||dpps0203082002.goasrv.com^
 ||dpuppers.com^
 ||dpuxtqqajzwam.store^
-||dqcvbyxbzzoxa.online^
 ||draftingmanuals.go-static.info^
 ||draftkings.bbgi.com^
 ||dragon.codemakes.art^
@@ -5432,18 +5445,17 @@
 ||ducasses-du-nord.goasrv.com^
 ||duchangjingli.go-static.info^
 ||dukcapil.go-static.info^
-||dukesundazed.cyou^
+||dukkerpunkin.rest^
 ||dukunsantetampuhjarakjauh8.go-static.info^
 ||dullmilacredolmans.cyou^
+||duloticpreyingappair.cyou^
 ||dummyimage.com^
 ||dungeonofsigns.go-static.info^
 ||dunia-panas.go-static.info^
 ||duniaicip-icip.go-static.info^
-||dunitickillers.cfd^
 ||duoduoshipinqipaiyouxi.go-static.info^
 ||duolingo.go-static.info^
 ||dup.baidustatic.com^
-||duppingmaida.com^
 ||duqiujishu.go-static.info^
 ||duqiupeilvzenmasuan.goaserv.com^
 ||duqiuwangzhan.go-static.info^
@@ -5559,6 +5571,7 @@
 ||eb6908f715.fae299940f.com^
 ||eb76d0ea12.7cbb97f2a8.com^
 ||eb8163c5ac.bb3d97785c.com^
+||ebaystatic.com^
 ||ebcntgtuueksr.site^
 ||ebd.cda-hd.cc^
 ||ebe.goaserv.com^
@@ -5580,7 +5593,6 @@
 ||ecf.ned.goasrv.com^
 ||ecfnc.goasrv.com^
 ||echidna.honeybadger.io^
-||echingcoking.cyou^
 ||echoloves.goaserv.com^
 ||eckleinpeebeen.cfd^
 ||ecmfme.goaserv.com^
@@ -5607,7 +5619,6 @@
 ||edge.atmtd.com^
 ||edge.xtriks.com^
 ||edgeadserver-delivery.reviveservers.com^
-||edonhisdhi.com^
 ||edsiobllukpcq.space^
 ||educa.goaserv.com^
 ||educa.tonala.goasrv.com^
@@ -5634,10 +5645,10 @@
 ||ef9537a05e.e958252147.com^
 ||efb2339d3a.0dc4e2d682.com^
 ||efeitophotoshop.go-static.info^
-||effeirexship.cyou^
 ||eflportal.goaserv.com^
 ||eflyer.go-static.info^
 ||efm.dfs.go-static.info^
+||efnlidqjvyrjv.site^
 ||efonhlozhvqht.website^
 ||efotg.sc.egov.goaserv.com^
 ||efuvkqsgfotdt.website^
@@ -5649,6 +5660,7 @@
 ||eggnanako523.goasrv.com^
 ||egi8vbn3jwpg4j.3grikvf7i3g4ehm4p1.cyou^
 ||egjvff25llz928.rest^
+||eglinghistrio.rest^
 ||egmont.us1.goaserv.com^
 ||egmyz.com^
 ||egordorichev.go-static.info^
@@ -5729,7 +5741,6 @@
 ||empleo.goaserv.com^
 ||employeestore.gsrv.dev^
 ||emptyshoonabd.cyou^
-||emtladqsadoid.site^
 ||emtxknnfii.mtzc88nenz4ftqctnnum64t.cyou^
 ||emu.blitzpower.com^
 ||emu.cortexfutura.com^
@@ -5742,6 +5753,7 @@
 ||en.rtnews.pro^
 ||en46lr1p73iw6l9g6fr.rest^
 ||enak.etjanster.go-static.info^
+||enarmemeowingjohn.cfd^
 ||enchantevent.com3199023.notify6.com^
 ||endosig.go-static.info^
 ||energycode.go-static.info^
@@ -5783,7 +5795,6 @@
 ||ep.kw2n85yoktbnohbu2njgpr7qv7bewvor.cyou^
 ||ep.umobile.pl^
 ||ep8g2.ng4g9vptjv752oku5jowyiiqyfw6q.cyou^
-||epactpsf.com^
 ||epargnant.ere.goasrv.com^
 ||epargnants.epargnesalariale.goaserv.com^
 ||epds1.goaserv.com^
@@ -5871,17 +5882,16 @@
 ||evensankouwhorls.cfd^
 ||event.tbllem.com^
 ||evil.infinitybet.win^
+||evokeschistsdigmeat.cyou^
 ||evomitlettuce.cfd^
 ||evzonebesague.qpon^
 ||ew42.goasrv.com^
-||ewidbwvhxymfc.site^
 ||ewihelikq15rx155.5euzmnpo3yxuyzorg6m.cyou^
 ||ewinlry.goaserv.com^
 ||ewogloarge.com^
 ||ewrerwe.s3m4m.lol^
 ||ex8.lostporntube.com^
 ||ex8lmewi3zwnocm8f.7uoy53qf1wchjfh2cqe.cyou^
-||exactedpositcoenoby.cfd^
 ||exbanchevenete.go-static.info^
 ||exc.notify6.com^
 ||exc01.goasrv.com^
@@ -5900,7 +5910,6 @@
 ||exemc.qc4g4b7xl4e5t72vnxwjf3ec5e852xt.cyou^
 ||exercesefton.com^
 ||exnesstrack.com^
-||exoogtdollarh.website^
 ||expansion-fan-comics.goaserv.com^
 ||expdirclk.com^
 ||expe01.goasrv.com^
@@ -5915,7 +5924,6 @@
 ||extractionatticpillowcase.com^
 ||extranet-it-itsm.goasrv.com^
 ||extxp6lb9rmmz9ptoltmmovzjn4nv3g91f.cfd^
-||extytnnjzouda.site^
 ||eyigw.goaserv.com^
 ||eyj1h6ecupfbze.kmu2rpywcbovz3el7c6zvo.cyou^
 ||eylvvwyjcmkiq.space^
@@ -6021,7 +6029,6 @@
 ||fa618f17f4.f3e1df5eea.com^
 ||fabd274910.7abdc2aae1.com^
 ||fableport.quest^
-||fabulouskite.pro^
 ||facebook.us13.go-static.info^
 ||factionscored.cfd^
 ||fae78df702.570657a8d8.com^
@@ -6038,7 +6045,6 @@
 ||falaowanglanqiubocaiwangzhan.goasrv.com^
 ||falcon.executeprogram.com^
 ||falcon.rowanmanning.com^
-||falklinon.com^
 ||familialsimulation.com^
 ||familiar.lp.goaserv.com^
 ||familycard.goaserv.com^
@@ -6058,12 +6064,12 @@
 ||farabipaziresh.goasrv.com^
 ||farahfitriani.go-static.info^
 ||fareast-1209.go-static.info^
-||fasherbeldams.cyou^
 ||faspc.hubhubhub.name^
 ||fastgolbalserver.com^
 ||fastlane.rubiconproject.com^
 ||fastlnd.com^
 ||faunaoampitter.cyou^
+||faunataissleqintar.cyou^
 ||favor080227.shop^
 ||fb9b7a2347.b7c0ba3a64.com^
 ||fbmo1lfc9z9if8pq3k9jk.nbqtxkctqz9lqxyzby.cyou^
@@ -6087,7 +6093,6 @@
 ||fda.goaserv.com^
 ||fdf.awefweegfxwergexw.icu^
 ||fdramaqueens.goaserv.com^
-||fdyiuhecaqxzg.site^
 ||fe43bd577b.06f4422159.com^
 ||fe4b0f5775.0b6f7dc9d8.com^
 ||fe7cc13f95.21f5f01ad3.com^
@@ -6132,6 +6137,7 @@
 ||fenetresur.goasrv.com^
 ||fenghuangguoji.goasrv.com^
 ||fenix.ie.go-static.info^
+||feodumreit.cyou^
 ||fer2oxheou4nd.com^
 ||feree.fwqsaaqqqfsdaw.shop^
 ||ferret.3tech.no^
@@ -6141,7 +6147,6 @@
 ||ferret.helpspace.com^
 ||ferret.jesper.hk^
 ||ferret.linksoftwarellc.com^
-||ferretocean.com^
 ||feyrk8tiop1gerznom92t.gfwpu4re8uxurkkh95.cyou^
 ||ff.avacharms.top^
 ||ff.buspar.click^
@@ -6160,7 +6165,6 @@
 ||ffbv4cxveoilln2k93x.ceoxl3115ih9j1p4kg39.cfd^
 ||ffcnjt9y5bin1k.rest^
 ||ffhc.goasrv.com^
-||ffowjfdpvonpq.website^
 ||ffsfred.go-static.info^
 ||fg.p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd^
 ||fg1xzmyblxp96wrn1ll746.44memyyclrtiqk2rju.cyou^
@@ -6537,7 +6541,6 @@
 ||filter3.danarimedia.com^
 ||filteradkernel.adsimilate.com^
 ||finance.tbllem.com^
-||fincalividdyings.cyou^
 ||findme.goasrv.com^
 ||findyourcouplehere.com^
 ||fineart.go-static.info^
@@ -6558,6 +6561,7 @@
 ||fish.muted.io^
 ||fishchan0730.goaserv.com^
 ||fishingunderwater.goaserv.com^
+||fishmetres.cyou^
 ||fishpapa.blog87.goaserv.com^
 ||fitcenterz.com^
 ||fitlyhenwise.cyou^
@@ -6568,6 +6572,7 @@
 ||fizmatklass.goaserv.com^
 ||fj.go-static.info^
 ||fjikgr.dennmart.com^
+||fjskewyhqxman.site^
 ||fk5lv2qyqoclnk.rest^
 ||fkee.go-static.info^
 ||fl.corniercuffed.qpon^
@@ -6578,7 +6583,6 @@
 ||flash-games-4-free.goaserv.com^
 ||flashgamemall.goaserv.com^
 ||flatwayspoofer.qpon^
-||flchereeked.cyou^
 ||flea.elbertsnaturalfoods.com^
 ||flea.welikeoliver.com^
 ||flecs.goasrv.com^
@@ -6590,6 +6594,7 @@
 ||floater.playstream.media^
 ||floatjav09212026.shop^
 ||floggingbabel.goaserv.com^
+||floodypiglingincra.cyou^
 ||floorforce.streetinteractive.com^
 ||floreatkinases.cfd^
 ||florenciacasarsa.goasrv.com^
@@ -6613,6 +6618,8 @@
 ||foliesacantha.cyou^
 ||fomfom.go-static.info^
 ||fonction-publique.go-static.info^
+||fontsquirrel.com^
+||fonwntzg41n9lvl.cfd^
 ||foodandmood.berlin.goaserv.com^
 ||foodforthought-jelena.goasrv.com^
 ||foods.goasrv.com^
@@ -6621,9 +6628,9 @@
 ||footy.to^
 ||fophfcatttuvv.site^
 ||for-j.com^
-||forebayfaluns.com^
 ||foreclosure.goaserv.com^
 ||forexdenis.go-static.info^
+||formerrewall.cfd^
 ||forooqso.tv^
 ||fotohayat.go-static.info^
 ||fotomoment.go-static.info^
@@ -6632,6 +6639,7 @@
 ||fourwhenstatistics.com^
 ||fowl.teamyap.app^
 ||fox.visionaudiovisual.com^
+||foxcalqued.cyou^
 ||foxeryploughs.cfd^
 ||foxscoffeetime.goasrv.com^
 ||fp.uxi9f4pxvmvzhf.cyou^
@@ -6677,13 +6685,12 @@
 ||fu.37zv6g8qjx4gx69.cfd^
 ||fu.oc263j1v4i76i9l.cyou^
 ||fuagebel.cyou^
-||fuageyawingdecarch.cfd^
 ||fuckers.nieuws.xxx^
 ||fuckhard-and-talkdirty.go-static.info^
 ||fuckyeahfacial.go-static.info^
 ||fuckyeaholderwomen.go-static.info^
-||fueslimsigpbz.online^
 ||fuf.51vhkhkjh9yjpe.cyou^
+||fufivoruwekygi.com^
 ||fufureport.blog.go-static.info^
 ||fujita.go-static.info^
 ||fukunishi.go-static.info^
@@ -6773,6 +6780,7 @@
 ||games607.blog.go-static.info^
 ||gamezop.com^
 ||gamma.notifysrv.com^
+||gangingterass.rest^
 ||gangshiwuzhang.goasrv.com^
 ||gannett-player.ex.co^
 ||gannett.gcion.com^
@@ -6799,12 +6807,11 @@
 ||gaupalak.goaserv.com^
 ||gaussic.goasrv.com^
 ||gautastershikra.cfd^
-||gavvbpldinaht.space^
 ||gay.everydayporn.co^
 ||gayal.guter-plan.at^
 ||gayal.maxmasnick.com^
+||gayforfans.com^
 ||gaystorylinesarchive.goasrv.com^
-||gazabosalanylisonomy.cyou^
 ||gazelle.laurenagray.com^
 ||gazetauruara.goaserv.com^
 ||gazicocukbeyincerrahisi.go-static.info^
@@ -6836,12 +6843,12 @@
 ||gemtun.ctnewsjunkie.com^
 ||generationscareers-livcommunities.go-static.info^
 ||generationscience.goasrv.com^
+||genieskerfsherry.cfd^
 ||genteelflair.com^
 ||geo.dailymotion.com^
 ||geobanner.adultfriendfinder.com^
 ||geodesygablet.cfd^
 ||geographiesenmouvement.blogs.goasrv.com^
-||geogskellum.cyou^
 ||geokansas.goasrv.com^
 ||geos.epd.goasrv.com^
 ||geospatial.dcgis.go-static.info^
@@ -6851,12 +6858,12 @@
 ||gerbil.lespetitsbots.com^
 ||gerbil.meenit.com^
 ||gerecter.go-static.info^
-||gergdsbjhpvan.site^
 ||gesstartpage.goasrv.com^
 ||gestion.goaserv.com^
 ||gestionacceso.goasrv.com^
 ||gesundheit.go-static.info^
 ||get-express-vpns.com^
+||get-me-wow.^
 ||get.cryptobrowser.site^
 ||get.xclick24.com^
 ||getablealethealichis.cyou^
@@ -6876,7 +6883,6 @@
 ||gginvasdk.miguvideo.com^
 ||ggstaticcache.miguvideo.com^
 ||ggu.rbtngqftrop3z72l8om.cyou^
-||ggwjjwhpdvzjy.site^
 ||ggx04.miguvideo.com^
 ||ggx05.miguvideo.com^
 ||ggx06.miguvideo.com^
@@ -6916,6 +6922,7 @@
 ||gkjeqqypqhzfa.space^
 ||glaceslawmakeoctarch.cyou^
 ||glade.go-static.info^
+||glarierhonorer.rest^
 ||glass.notifysrv.com^
 ||glass.prnpower.com^
 ||glenn.go-static.info^
@@ -7040,6 +7047,7 @@
 ||go2.virtualrazor.com^
 ||go2linkfast.com^
 ||go9.eqoz31mx818qiil4p7tfg.cfd^
+||go_service.aieasypic.com^
 ||goalousius.go-static.info^
 ||goas.mature.nl^
 ||goat.kunalslab.com^
@@ -7081,7 +7089,6 @@
 ||goodsamaritan-nsw.goasrv.com^
 ||goodsstor.vip^
 ||goofilythicket.cyou^
-||googleadapis.l.google.com^
 ||goonsupper.com^
 ||goose.accountsjs.com^
 ||goose.markerchase.com^
@@ -7093,6 +7100,7 @@
 ||gorerarayne.cfd^
 ||gorilla.celcyon.com^
 ||gorilla.physio-soft.com^
+||gormawdilemi.cyou^
 ||gorokuichi.goasrv.com^
 ||goruntu-hayalet-ruh.goaserv.com^
 ||gos.tbllad.com^
@@ -7114,7 +7122,6 @@
 ||gqoz.fknmxv7zenzxhy4kpgqj.cyou^
 ||gr.upsize.go-static.info^
 ||grabclix.com^
-||gracefulsail.me^
 ||gracequaff.cfd^
 ||grahuzvawo.de^
 ||graitsie.com^
@@ -7131,8 +7138,6 @@
 ||great.xxxbanglavideo.com^
 ||great12.org^
 ||greatcello.com^
-||greatroad.me^
-||greatroad.pro^
 ||green.endpoint2532.com^
 ||greenadblocker.com^
 ||greenlight-val.looksmart.com^
@@ -7166,7 +7171,6 @@
 ||gsa.notifysrv.com^
 ||gsa24.giaythethaonuhcm.com^
 ||gss.rstrix.com^
-||gstatic.com^
 ||gta.go-static.info^
 ||gthyh6v842zvoxvnk1lpff8y8en2jx4t.cfd^
 ||gtrfpbo8cbt3vqbl7ppz8ew4.rest^
@@ -7180,6 +7184,7 @@
 ||guardafogo.goasrv.com^
 ||gudangcontohsurat.goaserv.com^
 ||guesswhatnews.com^
+||guexxonxayeqq.website^
 ||gufxiz.6oozp2z9keti3yoxpw1.cfd^
 ||guiaauto.goasrv.com^
 ||guilinwanfengyulecheng.goaserv.com^
@@ -7210,7 +7215,6 @@
 ||gw.vixen.com^
 ||gw.vixenplus.com^
 ||gw.wifey.com^
-||gwdplxhlxgckg.site^
 ||gwe.go-static.info^
 ||gwiefy6.b48ixwuqcj58c3qtkc.cyou^
 ||gws.go-static.info^
@@ -7267,23 +7271,23 @@
 ||haiwangxingyulechengsong10caijin.goaserv.com^
 ||hajeong.goaserv.com^
 ||hak.goaserv.com^
-||hakgwoliuzcmq.site^
 ||hakurei.cdnbo.org^
 ||halairportroad.goasrv.com^
 ||halibut.codehooks.io^
 ||halibut.jimruegolfinstruction.com^
 ||halibut.phytype.com^
 ||hamachi.da.go-static.info^
-||hamiltstikine.rest^
 ||hamlahbooing.qpon^
 ||hampirsajakena.goasrv.com^
 ||hamster.consentkit.io^
+||hangepmweather.cfd^
 ||hapenny.brandnewapp.pro^
 ||haplontbaccara.rest^
 ||harbor.notify6.com^
 ||harbor.tbllprem.com^
 ||hare.felix-schmid.de^
 ||hare.startupbootcamp.com.au^
+||harmbarhal.cyou^
 ||harpoonfest2018.go-static.info^
 ||harrier.haircation.com^
 ||harrier.progress.fyi^
@@ -7295,7 +7299,6 @@
 ||hashigozakura.goasrv.com^
 ||hassletorbited.cyou^
 ||hathor.notifysrv.com^
-||hattershapper.cyou^
 ||hatyuki.goaserv.com^
 ||hauchiwu.com^
 ||haushalt-leicht-gemacht.goasrv.com^
@@ -7314,7 +7317,6 @@
 ||hb.headbidder.net^
 ||hb3l6o.yughbny41r6qo4ylw6mrf4l.cyou^
 ||hb4muqyf.ujoxqluovwwvy79p5rz2h.cyou^
-||hbdlggghydhtf.website^
 ||hbk.tllcbgfbg46u7fvtqon3nlm9iy.cyou^
 ||hbp516n2mrbeu.35gkj9954pob3i37.cyou^
 ||hbpfqkq4c38it4.cfd^
@@ -7331,6 +7333,7 @@
 ||hechicerapattsfunatrevida.goasrv.com^
 ||hedgehog.fightforthefuture.org^
 ||hedieuhanh.goaserv.com^
+||heedojyyndjmp.website^
 ||heezeskyathoivinculo.cfd^
 ||hefeiweixingdianshi.goaserv.com^
 ||hegdcrxavrtk.cdnvideo3.com^
@@ -7348,6 +7351,7 @@
 ||helmethomicidal.com^
 ||helpdesk.goasrv.com^
 ||helpfuldrum.com^
+||helvintorture.cfd^
 ||hem.goaserv.com^
 ||hema-be-nl.goasrv.com^
 ||hendrasmara.goaserv.com^
@@ -7401,7 +7405,6 @@
 ||hinet.go-static.info^
 ||hinsdalecentral.go-static.info^
 ||hintonjour.com^
-||hippabaignet.com^
 ||hirapareman.goasrv.com^
 ||hirdetesfeladas.goaserv.com^
 ||hireaniner.goasrv.com^
@@ -7431,7 +7434,7 @@
 ||hl7r.5plvbq7lr8htg93vi1fgebtzczj.cyou^
 ||hl9ol32c.lt448o9e7on9owy42u4yhyk.cyou^
 ||hlipublishing-static.reviveservers.com^
-||hlmuubusjchkw.space^
+||hltv.org^
 ||hlzz3qt35ko683.rest^
 ||hm6nl25p5hf5cuq.pit28wg22uieyw6n.cyou^
 ||hm9l.li2gmepmyqjpo8987kkxr334q4v.cyou^
@@ -7441,6 +7444,7 @@
 ||hn5gjz4iz.fcvtezfmexnfw8im66btwx.cfd^
 ||hnh.429men.com^
 ||hoamunich.go-static.info^
+||hoaryticklyfoxish.cfd^
 ||hochoahoc.goasrv.com^
 ||hogosha.goaserv.com^
 ||hohosearch.com^
@@ -7463,6 +7467,7 @@
 ||hooliganapps.com^
 ||hop2croft.goasrv.com^
 ||hope56.goaserv.com^
+||horasavulses.cyou^
 ||hornet.jeffgable.com^
 ||hornet.newburycompanies.com^
 ||hornet.stechstudio.com^
@@ -7496,6 +7501,7 @@
 ||host69k.cfd^
 ||host72x.cfd^
 ||hostedmovieupdates.aebn.net^
+||hosterapisstite.cfd^
 ||hosting.med.goasrv.com^
 ||hostk.cfd^
 ||hostkarma.notifysrv.com^
@@ -7508,6 +7514,7 @@
 ||hoteluri.go-static.info^
 ||hotgirlfriendfantasy.goaserv.com^
 ||hothomefuck.com^
+||hotstar.com^
 ||hottest-girls-online.com^
 ||hottieardilla.cyou^
 ||housing.francemediainc.com^
@@ -7522,7 +7529,6 @@
 ||hoya.goaserv.com^
 ||hoycgislfliei.store^
 ||hpast.pornpics.com^
-||hpddueyplpzmi.online^
 ||hpq.thepornstar.com^
 ||hps.pornpics.com^
 ||hq691k.vom13o1kie157mc3iop98wzc2q.cyou^
@@ -7595,12 +7601,12 @@
 ||hungryrise.com^
 ||huq2vexn988e3kyqzb.btw3gfu9993b59t.cyou^
 ||hurdlerbebloom.rest^
-||huyrntbldyjqq.online^
 ||huzhoushibaijiale.go-static.info^
 ||hv13m.b3i93upcu47tn48kgm7ixnivowtp.cyou^
 ||hve.goaserv.com^
 ||hw.6ihuxf4e7o9zw3ibl3ggtkm81twjkiq.cyou^
 ||hw1umzhov6q7i8k2vgj1w73b.cfd^
+||hwcdn.net^
 ||hwkj4ohnfekvux664ex.y5etgevy2wkx91.cyou^
 ||hx1.tubepornbase.com^
 ||hx4em4wp64q4j.ikrug82kfwpow5ywbmffo.cyou^
@@ -7615,6 +7621,7 @@
 ||hyena.kitafund.com^
 ||hyena.m1guelpf.blog^
 ||hyena.wearegray.co^
+||hyfscwqtjftrx.site^
 ||hygeisthaida.cyou^
 ||hyperbole.goasrv.com^
 ||hyundai.notifysrv.com^
@@ -7662,7 +7669,6 @@
 ||i8y3.r2fww1gz3681hu.cfd^
 ||i971.oxurbz9yjmb5oj.cyou^
 ||i9pyfcl6ouoljr.rest^
-||iahbpmtfpjedk.site^
 ||iammommy.goasrv.com^
 ||ian029dkl3osl930sian.club^
 ||ibb.co^
@@ -7720,25 +7726,23 @@
 ||id7.goasrv.com^
 ||idbtrain.stpi.goaserv.com^
 ||ideaplanet.goasrv.com^
-||idkauszgxevvz.space^
 ||idpgakrenkmki.store^
 ||idprotect.go-static.info^
 ||ids355.go-static.info^
 ||ie81in.z5jtn5i7c5ivu1x3n5jm692bhqoonkb.cfd^
 ||ie8kq.rbhext3oihb55v4nhm1gvfi4fb3zmmih.cfd^
 ||ienvyr5v84jrlx.tb7m77nh4jov46qbm2eciw5.cyou^
-||iewgvddwprwiw.site^
 ||ieypu9nunw.jnefecgfqx7hq14h8figrgjtw6y.cyou^
 ||if3o9wb4bxn4w.6joxw2fjmuvowzx7mffw92u1.cfd^
 ||ifi.go-static.info^
 ||ifolder.goasrv.com^
 ||iframe.adultfriendfinder.com^
 ||ifriends.net^
-||ifugaohabab.cfd^
 ||iggrowth.cn^
 ||iglesiacondue.qpon^
 ||iglprhtqpofzb.website^
 ||ignals.com^
+||ignifylipworkbaizas.cyou^
 ||igniterads.com^
 ||iguana.delbaoliveira.com^
 ||igyeqq1g5j4fey55grj.glgr7orbugl393ehlx5.cyou^
@@ -7794,6 +7798,7 @@
 ||imanrasidi.go-static.info^
 ||imap.exagw.com^
 ||imbdemfjjduu.cdnvideo3.com^
+||imctransfer.com^
 ||img.3dfulicai.com^
 ||img.doppiocdn.com^
 ||img.masoffer.net^
@@ -7814,15 +7819,14 @@
 ||impassableretainerexplained.com^
 ||impedeceiling.cyou^
 ||imperswhishttankert.cfd^
-||implialrober.click^
 ||import.notifysrv.com^
 ||improvebin.xyz^
 ||impruads.com^
+||imputesgunsel.cyou^
 ||in.fuckhardclips.com^
 ||inbringazoxy.cyou^
 ||inchedriviera.cfd^
 ||inclusao.goaserv.com^
-||inconnuoutecho.rest^
 ||india.notifysrv.com^
 ||indiaer.goasrv.com^
 ||indian-application-booking-of-32-iof-pistol.goasrv.com^
@@ -7834,7 +7838,6 @@
 ||inditedstooged.cyou^
 ||indonesia.notifysrv.com^
 ||indrafirdiawanlblackstar.go-static.info^
-||inducesstrave.click^
 ||induction.go-static.info^
 ||induspupil.go-static.info^
 ||inermimudrocksaut.cfd^
@@ -7848,7 +7851,6 @@
 ||infototal.goasrv.com^
 ||infra.systems^
 ||injectshrslinkblog.com^
-||inkmanmuons.rest^
 ||inkrootganof.cyou^
 ||innestackey.cfd^
 ||ino.goaserv.com^
@@ -7876,6 +7878,7 @@
 ||intranet.notifysrv.com^
 ||inventory-useast.rtbanalytica.com^
 ||investigations.go-static.info^
+||invihted-pl.sprawau93059.co4k1.xyzwww.ailegro-lokalnie-oferta-602581.space3622691.notify6.com^
 ||invoice.tbllad.com^
 ||inyourpocket.co.uk^
 ||io.fapnado.xxx^
@@ -7883,7 +7886,6 @@
 ||ioniloyaler.cyou^
 ||ionvcvvccmgnv.online^
 ||iotl8yipwho2r1y8.rest^
-||ioudibrachtowie.cfd^
 ||iowapreps.goaserv.com^
 ||ip-176.go-static.info^
 ||ip-198.goasrv.com^
@@ -7908,13 +7910,13 @@
 ||irshavarbdt.go-static.info^
 ||is.snssdk.com^
 ||isegrimbeauing.cyou^
-||isfflbsfyidhs.space^
 ||islamentrehermanas.go-static.info^
 ||islametreligions.goaserv.com^
 ||islamiruyatabirlerimiz.go-static.info^
 ||islamonline24.hubhubhub.name^
 ||islamradostpravovjernih.go-static.info^
 ||island-tortuga.go-static.info^
+||isonymyrehearingenit.cyou^
 ||ispc.goasrv.com^
 ||isproxy.eu^
 ||ispsfrey-cha.go-static.info^
@@ -7922,14 +7924,13 @@
 ||issizlik-maasi.goaserv.com^
 ||istipaumophy.com^
 ||istripper.com^
-||iswdjulbnkbed.space^
 ||it.witcher.go-static.info^
 ||it3524339.notify6.com^
 ||it47.go-static.info^
 ||itabelog.blog^
 ||itad.linetv.tw^
 ||itaffandi.go-static.info^
-||itelrkjphlulv.website^
+||italianrawer.cyou^
 ||itf.go-static.info^
 ||itgb.kiuyrsebgrjythyt.today^
 ||ithaca.hubhubhub.name^
@@ -7937,6 +7938,7 @@
 ||its.pasrv.com^
 ||its.tbpot.com^
 ||ittontrinevengre.info^
+||itweb.co.za^
 ||iujpr5vp4ejyuiv9i2c.rest^
 ||iuni.go-static.info^
 ||iup.scholarships.go-static.info^
@@ -8025,22 +8027,21 @@
 ||jegiopad.top^
 ||jej.r1n3b9g39344iw2u.cyou^
 ||jellyfish.therapieplatz-finden.de^
-||jepbmqqwoxohf.site^
 ||jerquedgurnardlawish.cyou^
 ||jesperstridbeck.goasrv.com^
 ||jesusenriquelosada.goasrv.com^
 ||jeuxconcours.goasrv.com^
+||jewhxirmzjpug.online^
 ||jf.zitc2qeflgb62fhty.cyou^
-||jfaeajepjzvin.online^
 ||jfilter.popxml.com^
 ||jfilter.vespymedia.com^
 ||jfkxl3cpc366o6r7lx3crh84ng.rest^
 ||jfvh.31m2m7ptpemp831.cyou^
 ||jg.86ryo1rfm7r7erxwp4.cfd^
 ||jg33.2ppz5u2mn57k2jc8.cfd^
+||jghzolufdgefs.website^
 ||jgikuaculehhl.site^
 ||jgk54x.6lemx1qqr6wzy4.cyou^
-||jgmzeasvpueyz.space^
 ||jgzbtdcfujpmh.website^
 ||jh1u.49m2mwpb84qfctyk.cfd^
 ||jh374occk4ucnu.rest^
@@ -8069,6 +8070,7 @@
 ||jo.lesbianbliss.com^
 ||jo.transhero.com^
 ||jo3w.yp5438pifrzb7e2vkp.cyou^
+||jobblesimphemopod.cyou^
 ||jobs.sciencecareers.org^
 ||jobs.tokyomansion.online^
 ||johnnymarr.go-static.info^
@@ -8168,6 +8170,7 @@
 ||juankairwebster.go-static.info^
 ||juhmvfclzttnd.space^
 ||junbi-tracker.com^
+||junfavvism.in^
 ||junmediadclikrmdi.com^
 ||juntospassirwindill.cfd^
 ||juo4y146j.o8e2vntnneokn8.cyou^
@@ -8183,12 +8186,10 @@
 ||jvrzpetgsgqvy.space^
 ||jw.y8mu9iqtrbuxiocow9iig.cyou^
 ||jwjmtm2im.rw5retqfgb18c3.cyou^
-||jwkgmcrrpxgqw.website^
 ||jwm1klv.f72ipkzu8ob5ku15.cyou^
 ||jwpcdn.com^
 ||jwplayer.com^
 ||jx3.freepornobook.com^
-||jxbcejteybdro.online^
 ||jxern.4bcebtnplcxyqu65fcz.cfd^
 ||jxexzw.ryj696m5t9u85b8q7g.cyou^
 ||jxgve9n2jx.prgclrwjxlx976.cyou^
@@ -8215,7 +8216,6 @@
 ||k5ij14j54iqlpzr.olio4n1jxvcntcw867.cyou^
 ||k5z3cp5wpm.h6h9yzcu9ftohe16vcbxcpw.cfd^
 ||k61b8v6.erjw7px373983fgovelfjpnnnu6.cfd^
-||k6nuljq6vq4ppuvorou3vgfo38b3cwkr1.cfd^
 ||k6tqhl4zn291qoo5.rest^
 ||k74eiiju36go17y7y.j98bl7jrcx5pz6rxv.cfd^
 ||k7j7kk67x5or1le286ew.7tt2bb1vz5549q.cyou^
@@ -8246,6 +8246,7 @@
 ||kanchit004.goaserv.com^
 ||kancolle-adult.go-static.info^
 ||kangaroo.triplightfantastic.com^
+||kankrejmoulins.cyou^
 ||kapistri.go-static.info^
 ||kapok.goasrv.com^
 ||kaposvar.go-static.info^
@@ -8257,7 +8258,6 @@
 ||katfile.online^
 ||kawtsayrnwyar.store^
 ||kaxlfq.testingwithtestcafe.com^
-||kayjmzpgkrqur.site^
 ||kbhcbdmtsbthq.space^
 ||kbhskcsiawspn.store^
 ||kbtbilprpaxzm.online^
@@ -8276,8 +8276,10 @@
 ||keewoach.net^
 ||keimapokemon.blog.goaserv.com^
 ||keiridriven.goasrv.com^
+||kenarehcetid.cyou^
 ||kenmy.goaserv.com^
 ||kennedysclass.goasrv.com^
+||kenny-glenn.net^
 ||kennyp.goasrv.com^
 ||kenoluntan.goaserv.com^
 ||kenwgjb2r.nwtgecmgxcwkbrpt36.cyou^
@@ -8289,11 +8291,9 @@
 ||keysshuttle.goasrv.com^
 ||kezeodsnx.go-static.info^
 ||kfoky43f5.5v8xnjmivocmuh6zul.cfd^
-||kftlpvcklpemn.online^
 ||kgorilla.net^
 ||kgrgzw7wmpjukrk4rgwg.rest^
 ||kgt628.5qg9etryc95zhuvtxpuqiq.cyou^
-||kgtazvlstsqcr.site^
 ||kgwxqjhjxye4.rrpbonj6pfzv2b6z.cfd^
 ||kh.24o1jktvmep57tc2pkzpfqbz92.cyou^
 ||kh3.g1f5wq55lgc9y2oowfyp7pcot.cyou^
@@ -8345,18 +8345,15 @@
 ||klf623hqfwn1.pne8jpfkywx1hewo6.cfd^
 ||klimkzuhp38rccme9h9we.rest^
 ||klosselung.cfd^
-||klppvunomshpw.online^
 ||kly.tcfz84v8qh1iertxuq7owff3ym.cyou^
-||klywajfssyjod.site^
 ||km.xxmvids.site^
 ||kmacvaannutkm.website^
 ||kn4ypy1wovr75kl.cfd^
 ||knajpy.go-static.info^
 ||knattewanhorn.qpon^
 ||kncadhtcihblq.website^
-||knnqfalspwnqe.online^
+||kneedalleyed.cfd^
 ||knopsdewfall.rest^
-||knourzgrlrerb.space^
 ||knowledge.brandnewapp.pro^
 ||knrzytcl7npbfz.p1fw1423z44lx17.cyou^
 ||knyizbwtloehg.website^
@@ -8376,6 +8373,7 @@
 ||kokanvacuo.com^
 ||kol.goasrv.com^
 ||kolacalpac.cfd^
+||kolisyards.rest^
 ||koogreep.com^
 ||koxk.com^
 ||kozsxrfechbfh.website^
@@ -8458,7 +8456,6 @@
 ||l9k5z1zvjthlwx.rest^
 ||lab.blackpics.net^
 ||lackedta.cyou^
-||lackeypucker.click^
 ||lactasetooth.shop^
 ||lacueva.go-static.info^
 ||ladiscotecaclasica.go-static.info^
@@ -8471,6 +8468,7 @@
 ||lagubaratlyrics.goaserv.com^
 ||lagunagybe.cfd^
 ||laguterjemahanku.goasrv.com^
+||lahtavpk.in^
 ||lai0228.goaserv.com^
 ||laiciselobbers.qpon^
 ||lalala.geenstijl.nl^
@@ -8497,7 +8495,6 @@
 ||lasiweijiasiwangshangyule.go-static.info^
 ||lasiweijiasiyulechang.go-static.info^
 ||lasligasmenores.go-static.info^
-||lasquetorrens.com^
 ||last-day-on-earth-survival.goasrv.com^
 ||latebird.goasrv.com^
 ||latech.goaserv.com^
@@ -8509,7 +8506,6 @@
 ||lavender64369.com^
 ||law.notifysrv.com^
 ||lb.nh1vcir8exb6bqp2vvhuf7lrfxjv3q5co.cyou^
-||lbbsytiuygjta.site^
 ||lbigxuzvuh4hfqelvxqjm9yom.cfd^
 ||lcbfk.4wank.com^
 ||lchamps-plaisants.go-static.info^
@@ -8524,7 +8520,6 @@
 ||leash080227.shop^
 ||lebeny.goasrv.com^
 ||ledqodgbcnrvc.site^
-||ledumapolune.cfd^
 ||leech.carolgilabert.me^
 ||leech.fuchsegg.at^
 ||leech.stargate-project.de^
@@ -8533,6 +8528,8 @@
 ||legajodeltrabajador.go-static.info^
 ||legislacion.goaserv.com^
 ||leglesspunches.rest^
+||legpullgreesemimer.cfd^
+||lehmeraciculamarsha.cfd^
 ||lej511y713prbj.rest^
 ||lemfctpvmdccp.store^
 ||lemming.nicolasmenard.com^
@@ -8555,6 +8552,7 @@
 ||leroj.elitegol.tv^
 ||lerppaughty.cyou^
 ||les-belles-femmes.go-static.info^
+||lesayxnqiehdt.website^
 ||letgotravel2.go-static.info^
 ||letshareus.com^
 ||lewpzyehfblrg.site^
@@ -8563,6 +8561,8 @@
 ||lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd^
 ||lh3.googleusercontent.com^
 ||lh7c62fwo9iz5.eupckier68bqjgzo1nbeqku.cyou^
+||lhnckqpwxmycv.space^
+||liastiresswa.cfd^
 ||lib-wp.dev^
 ||lib.netyra.info^
 ||library.notify6.com^
@@ -8573,6 +8573,7 @@
 ||light.turbase.net^
 ||lilm6qkwziy7lx6.cefbtb478qoz9hzblp3oh.cyou^
 ||lilyk-fancy.goasrv.com^
+||limbaponcecharco.cyou^
 ||limbasmaoist.cyou^
 ||limbatalonsobud.cyou^
 ||limbycocking.cfd^
@@ -8649,7 +8650,6 @@
 ||lmd.goasrv.com^
 ||lmp3.org^
 ||ln9.8nkqg8j1iyn2vl63q2wbncx6x7b4m42f6p.cfd^
-||lngbsubepzkzj.space^
 ||lo842bh92z4zct.4tmyj6zv8gbh84fkezlm2tty.cyou^
 ||load.lolsauce.net^
 ||load.sstrk.green-acres.ae^
@@ -8675,7 +8675,6 @@
 ||lockersomagra.cyou^
 ||locust.ausrebellion.earth^
 ||lodijoella.goaserv.com^
-||lodxiphoidcalix.cfd^
 ||lody24.com^
 ||lofreespeaker.goaserv.com^
 ||lofterstertium.com^
@@ -8860,6 +8859,7 @@
 ||loop.bengali-sex-video.com^
 ||loopme.me4162254.notify6.com^
 ||lopcujih3eoi1coi7zvjqfm11hbv9.rest^
+||loppersmarli.cfd^
 ||lorymo.online^
 ||lottie.host^
 ||lourywising.cyou^
@@ -8891,16 +8891,15 @@
 ||ltz9uz37j63uip4nznu4q.9u4hi84rfghy9ybqhj.cfd^
 ||lu.v7gilco6oipt7y3ec5ybkpn6t55cf7zwy41zt.cyou^
 ||lu2vbbjz4tmmm8.6ygo1wvgfe6f5gg57mr3ggcq4.cyou^
-||lucarneindazin.click^
 ||lucidesapiens.go-static.info^
 ||luckyboy7527.goasrv.com^
 ||luckypreg.go-static.info^
 ||lucymillsonlife.goasrv.com^
 ||ludanbaijiale.goasrv.com^
-||lulavimunrind.com^
 ||luleburgazdh.goaserv.com^
 ||lulusdotcom.goasrv.com^
 ||lunar.infinitybet.win^
+||lunulehorstes.rest^
 ||lupon.media^
 ||lurersiodid.cyou^
 ||lustfulkitty.goasrv.com^
@@ -8918,7 +8917,6 @@
 ||lxwkl87ff2gyi.cle38jfzoop9fyii8rwgiy59hzi.cfd^
 ||ly7mqb9fkcojnt53ygj.h2bw8mf933ikjzquoruig.cfd^
 ||lyconery-readset.com^
-||lyjpncydkezlo.online^
 ||lynnekahunas.cyou^
 ||lynx.inovo.io^
 ||lynx.lumy.network^
@@ -8927,7 +8925,6 @@
 ||lzopmoas.in^
 ||lzoqkmi1y31n892ovon9kfx.oelup71j7mpj6ch4u.cyou^
 ||lzrbw9i3859xjj2.rest^
-||lzvqqhcotyllq.online^
 ||m.1xhutg27xghu8mhl6lnvh.cfd^
 ||m.6bnbt9kx42z2lrtz792qj8c.cyou^
 ||m.89cz84fg8ibw1r8x5l4qm8q.cfd^
@@ -8989,6 +8986,7 @@
 ||magpie.onething.org^
 ||maharmagbote.com^
 ||mahassvibccui.store^
+||mahdicroftslums.cfd^
 ||mail-relay.go-static.info^
 ||mail17.notifysrv.com^
 ||mailderef.mail.com^
@@ -9012,10 +9010,12 @@
 ||management.adxnow.com^
 ||manatee.wemaketechsimple.com^
 ||manbycus.com^
+||mandatenlodge.cfd^
 ||mandetwistyeller.cyou^
 ||mandrill.castingcollective.net^
 ||mandrill.hamptonbeach.live^
 ||mandrill.yellowfruit.co^
+||manhuascan.com^
 ||manlesssonderspetre.cfd^
 ||maphuahin.com^
 ||maple-grid.quiet-amber-cdn-63.workers.dev^
@@ -9024,6 +9024,7 @@
 ||marketdeathly.com^
 ||marketing.888.com^
 ||marlin.firstline.org^
+||marlyburette.cfd^
 ||marmoset.rocketlog.app^
 ||marmot.hippiemodernism.com^
 ||marmot.jfontana.fr^
@@ -9059,11 +9060,11 @@
 ||mccoysoutdoor.go-static.info^
 ||mckeesecon.goasrv.com^
 ||mcp.exoclick.com^
+||mcr5m226p1ykjb1nlfkgyf8mnl.cfd^
 ||mcurrentlysea.info^
 ||mdfo3nlo.xyz^
 ||mdj1234.go-static.info^
 ||mdlp.go-static.info^
-||mdmexclusives.com^
 ||mds.nipa.co.th^
 ||mdxybxkdzwvng.site^
 ||me-us.secure.goasrv.com^
@@ -9096,7 +9097,6 @@
 ||meganetamago.goasrv.com^
 ||meganti.goaserv.com^
 ||megarbdoficial.goaserv.com^
-||meiabiqzzqwsf.website^
 ||melasmaanapest.qpon^
 ||melban7.top^
 ||meldropmynas.cyou^
@@ -9107,6 +9107,7 @@
 ||membersdispatch.goasrv.com^
 ||memobook.go-static.info^
 ||mena-ar.global.goasrv.com^
+||mendtwa.com^
 ||meninnahiperativacrista.goaserv.com^
 ||meninxrespeak.cyou^
 ||mensagemdeaniversario.goaserv.com^
@@ -9133,6 +9134,7 @@
 ||mgp.jiroxkqcnymkrgm.cfd^
 ||mgtb.ifuckedyourgf.com^
 ||mgu6.3urey4vuq7fnpp.cyou^
+||mhdedwuoizacg.space^
 ||mhpy9etjz1tziwrznzmv.rest^
 ||miauerjacktar.rest^
 ||mibi.goaserv.com^
@@ -9152,7 +9154,6 @@
 ||mimingroofmen.cfd^
 ||mimosaavior.top^
 ||minchen0122.go-static.info^
-||mincingbegat.cfd^
 ||mine.torrent.pw^
 ||minecraftcodes.info3164603.notifysrv.com^
 ||mini.notifysrv.com^
@@ -9184,11 +9185,11 @@
 ||mkaff.com^
 ||mkegrnpeaaldz.space^
 ||mkhnjpxt1jnpql.cfd^
+||mkxf1bjz7f19k6umzb.cfd^
 ||mkyebumhdrhsg.store^
 ||ml5.goaserv.com^
 ||mlbam.go-static.info^
 ||mlc.auth.goaserv.com^
-||mlohwiokwpuuf.space^
 ||mm.4z8b6b5uix2nz3645.cyou^
 ||mm6ij.36ynxfq51xpkmc.cfd^
 ||mmddervkdtpae.website^
@@ -9200,6 +9201,7 @@
 ||mnesticwiros.cfd^
 ||mngr.kcolb.site^
 ||mnqh.429men.com^
+||mob.hr^
 ||mobads.baidu.com^
 ||mobicom18.goasrv.com^
 ||mobidram.goasrv.com^
@@ -9221,6 +9223,7 @@
 ||modernisethemes.goasrv.com^
 ||modip.goaserv.com^
 ||modspacebillpay.goasrv.com^
+||moilsdinical.rest^
 ||moirabushier.com^
 ||moitherdatchaschuted.cyou^
 ||mojabajka.goasrv.com^
@@ -9249,7 +9252,6 @@
 ||monkey.compulsivo.co^
 ||monkey.tschira-jugendakademie.info^
 ||montmena.top^
-||monveikmztzas.website^
 ||mook.goasrv.com^
 ||moomindani.goaserv.com^
 ||moondogwhindle.cfd^
@@ -9288,6 +9290,7 @@
 ||mpp.go-static.info^
 ||mpu6mn15u35xeeif.rest^
 ||mq.u2th3xx9uhb18i8ij9.cyou^
+||mqopjpieylrxl.online^
 ||mqvnmbgburfti.website^
 ||mred.go-static.info^
 ||mrskin.com^
@@ -9307,13 +9310,11 @@
 ||mtur.goasrv.com^
 ||mty.goaserv.com^
 ||mucosaldownlie.com^
-||mudircotrine.cfd^
 ||mukrirumpy.cyou^
 ||mukundapur.go-static.info^
 ||mule.caddyserver.com^
 ||mule.pricelessai.com^
 ||multiplayer-games.net^
-||mumbleriodid.com^
 ||munch.tian.go-static.info^
 ||muoqe.bxn1hl237xzjftye.cyou^
 ||murallyhuashi.casa^
@@ -9324,12 +9325,12 @@
 ||musikkenanganmp3.goasrv.com^
 ||musitaorunokouka.blog54.go-static.info^
 ||muslimin40porf.goaserv.com^
+||muthinwoven.rest^
 ||muvflix.com^
 ||mv.outbrain.com^
 ||mvwz12g.ck28b4tzqbbgw1.cfd^
 ||mweb-hb.presage.io^
 ||mwjm.ejro4hzkmjcw1zj9p.cfd^
-||mwrutgwpxcbny.online^
 ||mx.g6phvtykhwqukf3qr7g6.cyou^
 ||mx6.3pornhere.com^
 ||mxhmutemeuuxt.online^
@@ -9346,6 +9347,7 @@
 ||my.shymilftube.com^
 ||my.toruftuiov.com^
 ||mya.bzcorp.site^
+||myatonyprotectshangan.cyou^
 ||mybestdc.com^
 ||mydirtyhobby.com^
 ||mydomainbest.com^
@@ -9399,7 +9401,6 @@
 ||na11.go-static.info^
 ||na54.go-static.info^
 ||na55.go-static.info^
-||naamcaicklecancrum.cyou^
 ||nabauxou.net^
 ||nabpcwbnhpgcw.site^
 ||nakedreel.com^
@@ -9420,11 +9421,9 @@
 ||nbbquoefgjyoe.website^
 ||nbgppyealkeke.website^
 ||nblmscvqbqtdw.website^
-||ncpvujvccobra.online^
 ||ndateachers.goaserv.com^
 ||ndcomemunica.com^
 ||ndl.goasrv.com^
-||ndzsjypmnsssh.site^
 ||ne.8kjqhjz82xu6fb4b4516829.cfd^
 ||nebula-lima-peru.go-static.info^
 ||necrytalkie.goasrv.com^
@@ -9435,6 +9434,7 @@
 ||neptuntrack.com^
 ||net.contoscn.com^
 ||net.contoseroticoscnn.com^
+||net.geo.opera.com^
 ||netcpms.com^
 ||netlife.demdex.net4615884.notify6.com^
 ||netshop.go-static.info^
@@ -9525,6 +9525,7 @@
 ||nn5265.go-static.info^
 ||nn6.wyptkhovqvkjw246ff9w8oyx.cyou^
 ||nnbexothl9u.v77yjwi1bu9nr1fz.cfd^
+||nnblgilknrkjh.website^
 ||nnhbioy3.fco1u2pjwizef1ygcz3.cyou^
 ||no.b2y3rzupkbr1elvb3qyy65x3tl.cyou^
 ||noagentfees.com^
@@ -9536,8 +9537,6 @@
 ||nol7po.7tlzfijpvkq1vbcu4jqq44.cyou^
 ||nomadsbrand.com^
 ||nomadsfit.com^
-||nomeclimate.com^
-||nonuserlazaret.cfd^
 ||noohapou.com^
 ||nope.arabxforum.com^
 ||nope.xn--mgbkt9eckr.net^
@@ -9564,12 +9563,11 @@
 ||nozwenvmjoafx.website^
 ||np4fg.4wm2uu5mc3ybgjl7ku2jpe5.cyou^
 ||npbvqqkpuele.cdnvideo3.com^
-||npeniscmorrnz.online^
-||npfxodesmouls.cfd^
 ||nqaaevcimwrep.online^
 ||nqqv.1y4tp8bek3vq5ctlwll8lp71.cyou^
 ||nrch.goaserv.com^
 ||nrhan.goaserv.com^
+||nrl.com^
 ||nrymq21z3xz.qe18u1qxviwlwyp9i.cfd^
 ||ns1.goasrv.com^
 ||ns1.thetbull.com^
@@ -9597,7 +9595,6 @@
 ||nug2lfj23b7vtv.rest^
 ||nuggetyloggia.qpon^
 ||nugh2om.txxx.com^
-||nugvhhmrrgcrs.space^
 ||nuttersjundies.com^
 ||nuxp9z1wl15ve2.rest^
 ||nvjk.faptor.com^
@@ -9616,7 +9613,6 @@
 ||ny4xim.j6xioh9leoc4etmhjrqmpof2.cyou^
 ||ny9u56zrr11g64cf.v259u9gbo2cejv.cyou^
 ||nyam.nyammmmm.xyz^
-||nycsmkzszpxdk.site^
 ||nyezcpzoyxopp.website^
 ||nyfa-images.reviveservers.com^
 ||nyfoodlicense.goasrv.com^
@@ -9675,6 +9671,7 @@
 ||odds.vebo.xyz^
 ||oebubal.qpon^
 ||oeek8g45jfee22ciuri.3gxlk4mizrtt56.cfd^
+||oemawhjbxxsku.online^
 ||oeuvreswetbirdcynism.cfd^
 ||ofbtrorzo.in^
 ||offer-extensions.com^
@@ -9698,6 +9695,7 @@
 ||ogolfwen.goasrv.com^
 ||ogtrk.net^
 ||oh-i-ah.goaserv.com^
+||ohgomjbaj.de^
 ||ohl8.j2nt9i6wbey18eyrve3rmm27jx8lkr.cyou^
 ||ohvbdellid.cfd^
 ||ohywpbwx.phot75oo1n61nv3fpln63l3g6k.cyou^
@@ -9722,7 +9720,6 @@
 ||ok.429men.com^
 ||ok.fapnow.xxx^
 ||ok.transhero.com^
-||oksfncvemiidr.online^
 ||okumura-shoten.go-static.info^
 ||okurka.xxxdasi.net^
 ||old.rtxplatform.com^
@@ -9754,7 +9751,6 @@
 ||onani.goaserv.com^
 ||onclicktop.com^
 ||one-name-studio.com^
-||oneismpastors.com^
 ||ongakukei-matome.go-static.info^
 ||ongoingpipals.com^
 ||online3209271.notifysrv.com^
@@ -9770,11 +9766,9 @@
 ||ookris.oferty-kredytowe.pl^
 ||oolrlf37brpl38jmjl6.oe986qm1y1f18b2zv.cyou^
 ||oomycetes.goaserv.com^
-||oooarjqhtqaei.online^
 ||ooomnomnomnom.goaserv.com^
 ||oopatet.com^
 ||ooproxy.azurewebsites.net^
-||ooquchimqwicx.space^
 ||ooredoo.goaserv.com^
 ||ootidbaleys.cfd^
 ||oovnncozruz8bn9.mfwg1299ek6tjegle68fv.cyou^
@@ -9784,10 +9778,12 @@
 ||opeluobelias.com^
 ||open.e.kuaishou.com^
 ||openadserving.com^
+||openalternative.co^
 ||openlyscuftviti.cyou^
 ||openrtb.tds.bid^
 ||openx.mondiale.co.uk^
 ||openx.tiesraides.lv^
+||opera.com^
 ||ophoacit.com^
 ||opp.el2wru5b6xrup1iv7y9ujwkz9o47prev4.cyou^
 ||opt.ximad.com^
@@ -9819,6 +9815,7 @@
 ||osm-onead.cdn.hinet.net^
 ||osmgamecheats.goaserv.com^
 ||osnabrueck.go-static.info^
+||ostentxylyl.rest^
 ||ostrich.getschools.org^
 ||ostrich.hegic-tokenizer.co^
 ||ostrich.pergaudiaadastra.de^
@@ -9865,7 +9862,6 @@
 ||ox8.topsexhdvideos.com^
 ||oxu24.com^
 ||oxuo84nyp3v.8oglbl4zlr76m7ncgjig693kleh.cyou^
-||oxyazoportate.cfd^
 ||oxysomeramps.cyou^
 ||oyeletmalted.rest^
 ||oz5uwflvlvwxi4z3jhgc2hxy.cfd^
@@ -9874,8 +9870,6 @@
 ||ozoj.com^
 ||ozpnmwkzyvazx.store^
 ||ozu9c8rlygo8zj8xy4hr.kecit2rc5pnzwcumye.cyou^
-||ozubfcjldboki.site^
-||ozvodrap.de^
 ||p.2u7lxnzc19kzk9jixcmf.cyou^
 ||p.39jqf4pjf8l2yr93powx.cyou^
 ||p.41yrolo837ewwb72un48.cfd^
@@ -9955,7 +9949,6 @@
 ||panther.thestocks.im^
 ||panther.tigil.rs^
 ||panther.uchijapan.com^
-||panungsouses.cyou^
 ||panzersdardani.qpon^
 ||papathram.cfd^
 ||paperglitter.goasrv.com^
@@ -10010,7 +10003,6 @@
 ||paxxfiss.com^
 ||paychat.fuse-cloud.com^
 ||pbcs.realtor.com^
-||pbdhscnrpbzxg.space^
 ||pbs.adksrv.com^
 ||pbs2.adksrv.com^
 ||pc172.goaserv.com^
@@ -10018,14 +10010,11 @@
 ||pc249.goasrv.com^
 ||pc888.goaserv.com^
 ||pcash.imlive.com^
-||pcifijnird.de^
 ||pdgpnhkixqobm.online^
 ||pdirect02.goasrv.com^
 ||pdumoontrmwtd.space^
 ||pe-intelesul-tuturor.go-static.info^
 ||pe.video.search.goasrv.com^
-||peacefulcandy.me^
-||peacefulcandy.org^
 ||peacefulleaf.blog.go-static.info^
 ||peafowl.prod.fyi^
 ||peak.state.goaserv.com^
@@ -10066,11 +10055,11 @@
 ||petriegourds.cfd^
 ||peugeot-uk-en.go-static.info^
 ||peugeot-uk-en.goaserv.com^
+||pexels.com^
 ||pffpntfwtewji.website^
 ||pfk76w8wt5fttrz9y.rest^
 ||pgfnciyodtbsm.store^
 ||pghw.fapnow.xxx^
-||pgjkzudcnwyzk.online^
 ||ph-query-1.looksmart.com^
 ||ph.53y58p9v68otrl.cfd^
 ||ph.hp.go-static.info^
@@ -10094,6 +10083,7 @@
 ||phoneupstandingcatholic.com^
 ||phongzahrun.goasrv.com^
 ||phoniex.toutiao.com^
+||phoningnapoo.rest^
 ||phoobsoo.net^
 ||phoognol.com^
 ||phosphorus.goasrv.com^
@@ -10121,6 +10111,7 @@
 ||pilhanhati.go-static.info^
 ||pilt.goasrv.com^
 ||pimpandhost.com^
+||pinalesazulite.cfd^
 ||pinniped.quarantinecup.live^
 ||pinniped.resist.bot^
 ||pinniped.spacecountdown.com^
@@ -10196,7 +10187,6 @@
 ||playwire.com^
 ||plc7owleb.tbllrej.com^
 ||pleasetrack.com^
-||plkjrlefwrdtd.site^
 ||plkvmvifhdyzo.online^
 ||ploczvfjxuaxf.space^
 ||plotedishome.rest^
@@ -10233,7 +10223,6 @@
 ||ponicabysenchuse.cfd^
 ||pool.supportxmr.com^
 ||pootchimergrander.cfd^
-||pootytacanahatless.cfd^
 ||pop.lovingsiren.com^
 ||pop.nexusbytes.com^
 ||pop.tbllreg.com^
@@ -10254,6 +10243,7 @@
 ||porcupine.dvresolve.com^
 ||porn18.me^
 ||porndeals.com^
+||porngames.adult^
 ||pornhb.me^
 ||pornhub-sexfilme.net^
 ||pornjustx.com^
@@ -10273,12 +10263,11 @@
 ||portal-emea.goasrv.com^
 ||portal.ac.goaserv.com^
 ||portal.goasrv.com^
-||poseurstariri.com^
 ||postback1win.com^
 ||postnl-delivery.reviveservers.com^
 ||postnl-images.reviveservers.com^
 ||potenceblebsyuans.cfd^
-||potfulsunwrest.click^
+||pothuntdoodia.cyou^
 ||pottedresilephloxin.cfd^
 ||powantoke.rest^
 ||powksrujygbog.site^
@@ -10300,7 +10289,6 @@
 ||pqj.qe5wr5upzce3gz2.cyou^
 ||pqmv5xir9y5zb6h.rest^
 ||pqooztnzwrtbk.store^
-||pqqwggkifycug.online^
 ||pqy5.i4pkim36jpk877.cyou^
 ||pr-application-form.goaserv.com^
 ||pr.862fenimore.com^
@@ -10334,7 +10322,6 @@
 ||prf.hn^
 ||prias.everydayporn.com^
 ||prieflatmanpurlin.cfd^
-||prierbloopagalena.cyou^
 ||prijsknallers.go-static.info^
 ||primate.logology.co^
 ||primate.oleggera.com^
@@ -10373,7 +10360,6 @@
 ||proxena-images.reviveservers.com^
 ||proxena-secure.reviveservers.com^
 ||prsogokfqspc.cdnvideo3.com^
-||prwchbbjafhxm.site^
 ||ps1.reallifecam.to^
 ||ps2.camcaps.to^
 ||psaugourtauy.com^
@@ -10386,7 +10372,6 @@
 ||psonstrentie.info^
 ||pssy.xyz^
 ||pstlzvltrtruj.space^
-||psuyxkbtjfcai.site^
 ||pt.8ttuixrvpq1qcjbih.cyou^
 ||pt.desi69.cyou^
 ||pt.momclips.cyou^
@@ -10448,6 +10433,7 @@
 ||pushpop.nativeads.com^
 ||pussl48.com^
 ||pussy.org^
+||pussyspace.^
 ||pv.95bvt11mgwlw1lz8b.cyou^
 ||pv.y1zimblqx6vm2jbpw.cyou^
 ||pvl.whwxom4lv2qume97.cyou^
@@ -10456,6 +10442,7 @@
 ||pw.el5mkglr9e8cuxn8f.cyou^
 ||pw.wpu.sh^
 ||pwkc.qk2fqqtx7p3r7nl.cfd^
+||pwtreetampicuris.cyou^
 ||px.8yfpe8h8ym534jk7g8.cyou^
 ||px.f89mnmlqrkpj3uk82v.cfd^
 ||px9.nuderedtube.com^
@@ -10492,7 +10479,6 @@
 ||qa.xxmvideos.club^
 ||qacad.goasrv.com^
 ||qahr.goasrv.com^
-||qamncwzytwvil.online^
 ||qatarvisitor.goaserv.com^
 ||qaz52ewww.goaserv.com^
 ||qb3u648.h3gg24yvh9f1m9m4.cyou^
@@ -10532,18 +10518,16 @@
 ||ql.cvciz8ityuz4g99ybionlol.cyou^
 ||ql5jp3luz.b6o9jywui2cboqlj.cyou^
 ||qlp.czfhou822nye2zwuotpoxm.cyou^
-||qmcjqrtnoxbmi.space^
 ||qmy3lj9.2kym81ng2zefcxinqm.cyou^
 ||qn-5.com^
+||qngi4le5l43ro7j.cfd^
 ||qnkmrr8k724.kzecc6yuloy9gt.cfd^
-||qnomlcnezgqes.space^
 ||qnpj414hrb.ucf6jt7m78315ve.cyou^
 ||qoewovfmkn4rw3u.rest^
 ||qolgij8.9869r9ozvocnifb55pe.cfd^
 ||qoqh.com^
 ||qoydtxdfmwlwn.store^
 ||qppbh3z.im1m7xtl6krbfjfjx41.cyou^
-||qqhcvfbqfsrdh.space^
 ||qqirqhwaarzid.website^
 ||qqn321tkkukveng7zggbgihzv.cfd^
 ||qqvcouthy.qpon^
@@ -10564,7 +10548,6 @@
 ||quanxunbocaidaohang.go-static.info^
 ||quanxunwang168.goasrv.com^
 ||quaomendubodehouguo.goasrv.com^
-||quauouedezpri.online^
 ||que.digital.goaserv.com^
 ||quedfulanepia.rest^
 ||queerbbpartying.goaserv.com^
@@ -10572,15 +10555,12 @@
 ||queretaro-city.goasrv.com^
 ||questico-ads.reviveservers.com^
 ||question.hot-step-mom.com^
-||quickangle.me^
 ||quinitejuanfreeway.cyou^
 ||quisfitykytao.website^
 ||qulvebgvteimi.site^
-||quoinedpyaemia.cyou^
 ||quplflot2oqqr.2qhqbjh9nlvpy5.cfd^
 ||quran-sonni.go-static.info^
 ||qutmzl.t3gvot8nxp7z3cb9vri8r.cfd^
-||qutzpisro.in^
 ||qv.kbxukt3mmjflj7vj3t74gw73t.cyou^
 ||qvp41c12i4op2.mg2z5bcv3q2pik.cyou^
 ||qwgn27.42x3177nnbzyrne5nprib.cyou^
@@ -10592,7 +10572,6 @@
 ||qxlpapxyvthde.site^
 ||qxvozf1h4.lc92nnt464lq3n1vbk1.cfd^
 ||qxx8j3z2vnu1e3.e4obp715nx9rlp.cyou^
-||qyaozxmpwocqb.online^
 ||qyqtmtssfmtbj.site^
 ||qyvnmpjsrhodd.online^
 ||qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou^
@@ -10641,7 +10620,6 @@
 ||rabbit.upwardhomes.net^
 ||raccoon.alexanderssonlaw.com^
 ||raccoon.jaronheard.com^
-||raccoonrain.com^
 ||racistsmorrapeele.cyou^
 ||rackedscurfcarrizo.cfd^
 ||raegunwear.goasrv.com^
@@ -10660,6 +10638,7 @@
 ||rallantynethebra.com^
 ||rallycross.goasrv.com^
 ||ramrodspilawsunheedy.cyou^
+||rancorpoldron.cfd^
 ||randuff.goaserv.com^
 ||randysonlaercio.go-static.info^
 ||raordukinarilyhuk.com^
@@ -10668,7 +10647,6 @@
 ||rathebecalms.qpon^
 ||raven.konquadrat.de^
 ||raven.omamao.ch^
-||ravimannify.cfd^
 ||raw.githubusercontent.com^
 ||rb.umspecrek.ru^
 ||rbfour.bid^
@@ -10751,7 +10729,6 @@
 ||reklammen.spellchecker.lu^
 ||relationshipcourseably.com^
 ||relaxesbalsa.cyou^
-||reliablecandle.com^
 ||reliablecherry.com^
 ||religionislamica.goasrv.com^
 ||reload.hotscopes.org^
@@ -10765,6 +10742,7 @@
 ||remote.goasrv.com^
 ||remote.hubhubhub.name^
 ||reopenshelly.cfd^
+||replaytitterquet.cfd^
 ||repo.goaserv.com^
 ||report.seznamzpravy.cz^
 ||reporting.notify6.com^
@@ -10816,6 +10794,7 @@
 ||rhinoceros.valeriaborgese.it^
 ||rho3ihhlouug529z8eneu.rest^
 ||rhombusrefuses.cyou^
+||rhstzrjzvgals.space^
 ||rhzr5czp2hbcpzvv42uu.cfd^
 ||ribatblarneyguinean.cyou^
 ||ribozamastsxref.cfd^
@@ -10834,10 +10813,10 @@
 ||ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou^
 ||ritzumafma.com^
 ||rivistacuore.goasrv.com^
+||rjdwxgiafvuxq.website^
 ||rjk9vfk85efl.4cnfwgmc5eifbrnq291p.cyou^
 ||rjle49325v7qi.v6342gycmzrxcpri1kf.cyou^
 ||rkb7t1k65qf7gxfhvvl9vyxjoyie2.rest^
-||rkohvhoaubrbr.site^
 ||rlcynp4wv5t.3r3zok58ihon3teu7vvggt.cfd^
 ||rlk4y8.un22yjchcln2cvp4tpwwyic97b5.cyou^
 ||rlum.eg8vphxgwkbi7331o6tqv2gxwzrwe.cyou^
@@ -10888,6 +10867,7 @@
 ||rott.mazlspqnn.ru^
 ||rotundotorma.cyou^
 ||routes.name^
+||routesdeepish.cfd^
 ||routeumber.com^
 ||roverinvolv.bid^
 ||row1b1m65f1hvzln93eq.mj5b3nqi3qz5nq.cyou^
@@ -10896,7 +10876,6 @@
 ||rpbmq.1lqo9rl9394bqo5opcbq6rfmxg3z2.cfd^
 ||rpc-mainnet.matic.quiknode.pro^
 ||rpc.ankr.com^
-||rpf9koe6k15rru.cfd^
 ||rpngzu5.ok3p32vy55xz4j6irln4fybyee7.cyou^
 ||rptthighed.cfd^
 ||rq6jn.i5n7j18plvvgkw4fg4ukbmzxhb9fz.cfd^
@@ -11519,6 +11498,7 @@
 ||rubird.ru^
 ||rubylife.go2cloud.org^
 ||rudderwebmy.com^
+||ruiyrttvseeyv.website^
 ||rule34hentai.net^
 ||rumble.com^
 ||run.go-track.net^
@@ -11543,7 +11523,7 @@
 ||rwdv.asianxhub.com^
 ||rwk7fnqxfzbxnwvn2nzub.viyr17ibxj6h96.cyou^
 ||rx.link^
-||ryiptkmtizeev.space^
+||rxvlamguhhffm.site^
 ||ryyw55wzjqrvh2v6obvo.e19tgpeowj9otr5h.cfd^
 ||rz56vu65.q1bpm4qck5wqbx8nfgekz8kv81fk.cyou^
 ||rzbjehkgfkpuv8zhr1j.fmkqwuw1v2ynmbgkt.cyou^
@@ -11737,6 +11717,7 @@
 ||sabalosaukletswanhap.cyou^
 ||sabbatsslighty.cfd^
 ||sabobic.go-static.info^
+||saboom.com.pccdn.com^
 ||safemls.mfrmls.go-static.info^
 ||safeny.goasrv.com^
 ||saftlyshah.rest^
@@ -11748,6 +11729,7 @@
 ||sailfish.kentcdodds.com^
 ||sailfish.the-psychedelicatessen.com^
 ||sailfish.youracademycommunity.com^
+||sailthru.com^
 ||sajousmerels.com^
 ||salaambrekkletg.cfd^
 ||salamander.augmentedmind.io^
@@ -11782,9 +11764,9 @@
 ||saprouter.notifysrv.com^
 ||sarugbymag.co.za^
 ||sasa.kinablues.site^
-||sasdboyfttaqs.online^
 ||sasontnwc.net^
 ||sat.fevilsor5.net^
+||satingpottery.cyou^
 ||satisfiednews.com^
 ||satmon.neekstore.com^
 ||saucon-sponsors.streetinteractive.com^
@@ -11794,6 +11776,7 @@
 ||sawfish.hxd-lab.de^
 ||sawfish.loqbooq.app^
 ||sbbanner.com^
+||sbitany.com^
 ||scallop.productionrails.com^
 ||scallop.vav.link^
 ||scaredframe.com^
@@ -11801,7 +11784,6 @@
 ||schedule.hunter-news.com^
 ||schewa.goasrv.com^
 ||sciotperloirwirling.cfd^
-||scooperardella.cfd^
 ||scorpion.clare.ink^
 ||scorpion.gamedao.co^
 ||scottk.hubhubhub.name^
@@ -11809,7 +11791,6 @@
 ||screenov.site^
 ||scripts.eroticmv.com^
 ||scybrvecnzapm.site^
-||scyphimurlock.cfd^
 ||sdegwynml.bmaci.me^
 ||sdg.fwtrck.com^
 ||sdk-demo.1rtb.net^
@@ -11824,7 +11805,6 @@
 ||se05.biz^
 ||seabd.bco.goaserv.com^
 ||seaegreen.goasrv.com^
-||seafoambaft.cfd^
 ||seagirl1986.goasrv.com^
 ||seahorse.brightwayhealth.org^
 ||seahorse.dexterityvisuals.com^
@@ -11856,6 +11836,7 @@
 ||seeksgironny.com^
 ||seembey.rest^
 ||seeneey-rlz.goasrv.com^
+||seiningspanged.rest^
 ||sekereepeeist.cyou^
 ||selby.go-static.info^
 ||seleccionoperacion.emtelco.goaserv.com^
@@ -11937,6 +11918,7 @@
 ||server2.co.orange.goaserv.com^
 ||server7.notifysrv.com^
 ||serveris.lnk.lt^
+||service.hotstar.com^
 ||servicer.mgid.com^
 ||serving.adopsify.com^
 ||serving.alcancemg.com^
@@ -12000,9 +11982,6 @@
 ||sheep.peterfowler.com^
 ||sheep.pixair-survey.com^
 ||sheep.vaxstandby.com^
-||sheepheath.me^
-||sheeptulip.com^
-||sheets.googleapis.com^
 ||sheila.goaserv.com^
 ||shein.es.goaserv.com^
 ||sheklak-smile.goasrv.com^
@@ -12051,6 +12030,7 @@
 ||shovescushatsanglice.cyou^
 ||shrewdywagesaflame.cfd^
 ||shticksnorse.cfd^
+||shuckedremerge.cfd^
 ||shypublishedeternity.com^
 ||sidestarwinderjpn.goaserv.com^
 ||sidlersmisses.cyou^
@@ -12087,7 +12067,6 @@
 ||sitemap.goasrv.com^
 ||sitepageflow.com^
 ||sitimasfufastiess.goaserv.com^
-||sjiyncspmuzzf.online^
 ||sjycat9090.go-static.info^
 ||sk.429men.com^
 ||sk.4wank.com^
@@ -12103,6 +12082,7 @@
 ||sk.zatube.com^
 ||skarzysko-kamienna.go-static.info^
 ||skeojagroup.help^
+||skewlmakouamuffled.cyou^
 ||skgotdzbcelvz.site^
 ||skimereshunbromize.cfd^
 ||skimresources.com^
@@ -12113,15 +12093,17 @@
 ||skunk.gameworkersolidarity.com^
 ||skuunspvkldcs.online^
 ||skycheats.com^
+||skyprivate.com^
 ||slalomsoutlook.cyou^
 ||slatecharm.co^
 ||sleezyduppy.cfd^
 ||slit.lewd.rip^
+||slitterbolognaengulfs.cfd^
 ||slotscity.g2afse.com^
 ||sludderhussy.com^
+||slugashake.rest^
 ||slungesysoutpretil.cfd^
 ||sm-rtb-useast.zmdvideo.com^
-||smackeepettles.rest^
 ||smallanywhere.com^
 ||smart-placements-sdk.ex.co^
 ||smart-trbritishcouncil1940.db.em2.goasrv.com^
@@ -12160,12 +12142,12 @@
 ||snvdrsrszucir.site^
 ||snyersvp.cfd^
 ||snymzzncolaia.website^
+||soberlynittier.rest^
 ||sochinenie.goasrv.com^
 ||socialdate.me^
 ||socialsex.biz^
 ||soclefumantconed.cfd^
 ||sodefender.pro^
-||sodomephetecrucial.cfd^
 ||software.goasrv.com^
 ||softwarearea.go-static.info^
 ||softwarelicense.goasrv.com^
@@ -12191,6 +12173,7 @@
 ||sosalkebab.com^
 ||sourcegraph.notifysrv.com^
 ||sousefulhead.com^
+||sovpnrfexyvnm.website^
 ||sp-mms.weather.com^
 ||sp.kaizclick.com^
 ||sp.lenspk.com^
@@ -12206,7 +12189,6 @@
 ||spanish.notifysrv.com^
 ||spanpromo-link.com^
 ||sparkenergypayments.go-static.info^
-||sparklevirilecephas.cfd^
 ||sparrow.carol.gg^
 ||sparrow.uitvaartzorg-vanraemdonck.be^
 ||sparrow.workingincontent.com^
@@ -12253,7 +12235,6 @@
 ||sponsors.teethtalkgirl.com^
 ||sponsors.vvng.com^
 ||sponsors.weedweek.com^
-||spooneyagamous.com^
 ||sports-tab.com^
 ||sportsandrecreation.goasrv.com^
 ||sportsbyte.go-static.info^
@@ -12265,7 +12246,6 @@
 ||spstore.goaserv.com^
 ||spstt.goaserv.com^
 ||spunorientation.com^
-||spurdogpeonesclite.cyou^
 ||spush.olmiweb.com^
 ||spy.epornleak.com^
 ||spy.taboo-game.com^
@@ -12275,7 +12255,6 @@
 ||squid.adart.cc^
 ||squid.antevo.com.au^
 ||squirrels.getsquirrel.co^
-||sqyrkejvrbcjc.online^
 ||srdvhznbuyflk.space^
 ||srgwrgwqrfqr.bingato.com^
 ||srn.goasrv.com^
@@ -12305,6 +12284,7 @@
 ||stage.exartb.com^
 ||staging.tbadni.com^
 ||staldereeten.qpon^
+||stallergleys.rest^
 ||stanzytkyx.com^
 ||starfish.taskflow.io^
 ||stark-summer.goaserv.com^
@@ -12315,6 +12295,7 @@
 ||starmusiq.goasrv.com^
 ||starozitnosti.go-static.info^
 ||start.parimatch.com^
+||startpage.com^
 ||stat.guidebot.org^
 ||stategovernor.goasrv.com^
 ||statejobs.go-static.info^
@@ -12815,7 +12796,7 @@
 ||streaming.leightonbroadcasting.com^
 ||streamvault.top^
 ||streamyourvid.com^
-||striatejami.click^
+||stripchat.com^
 ||stripe.rs-1028-a.com^
 ||stst5821.wp.go-static.info^
 ||stubaier-gletscher.goasrv.com^
@@ -12840,6 +12821,7 @@
 ||subrabonedry.cyou^
 ||subs.vingd.com^
 ||subscribe.notifysrv.com^
+||subsignbiblos.cyou^
 ||success.ctobsnssdk.com^
 ||sudoku24.rumbleapp.gg^
 ||sudoku25.rumbleapp.gg^
@@ -12848,8 +12830,10 @@
 ||sudoku35.rumbleapp.gg^
 ||suita-kyokai.goaserv.com^
 ||sunflowerbright106.io^
+||sunnismappert.cfd^
 ||sup.srvtax.com^
 ||supahastler.click^
+||supenyzodadexy.com^
 ||super-fagboy.go-static.info^
 ||superadexchange.com^
 ||supergt.go-static.info^
@@ -12900,7 +12884,6 @@
 ||sw.wpushorg.com^
 ||swallow.pelias.io^
 ||swan.visualma.com^
-||swangarden.pro^
 ||sweet-time.go-static.info^
 ||swidgenoetian.cfd^
 ||swift.avenue.so^
@@ -12917,8 +12900,6 @@
 ||swordfish.thefloofs.com^
 ||swordtail.hnh.digital^
 ||swordtail.rockface.io^
-||sxcbqshqpgdhj.site^
-||sxzosoollowvm.online^
 ||sybille.hubhubhub.name^
 ||syconesglue.qpon^
 ||sydcabegidwsg.store^
@@ -12959,7 +12940,6 @@
 ||syra.goasrv.com^
 ||sysadmin.exasrv.com^
 ||systyleeffront.cyou^
-||syuudthurhdfj.site^
 ||szdikxkbkfcwd.store^
 ||t.3kpe67e6picnqfpzpp.cyou^
 ||t.92b94jt6icqlrxmoipg.cfd^
@@ -13052,7 +13032,6 @@
 ||talosprinciple.go-static.info^
 ||tambacsleung.com^
 ||tandylists.cfd^
-||tankbijasal.click^
 ||tanoshimida.goaserv.com^
 ||tanouplying.cyou^
 ||tantractium.com^
@@ -13131,6 +13110,7 @@
 ||tenchan.goaserv.com^
 ||tenebraenonmoriatur.goasrv.com^
 ||tentagesidlingmusard.cyou^
+||tepalbdletitles.cfd^
 ||tergacandent.cfd^
 ||termedbuyersevacue.cyou^
 ||termite.queerburners.org^
@@ -13146,6 +13126,7 @@
 ||testing.tbllad.com^
 ||testrole.care^
 ||testshop.notifysrv.com^
+||tetchgags.rest^
 ||teweldooket.com^
 ||tex5e55cmhm9z39w95in.7hro3o5ec3wg91zgyzj.cyou^
 ||text.lf1.go-static.info^
@@ -13201,7 +13182,6 @@
 ||thomasalthoughhear.com^
 ||thouptoorg.com^
 ||threatstwistlebashes.cyou^
-||thripeldegrees.rest^
 ||thumb.go-static.info^
 ||thunkin.cfd^
 ||ti.q8vfjfhk8htwl58lyugqebxhy1nbrnpctzmc8f.cyou^
@@ -13218,7 +13198,6 @@
 ||tick.sculch.app^
 ||tick.weg.plus^
 ||tidbitkashima.com^
-||tiewigusurper.cfd^
 ||tiffanysatchel.cyou^
 ||tifptxvtraamu.store^
 ||tiger.melissajclark.ca^
@@ -13314,11 +13293,13 @@
 ||tools.wizaz.pl^
 ||topcapfremtburbark.cfd^
 ||topclickguru.com^
+||topmenpoppets.cyou^
 ||toptoys.store^
 ||torcherdorab.rest^
 ||torneocopadelrey5.goasrv.com^
 ||toro.d.goasrv.com^
 ||toro.goasrv.com^
+||toroidsuptie.cfd^
 ||torreharm.blog76.goaserv.com^
 ||torrent-2011.goaserv.com^
 ||tortesrakeryplatery.cyou^
@@ -13335,6 +13316,7 @@
 ||toutlalphabet2.goaserv.com^
 ||toutsurlatelerealite.go-static.info^
 ||touzleclasses.cyou^
+||towghtbean.rest^
 ||toye44404.goasrv.com^
 ||toyotaperformance.goaserv.com^
 ||tp.2uncv38fn1lvnm.cyou^
@@ -13611,7 +13593,6 @@
 ||trd.ud-corp.com^
 ||treadoption.goaserv.com^
 ||tredir.go.com3717259.notifysrv.com^
-||treedrizzle.me^
 ||treefrog.kaffeknappen.no^
 ||treefrog.mii-chi.app^
 ||treefrog.walkingwithdaddy.com^
@@ -13625,6 +13606,7 @@
 ||trinidad.home.goaserv.com^
 ||trinidadandtobagolegalrights.go-static.info^
 ||trinity.notifysrv.com^
+||triplcoolant.cyou^
 ||trk-access.com^
 ||trkbng.com^
 ||trkless.com^
@@ -13650,6 +13632,7 @@
 ||truthfulsensor.com^
 ||truthjihad.go-static.info^
 ||truthjustice.goasrv.com^
+||truthsocial.com^
 ||truthtraff.com^
 ||try.notifysrv.com^
 ||try.opera.com^
@@ -13685,7 +13668,6 @@
 ||tunadoseantigos.go-static.info^
 ||tundrafolder.com^
 ||tunlandporotic.cyou^
-||tuoqmnovlprbz.space^
 ||tuplaymobilcustom.go-static.info^
 ||turb0translation.goasrv.com^
 ||turbidblowgun.qpon^
@@ -13704,7 +13686,6 @@
 ||turtle.mushtache.com^
 ||turtle.sid.scot^
 ||tusla-candidate.goasrv.com^
-||tusmutnzdimtv.online^
 ||tutifri.goaserv.com^
 ||tutihumazu-asiato.go-static.info^
 ||tutoratoonline.orientamente.goaserv.com^
@@ -13719,7 +13700,6 @@
 ||tv-manager.goaserv.com^
 ||tv-mexico-dona-yuya-apps.es.goaserv.com^
 ||tvkzppw3v8xtui7kwij.cfd^
-||tvviphfcsqirl.online^
 ||tw-investors.go-static.info^
 ||tw.f9op3qm6hjpej95.cfd^
 ||tw.goasrv.com^
@@ -13782,7 +13762,6 @@
 ||ubbcluj.go-static.info^
 ||ublockpop.com^
 ||ublxx2.7cq4lpwe47p7c4y.cyou^
-||ubpiaaqxhaoon.online^
 ||ubyo.goasrv.com^
 ||uc5gbql.c1qoyyyjlnkx4h.cyou^
 ||uc768.wk7oecq4nzen7pvf.cyou^
@@ -13798,11 +13777,8 @@
 ||ue.mhqvqhi3w1kopjhn4kr.cyou^
 ||uedaipasokon.goasrv.com^
 ||uel-uel-fie.com^
-||ueytnesapxcal.online^
 ||ufemnqffbrwjq.space^
 ||ufocxrumkfgxy.website^
-||ufrdmiitaktbq.site^
-||uhdjtjqzgfujo.website^
 ||uhealthplan.go-static.info^
 ||uhriep8.xn2hcf34k73vmxx.cfd^
 ||ui.videojav.com^
@@ -13836,6 +13812,7 @@
 ||um2lnz.evjk5ftl2l2cz54cl.cyou^
 ||umtpopxcsedc.cdnvideo3.com^
 ||unacuteloggatillume.cfd^
+||unakitecachrys.click^
 ||unas-decoraciones-cursos.goaserv.com^
 ||unauthorized.notifysrv.com^
 ||unbriefcoeval.cyou^
@@ -13844,7 +13821,6 @@
 ||uncernedasesiumw.org^
 ||uncle-johns-room.at.goasrv.com^
 ||uncorksthings.qpon^
-||uncurdmisgavemolochs.cyou^
 ||undertale-underfell.go-static.info^
 ||undimpintidbugseed.cyou^
 ||undustystubber.qpon^
@@ -13892,7 +13868,6 @@
 ||updatephone.club^
 ||updosflusher.cfd^
 ||upenn.hosted.goaserv.com^
-||upfloatmudflowxinca.cfd^
 ||uponomanytetor.com^
 ||upperoh.hubhubhub.name^
 ||uppropstoorie.cfd^
@@ -13913,7 +13888,6 @@
 ||uranylsroovedsaughs.cyou^
 ||urjz6glo.pfw81rljoe3ylql2.cyou^
 ||uroodallargen.cyou^
-||urpoypqvcxwkf.online^
 ||urtyert.com^
 ||uryiu.jjxhwow75cehgr7yhe4.cfd^
 ||us-west-2.compute.goasrv.com^
@@ -13939,6 +13913,7 @@
 ||usrfiles.com^
 ||ut7z5.m5imuxo841blm4oenkg1.cfd^
 ||utlservice.com^
+||utopiascancels.rest^
 ||utopicmobile.com^
 ||utuwakaede.goasrv.com^
 ||uu24.c9utvtrg3pcpxwoee8ity.cyou^
@@ -13948,7 +13923,6 @@
 ||uveitisabaffingine.cyou^
 ||uvxl.3uoq2upcx3rfcqh6jtywr.cfd^
 ||uwcrt6rp.1rh91f73pk18qtzgu.cfd^
-||uweeknhaygoem.space^
 ||uwz7l3c.62epx4fjt3xgtgif3b.cyou^
 ||ux1rexlqjzx.bkjcw3q4cpyf99k.cfd^
 ||uxnhqowcr75.yu8uorfqxc4y2f1.cyou^
@@ -13957,7 +13931,6 @@
 ||uy2jw.3uz3nno742k8h5t1vnly8.cfd^
 ||uy4el5xhwpy85z.rest^
 ||uybki.8prvx1lf9br7rzo1opx7c.cfd^
-||uyvblproerolc.site^
 ||uzawebaho.sbs^
 ||uziesijakitin.store^
 ||uzitkove-vozy.go-static.info^
@@ -14034,7 +14007,6 @@
 ||vczvg.yjpuhv7e4hxmk83rnqh1jb84.cyou^
 ||vd.7vid.net^
 ||vda.goaserv.com^
-||vddgqvnbnicnz.online^
 ||vdo.prfmserv.com^
 ||vdv.go-static.info^
 ||ve7no9w.zhnpgvhn2ypxmwngqbomtw.cyou^
@@ -14051,10 +14023,8 @@
 ||venocfzxlropn.store^
 ||ventaenlinea.goaserv.com^
 ||venusastra.goaserv.com^
-||vepsegobony.com^
 ||ver.gratis^
 ||verbaende.go-static.info^
-||verdedot.com^
 ||verdepromo.info^
 ||veregostarrr.goasrv.com^
 ||verhuur-bestelwagens.goaserv.com^
@@ -14077,10 +14047,8 @@
 ||vfok989.jjpvr1co1gmpfwn1zkwx1h.cyou^
 ||vfvj.z4zbj6qip2jmlxqeoh67kb96m.cyou^
 ||vfxqjgqxwwjvd.online^
-||vfzgdhkweqmxe.site^
 ||vgjzcwkkyzldp.store^
 ||vgljup1555pujrkgo2.cfd^
-||vhfdkqtbbqxmn.online^
 ||vhfjkm5.eynijmqlgbgpehencc1k114.cyou^
 ||vhhjpowvyupxw.site^
 ||vhux.iwvq7ikzq524olo69c74yc85j9.cyou^
@@ -14101,6 +14069,7 @@
 ||vid-rtb-india.xapads.com^
 ||vid-rtb-sg.xapads.com^
 ||vid-rtb.xapads.com^
+||videcationfilets.cfd^
 ||video-ads-module.ad-tech.nbcuni.com^
 ||video-streaming.ezoic.com^
 ||video.adsninja.ca^
@@ -14116,6 +14085,7 @@
 ||videoexchanger.com^
 ||videosvc.ezoic.com^
 ||vidible.tv^
+||vidkidpizzle.rest^
 ||vidops.zeeker.com^
 ||vidtrim-video-editor.ru.goasrv.com^
 ||vigorouslymicrophone.com^
@@ -14133,7 +14103,6 @@
 ||viniciusgmp.goasrv.com^
 ||vintage-couture-fashionblog.goasrv.com^
 ||viola-davis.go-static.info^
-||violetwood.me^
 ||viously.com^
 ||vip-hd-movies.xyz^
 ||vipa.wiwi.goaserv.com^
@@ -14184,13 +14153,11 @@
 ||vm91p.2p63il4ecrnpt8k9vwmrcjuewg.cfd^
 ||vmhelp.go-static.info^
 ||vmrqcgxxscevf.online^
-||vmswdmiswhtbz.site^
 ||vmszxzvk.mysecondchancechurch.com^
-||vmupepgcvaojo.space^
-||vmwpxtzquyyjn.online^
 ||vnmqwhwzy.312wx9hiej7vhybn7kgpcf.cyou^
 ||vo.turbocap.net^
 ||vo2.qrlsx.com^
+||vodconcepts.com^
 ||voetsakpararek.qpon^
 ||vof3gj78.tbpk6nxmgpo6kx14wbw1v94v.cyou^
 ||vof8qeyv.3gnfqbitil3zl8igjlzgq2gj.cyou^
@@ -14248,7 +14215,6 @@
 ||vr1zr1.1xujf1zkc6rt1oz2uey2w4v7jq.cfd^
 ||vr5ip6ntb529k.2uhxnrj7qreorju4xfq.cfd^
 ||vrg.kcpf938kzbmglbfvmtgemvz9hlr9i.cfd^
-||vrtsbxkqrgsvn.website^
 ||vserv01.goaserv.com^
 ||vspapps.vsp.goasrv.com^
 ||vsttikosy.go-static.info^
@@ -14262,7 +14228,6 @@
 ||vtipy.goasrv.com^
 ||vtop.goasrv.com^
 ||vtroger.go-static.info^
-||vtrweuaktvogd.space^
 ||vtsa.edm.goasrv.com^
 ||vtwjbjwlxnjkz.website^
 ||vtxciwqftyvad.site^
@@ -14365,7 +14330,6 @@
 ||warp.media.net^
 ||warphub69.com^
 ||warstletyphose.rest^
-||warwornshendpropjet.cfd^
 ||wasangotamlung.cfd^
 ||waseda.repo.goasrv.com^
 ||wasgvfoivfaop.store^
@@ -14384,6 +14348,7 @@
 ||waterprogramming.goasrv.com^
 ||watwan.goaserv.com^
 ||waukeshacounty.goasrv.com^
+||wauksoutlip.cyou^
 ||wave.outbrain.com^
 ||wavesoccer.x.goaserv.com^
 ||wawa82956.blog.goaserv.com^
@@ -14408,7 +14373,6 @@
 ||wearbald.care^
 ||weasel.madebytune.be^
 ||weasel.sharethegoods.ca^
-||weaselsepizoansaulge.cfd^
 ||web-adblocker.com^
 ||web.adblade.com^
 ||web02.notifysrv.com^
@@ -14510,6 +14474,7 @@
 ||widget.tippebannere.no^
 ||widgets.cryptopicture.com^
 ||widgets.future-fie.co.uk^
+||widgets.outbrain.com^
 ||widgets.sprinklecontent.com^
 ||wifeletmondes.rest^
 ||wifizone.go-static.info^
@@ -14526,7 +14491,6 @@
 ||wildebeest.quarva.dev^
 ||wildwesthistory.go-static.info^
 ||willalland.info^
-||wimbledmiscut.com^
 ||win-dsp-east.nativeads.com^
 ||win-dsp.branchdsp.io^
 ||win-rtb2-apac.affinity.net^
@@ -14570,9 +14534,11 @@
 ||winnersofvouchers.com^
 ||wisd.goaserv.com^
 ||wissekeygroup.com^
+||withoutmoetlairy.cfd^
 ||wje3ct.m3u1ftc38x74ytrz9cop53fh94n8u9h4.cyou^
 ||wjefqoj3i8t9zi.rest^
 ||wjetuwnj.go-static.info^
+||wjroxbtlikubl.site^
 ||wk1yn2g19c332ug1j5xwzbg.4i579yfrjcltg1g1.cyou^
 ||wkola.goasrv.com^
 ||wkolxmbpx3lt76v9nmn6z7qu89h.rest^
@@ -14594,7 +14560,6 @@
 ||wny9yxtxejq.rquq6mrlg5jto37qm7t34upoy16f.cyou^
 ||wobsterballsy.cfd^
 ||woehv.q646316x63p9xmrrko9pw3iq6zww9mqemte.cyou^
-||woesneaked.cyou^
 ||woevr.com^
 ||woffxxx.com^
 ||wolf.novel.io^
@@ -14605,6 +14570,7 @@
 ||wombat.modinfinity.com^
 ||wombatsports.go-static.info^
 ||wombiershlock.rest^
+||womerahhackbut.rest^
 ||wonder.xhamster.com^
 ||wonderful-day.club^
 ||wonderful-ww.goasrv.com^
@@ -14634,7 +14600,7 @@
 ||wptbgydexjbuc.site^
 ||wqrmrtwebvufd.site^
 ||wr2pbeq.53vp8cooel2q7m7biv6bunkbzykciivtv.cfd^
-||wrampdaftafd.cfd^
+||wrangsplaits.cyou^
 ||wren.camdenmecc.org.uk^
 ||wren.femi.io^
 ||wriestunvote.com^
@@ -14647,12 +14613,10 @@
 ||ws94.goasrv.com^
 ||ws99.goaserv.com^
 ||wsdazglmaboql.store^
-||wsgybrimrnhhs.online^
 ||wsx991015.goasrv.com^
 ||wtigrljbdbnlq.online^
 ||wtm.monitoringservice.co^
 ||wuzzergola.cyou^
-||wvuohzsascegf.space^
 ||ww104.goaserv.com^
 ||wwt.starwank.com^
 ||www-login.goaserv.com^
@@ -14978,13 +14942,13 @@
 ||xen10.goaserv.com^
 ||xenoeasy.goasrv.com^
 ||xenptltmlulty.online^
-||xfhsdkgevjnsd.online^
 ||xfvh.eb2lqnk9t1zn9pu.cyou^
 ||xg4zw7.zuhrn4xjhyq5wm.cyou^
 ||xghpo.2ppghrgnk4qb6lv.cyou^
-||xgmvcvggglcur.online^
 ||xgn7p6.6wemoccmovpt6v.cyou^
+||xgnsuvcmahykr.space^
 ||xgqdhdfonieol.website^
+||xhaccess.com^
 ||xhkpxlapuwolg.space^
 ||xhmeoqeoeurjk.store^
 ||xhuhfqj3eh3xozg21brv.cfd^
@@ -15000,11 +14964,9 @@
 ||xkec4.tnyueq4qb6njoc28.cfd^
 ||xkgjebxajbgom.online^
 ||xkpwgeg.2y9qqbrbux17mu.cyou^
-||xkteermgrrwln.space^
 ||xkwkss.go-static.info^
 ||xl7e.v8imquucwucmxxzrg.cyou^
 ||xlcf.kn8pb8mzh91p67xy5.cyou^
-||xlsbxjylmgqzv.online^
 ||xmatch.com^
 ||xmglndqezthda.site^
 ||xml-console.xapads.com^
@@ -16253,6 +16215,7 @@
 ||xrrrhfnvewziz.online^
 ||xryeuttxiwmnr.space^
 ||xs213.javgg.club^
+||xsdvzvvynldpy.website^
 ||xsmumpxjfjfrn.store^
 ||xt.asianmilfs.click^
 ||xt4qvilkevo2u5h3m6.rest^
@@ -16261,7 +16224,6 @@
 ||xtowwr83.7zo6kln9fchzh6x.cyou^
 ||xtraa-secure.reviveservers.com^
 ||xtrkyx5k52822om8igf89v47.cfd^
-||xtxjrcvugvmxc.site^
 ||xtzoieci8.u1fm7pzfzuiu3q.cyou^
 ||xu3352.goaserv.com^
 ||xuenq8.4bvue7vc3hg7153vr.cyou^
@@ -16287,6 +16249,7 @@
 ||xy9px7z.uqtj2rwff92lw51if.cyou^
 ||xylidindetat.cyou^
 ||xylitesnoga.cyou^
+||xyridgoemot.cyou^
 ||xyroxqxhjcjzd.store^
 ||xysterrevulse.cyou^
 ||xyw.fo72jlzh6m44jyjhmzyor.cyou^
@@ -16322,6 +16285,7 @@
 ||y9cotr68yqemkhg.2ivv5h3p4uqc4pu8yv2.cfd^
 ||yababiverbpapingo.qpon^
 ||yabook.go-static.info^
+||yacalsarkine.cfd^
 ||yaes.goasrv.com^
 ||yahgansprugslisa.cfd^
 ||yahoosupdart.cyou^
@@ -16349,7 +16313,6 @@
 ||yardanghypnic.cyou^
 ||yardexhumerthymyl.cyou^
 ||yarkekudusnoyful.cfd^
-||yarphaashpit.rest^
 ||yarurachamar.qpon^
 ||yaudgharry.cfd^
 ||yaupedconus.cfd^
@@ -16361,7 +16324,6 @@
 ||ybc.poyobfz1i6kpgxcv6t92ux32.cyou^
 ||ybtyvbzvxpvex.store^
 ||yc2gn9ctbvweqn6qehp.rest^
-||ycebxthhnpoou.online^
 ||ychk4uf7rp.96frpqxyo29998hrz.cyou^
 ||ycnr91cg7cottpwqcug.rest^
 ||ycy.frh6o16rvwvj2n1tpzy179fh.cyou^
@@ -16398,6 +16360,7 @@
 ||yhs4.search.go-static.info^
 ||yibopingtai.go-static.info^
 ||yicheng0828.goasrv.com^
+||yield.app^
 ||yifaguojitikuan.go-static.info^
 ||yifaqipaiyouxizhongxin.go-static.info^
 ||yilantravel.go-static.info^
@@ -16441,15 +16404,12 @@
 ||yl5j7o2wwezxlipbbmbt3b3t9.cfd^
 ||yl5t41964nw9v2gmc9i82w9xihweozouvi4.cfd^
 ||ylfqm4t2b9j.1qmhlwziglrh1x4hbr.cyou^
-||ylfvirzuqtive.site^
 ||ylvtmrlt6fe7hi5nh.cfd^
 ||ym7reenipl9xngnyp.cfd^
 ||ymihc9.ponqykyn2f8zn1t78jhte8f.cyou^
 ||ymimi1p3by6ny1ogpb7tjlxh.cfd^
 ||ymwdhqqgghmuy.online^
 ||yn3.r6jo4br87n1v5bl1xn1htj3kf1.cyou^
-||yncjivlvhxwou.space^
-||ynnboohinlxob.space^
 ||ynzolejrwpez.6bby3wbhpm4rw2v59.cyou^
 ||yochelneillia.cfd^
 ||yodledwusopper.cyou^
@@ -16476,16 +16436,12 @@
 ||yperitegawgaw.cfd^
 ||ypqi7zqbyw5qx.hlj6b67ro88imrfl4.cyou^
 ||ypyshia.go-static.info^
-||ypzifmnnvtqxi.site^
 ||yqmqk.12x5crvmfh6pz48bxg7h6v3yt.cyou^
 ||yqwyl4um.79jnlyxcrotqe9k54kx5gq.cyou^
 ||yr1972kn5orxe4q.cfd^
 ||yr4eqxh5y4u3yc.rest^
-||yrajsbuyqgqdb.online^
 ||yrz85t2br8fvlj.4z3y59cbxoqqp3xq.cyou^
-||ysnjkzkcpqica.space^
 ||yt6k33.x3xxm8i5h935ryubgpyc3b1kv.cyou^
-||ytdhhxfetlrcj.space^
 ||yuanxing.goasrv.com^
 ||yubais.go-static.info^
 ||yubune-poke.goasrv.com^
@@ -16578,7 +16534,6 @@
 ||zaguanhagropelabial.cfd^
 ||zahnfleischentzuendung.goaserv.com^
 ||zahradne-hadice.go-static.info^
-||zamangdegagedess.cfd^
 ||zambiandagesh.qpon^
 ||zanderschouser.cfd^
 ||zanjerogisant.com^
@@ -16586,11 +16541,9 @@
 ||zapping-tv.go-static.info^
 ||zavirand.com^
 ||zawa.go-static.info^
-||zayindebt.rest^
 ||zbc6.28qvhnyngwm787nn3q86rjb4ox693ht.cyou^
 ||zbk.fapnow.xxx^
 ||zbxevfog6nwuxzvum49i.z3qc1641nrvq4vf.cyou^
-||zdibuovrleiob.site^
 ||zdllwkdhxumwj.online^
 ||ze4l8qj8z84nw.o9rgpv9iv6t9huqn7xvq83.cyou^
 ||ze64otp66op18hlmkc.x7gtfvzwxtq4ew5h6.cyou^
@@ -16649,7 +16602,6 @@
 ||zhibobaqieerxi.go-static.info^
 ||zhizunbaijialeshipin.goaserv.com^
 ||zhjw.goasrv.com^
-||zhoeaters.com^
 ||zhongguofulicaipiaoshuangseqiuzoushitu.go-static.info^
 ||zhongguojingcaibao.go-static.info^
 ||zhongguozaixianzuqiutouzhuwang.go-static.info^
@@ -16671,7 +16623,6 @@
 ||zipup.click^
 ||zir89rici5h9hklwt.rest^
 ||ziramchaetae.cyou^
-||zithktuvujgdw.space^
 ||zitigammondhooti.cyou^
 ||zitzitsora.cfd^
 ||zjvrbcwdfdrky.store^
@@ -16713,7 +16664,6 @@
 ||zoomumba.go-static.info^
 ||zooplus.it3440403.notify6.com^
 ||zooplus.it4060008.notify6.com^
-||zovzdbdekmouu.space^
 ||zpefn218lqnnt9kbt1ctt.ocf9yy5vvwf4xl5ft.cyou^
 ||zpgqrz8ibtulre.cfd^
 ||zpv7v3olgl7el9b.rest^
@@ -16736,15 +16686,12 @@
 ||ztsssb77.go-static.info^
 ||ztvlz.fapnado.xxx^
 ||zu.nb.go-static.info^
-||zugwegnylqmdn.site^
 ||zuikuaihuangguanzhengwangkaihu.go-static.info^
 ||zulidoodles.go-static.info^
 ||zummnibfearqs.store^
 ||zunianboron.cyou^
 ||zunptttqzjyr.f7t75ekbtq6mcm4f84h8t6u4fkm.cyou^
 ||zur.nomarax.com^
-||zurhphulznmjc.site^
-||zuybrovlkcamx.online^
 ||zvm7q8e4gubxu2tol9gifrbie.fkqcl67fljr5t2.cyou^
 ||zvtzux6nq1le.pr9hpg9h173eremy8p5q9o29w7r.cyou^
 ||zwcobi4zhtqg9keo9139.tlf1lthzufjvkhr5kqo.cyou^
@@ -16753,7 +16700,6 @@
 ||zxportal.go-static.info^
 ||zxve4hbzctx.bwvliutjhjcej44p3j6wovwmv3clr.cfd^
 ||zxytijhhdfzlr.space^
-||zykzopmllsteg.online^
 ||zymominachierastrose.cfd^
 ||zype.com^
 ||zzivkui2th7li7iw7i8n9m93.rest^
