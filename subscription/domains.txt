@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16643
-# 更新: 2026-12-29 08:00 +08:00
+# 条目数: 16677
+# 更新: 2026-12-30 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 000c34b44b.1c3139f0ca.com
@@ -2521,6 +2521,7 @@ ad.santa.lv
 ad.serv1for.pro
 ad.soicos.com
 ad.srvupads.com
+ad.tencentmusic.com
 ad.tpmn.co.kr
 ad.twinrdengine.com
 ad.utop.ir
@@ -2547,6 +2548,7 @@ adblockstrtape.link
 adblockstrtech.link
 adboost.it
 adca.st
+adcdn6.tencentmusic.com
 adcleanerpage.com
 adconsole.bidspotter.co.uk
 adconsole.i-bidder.com
@@ -2626,6 +2628,7 @@ ads.bidspotter.co.uk
 ads.cavalier-romand.ch
 ads.cdn.bndlapi.com
 ads.cloudsight.ai
+ads.cup.com.cn
 ads.datateam.co.uk
 ads.digital.disneyadvertising.com
 ads.djc.com
@@ -2681,11 +2684,13 @@ adserver.rtvdrenthe.nl
 adserver.rtvutrechtreclame.nl
 adserver.sniffies.com
 adserver.sonicplug.com
+adservice.sigmob.cn
 adserving.menatech.net
 adserwer.xwords.pl
 adsfirm.com
 adskpak.com
 adslop.com
+adsmind.ugdtimg.com
 adsmodern.com
 adsplex.com
 adspy.javrank.com
@@ -2868,6 +2873,7 @@ aphid.polarcop.com
 aphid.smartjournal.no
 aphid.thyself.me
 aphrodite.notifysrv.com
+api-access.pangolin-sdk-toutiao-b.com
 api-access.pangolin-sdk-toutiao.com
 api-access.pangolin-sdk-toutiao1.com
 api-ao.adison.co
@@ -2908,6 +2914,7 @@ api.tinypass.com
 api.trafficfactory.com
 api.valuemedia-ltd.com
 api.vrumeads.com
+api.yunxish.com
 api1.golink.cc
 api2.tbepc.com
 apiads.gg.pl
@@ -4259,6 +4266,7 @@ cdn.xkdm8.com
 cdn.xwqea.com
 cdn.y2mad.com
 cdn.ytihp.com
+cdn.yunxish.com
 cdn.yxrcr.com
 cdn.ziblo.cloud
 cdn.zikpwr.com
@@ -4861,6 +4869,7 @@ cozumpeyzaj.goasrv.com
 cp.txuiz8ko6y7h1nynkc2km81b.cfd
 cp2pk.5op78yy2yz6zzqyhnjiy6.cfd
 cpanel.hubhubhub.name
+cpc-service-square.yunxish.com
 cpcontacts.goasrv.com
 cpm.adapace.com
 cpm.adgebra.co
@@ -5184,6 +5193,7 @@ datedeskads.com
 dateguys.online
 datingstyle.top
 datingtorrid.top
+datk.statisticslinks.com
 datoporn.com
 datorama.goaserv.com
 datsuen.go-static.info
@@ -5201,6 +5211,7 @@ db79e8d7fe.18651885bc.com
 dbd5fcc1d7.bbb0b3491e.com
 dbzwhisrocks.goaserv.com
 dc-rotator.com
+dc.sigmob.cn
 dc121677.com
 dc608237a3.d97e3715f9.com
 dc7fe69926.99f7022009.com
@@ -7102,6 +7113,7 @@ goodnews2.goasrv.com
 goodsamaritan-nsw.goasrv.com
 goodsstor.vip
 goofilythicket.cyou
+googleads.g.doubleclick.net
 goonsupper.com
 goose.accountsjs.com
 goose.markerchase.com
@@ -7160,6 +7172,7 @@ grily.go-static.info
 grisseninfernoyukata.cfd
 grocerobelize.qpon
 grommetslip.qpon
+gromore.pangolin-sdk-toutiao.com
 gronatradar.go-static.info
 groovinews.com
 grottosrecover.cyou
@@ -8551,6 +8564,7 @@ lerppaughty.cyou
 les-belles-femmes.go-static.info
 letgotravel2.go-static.info
 letshareus.com
+lf9-ad-union-sdk.pglstatp-toutiao.com
 lg.xxlvids.online
 lg5x95m6xb8t.uxviteyylmlj79jwlbm7kjl6.cfd
 lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd
@@ -8673,6 +8687,7 @@ locust.ausrebellion.earth
 lodijoella.goaserv.com
 lody24.com
 lofreespeaker.goaserv.com
+log-api.pangolin-sdk-toutiao.com
 log.ads-m.net
 log.bigroundass.net
 log.fapder.com
@@ -8841,6 +8856,7 @@ login.xmlmonetize.com
 login.xmlorbit.com
 login.zeusadx.com
 login.zorka.agency
+logrcv.yunxish.com
 lojlex3841t7e6w.89432tc8x7z3mmqqrlz39wr.cyou
 loli.sukaporn.com
 lolostan.com
@@ -9052,6 +9068,8 @@ mcp.exoclick.com
 mcr5m226p1ykjb1nlfkgyf8mnl.cfd
 mcunhdjfpolpa.website
 mcurrentlysea.info
+md-cfg-u1.ubixioe.com
+md-data-u1.ubixioe.com
 mdfo3nlo.xyz
 mdj1234.go-static.info
 mdjjnuoynxfwr.site
@@ -9188,6 +9206,7 @@ mnesticwiros.cfd
 mngr.kcolb.site
 mnqh.429men.com
 mob.hr
+mobads-pre-config.cdn.bcebos.com
 mobads.baidu.com
 mobicom18.goasrv.com
 mobidram.goasrv.com
@@ -9352,6 +9371,7 @@ n.gemini.yahoo.com
 n.hubhubhub.name
 n.qiq84w7jfg2u8i1njgu6v36e783.cyou
 n.russ-porno.net
+n.sigmob.cn
 n12005d40611.go-static.info
 n12007d25948.go-static.info
 n2.bvxjmuo6yw5lur5n2uyzg769n8o2z.cfd
@@ -9871,6 +9891,7 @@ p4lc17i.j77bwf9ghq491f.cyou
 p4wxpiy.nolckeecn14rl4.cyou
 p5-lm.adkwai.com
 p5r6bvm.ll51v9eyyi2npo.cyou
+p66-ad.adkwai.com
 p6jz26hyq9m6wr466w4961.cfd
 p6p5.ej8ngv9zu2x7vb56bq.cyou
 p6w5tqi4.rhqjre576jfjl1.cyou
@@ -9885,6 +9906,7 @@ packingmolters.cfd
 packsitracks.com3419733.notifysrv.com
 pactioneastlin.com
 paganlycentiar.rest
+pagead2.googlesyndication.com
 paid.outbrain.com
 pakarurutbekam.goaserv.com
 paladini.goaserv.com
@@ -10022,8 +10044,10 @@ peugeot-uk-en.goaserv.com
 pexels.com
 pfgutxljprkxq.website
 pfk76w8wt5fttrz9y.rest
+pgdt.ugdtimg.com
 pgfnciyodtbsm.store
 pghw.fapnow.xxx
+pglstatp-toutiao.com
 pgpacqrwlvosp.online
 ph-query-1.looksmart.com
 ph.53y58p9v68otrl.cfd
@@ -11746,6 +11770,7 @@ screenov.site
 scripts.eroticmv.com
 sdegwynml.bmaci.me
 sdg.fwtrck.com
+sdk-ab-config-cdn.yunxish.com
 sdk-demo.1rtb.net
 sdk-report.1rtb.com
 sdk.1rtb.net
@@ -11871,6 +11896,7 @@ server2.co.orange.goaserv.com
 server7.notifysrv.com
 serveris.lnk.lt
 service.hotstar.com
+service.yunxish.com
 servicer.mgid.com
 serving.adopsify.com
 serving.alcancemg.com
@@ -11982,6 +12008,7 @@ short.bitchute.com
 shortpixel.ai
 shottsjobsonharijan.cfd
 shovescushatsanglice.cyou
+show-api.yunxish.com
 shrewdywagesaflame.cfd
 shticksnorse.cfd
 shuckedremerge.cfd
@@ -13189,6 +13216,7 @@ tlc6.goaserv.com
 tlmsdioadia352.goasrv.com
 tlmxyprbziaip.site
 tlv.ui02.com
+tm.sigmob.cn
 tm55i5o43bfu4kl1ut6j.cfd
 tmansion.tbllad.com
 tmb.state.goaserv.com
@@ -13275,6 +13303,7 @@ toyotaperformance.goaserv.com
 tp.2uncv38fn1lvnm.cyou
 tp.hit.stat24.com
 tpaletterecords.goaserv.com
+tpc.googlesyndication.com
 tpiwudolrna.in
 tpkrgoak.cyou
 tpx.tesseradigital.com
@@ -13501,6 +13530,7 @@ tr-usual.com
 tr.8zyw4o9hwxbm8v.cfd
 tr.letsgoporn.com
 tr.superporn.online
+tracelog-debug.yunxish.com
 tracemonitorusa.life
 track-campaing.club
 track.10bet.com
@@ -13812,6 +13842,7 @@ up.trafficbull.com
 upasiansex.com
 upbeatbut.com
 update-macosx.com
+update0.yunxish.com
 updateenow.com
 updatemobilee.com
 updatephone.club
@@ -13857,6 +13888,7 @@ users.goaserv.com
 usfstpete.goaserv.com
 ushasfloosytrolls.cfd
 usinnc.goasrv.com
+usr-api.yunxish.com
 usrfiles.com
 ut7z5.m5imuxo841blm4oenkg1.cfd
 utlservice.com
@@ -14383,6 +14415,7 @@ wezq9ko88xqr.btv5658bz3h21e22tf4gpy76q.cyou
 wfm1kkg.1q28pt1u1vlnn1qv7kvrnt55uliuk7.cyou
 wfvpdlyuqspjq.site
 wgno.com
+wgo.mmstat.com
 wgpartner.com
 wgu3bpzlzbvm.t6mjh7noi93992hc5q2uqq5p2b.cfd
 wgv.goaserv.com
@@ -16587,6 +16620,7 @@ zmrzlin.amateurswild.com
 zn5k27612f97gjm.cfd
 zndresser.cyou
 zniwiarz.topagrar.pl
+znkfy9-skadsdk.appsflyersdk.com
 znthir9pjljnin2mzw.2ehvl111jccg2mg4824.cfd
 zo7eijbeo2k.2o7fn6gvj2c6l971mhx88okj8x5.cyou
 zoatjimiqcipg.website
