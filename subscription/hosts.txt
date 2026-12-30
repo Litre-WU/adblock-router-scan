@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16643
-# 更新: 2026-12-29 08:00 +08:00
+# 条目数: 16677
+# 更新: 2026-12-30 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 0.0.0.0 000c34b44b.1c3139f0ca.com
@@ -2521,6 +2521,7 @@
 0.0.0.0 ad.serv1for.pro
 0.0.0.0 ad.soicos.com
 0.0.0.0 ad.srvupads.com
+0.0.0.0 ad.tencentmusic.com
 0.0.0.0 ad.tpmn.co.kr
 0.0.0.0 ad.twinrdengine.com
 0.0.0.0 ad.utop.ir
@@ -2547,6 +2548,7 @@
 0.0.0.0 adblockstrtech.link
 0.0.0.0 adboost.it
 0.0.0.0 adca.st
+0.0.0.0 adcdn6.tencentmusic.com
 0.0.0.0 adcleanerpage.com
 0.0.0.0 adconsole.bidspotter.co.uk
 0.0.0.0 adconsole.i-bidder.com
@@ -2626,6 +2628,7 @@
 0.0.0.0 ads.cavalier-romand.ch
 0.0.0.0 ads.cdn.bndlapi.com
 0.0.0.0 ads.cloudsight.ai
+0.0.0.0 ads.cup.com.cn
 0.0.0.0 ads.datateam.co.uk
 0.0.0.0 ads.digital.disneyadvertising.com
 0.0.0.0 ads.djc.com
@@ -2681,11 +2684,13 @@
 0.0.0.0 adserver.rtvutrechtreclame.nl
 0.0.0.0 adserver.sniffies.com
 0.0.0.0 adserver.sonicplug.com
+0.0.0.0 adservice.sigmob.cn
 0.0.0.0 adserving.menatech.net
 0.0.0.0 adserwer.xwords.pl
 0.0.0.0 adsfirm.com
 0.0.0.0 adskpak.com
 0.0.0.0 adslop.com
+0.0.0.0 adsmind.ugdtimg.com
 0.0.0.0 adsmodern.com
 0.0.0.0 adsplex.com
 0.0.0.0 adspy.javrank.com
@@ -2868,6 +2873,7 @@
 0.0.0.0 aphid.smartjournal.no
 0.0.0.0 aphid.thyself.me
 0.0.0.0 aphrodite.notifysrv.com
+0.0.0.0 api-access.pangolin-sdk-toutiao-b.com
 0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 api-access.pangolin-sdk-toutiao1.com
 0.0.0.0 api-ao.adison.co
@@ -2908,6 +2914,7 @@
 0.0.0.0 api.trafficfactory.com
 0.0.0.0 api.valuemedia-ltd.com
 0.0.0.0 api.vrumeads.com
+0.0.0.0 api.yunxish.com
 0.0.0.0 api1.golink.cc
 0.0.0.0 api2.tbepc.com
 0.0.0.0 apiads.gg.pl
@@ -4259,6 +4266,7 @@
 0.0.0.0 cdn.xwqea.com
 0.0.0.0 cdn.y2mad.com
 0.0.0.0 cdn.ytihp.com
+0.0.0.0 cdn.yunxish.com
 0.0.0.0 cdn.yxrcr.com
 0.0.0.0 cdn.ziblo.cloud
 0.0.0.0 cdn.zikpwr.com
@@ -4861,6 +4869,7 @@
 0.0.0.0 cp.txuiz8ko6y7h1nynkc2km81b.cfd
 0.0.0.0 cp2pk.5op78yy2yz6zzqyhnjiy6.cfd
 0.0.0.0 cpanel.hubhubhub.name
+0.0.0.0 cpc-service-square.yunxish.com
 0.0.0.0 cpcontacts.goasrv.com
 0.0.0.0 cpm.adapace.com
 0.0.0.0 cpm.adgebra.co
@@ -5184,6 +5193,7 @@
 0.0.0.0 dateguys.online
 0.0.0.0 datingstyle.top
 0.0.0.0 datingtorrid.top
+0.0.0.0 datk.statisticslinks.com
 0.0.0.0 datoporn.com
 0.0.0.0 datorama.goaserv.com
 0.0.0.0 datsuen.go-static.info
@@ -5201,6 +5211,7 @@
 0.0.0.0 dbd5fcc1d7.bbb0b3491e.com
 0.0.0.0 dbzwhisrocks.goaserv.com
 0.0.0.0 dc-rotator.com
+0.0.0.0 dc.sigmob.cn
 0.0.0.0 dc121677.com
 0.0.0.0 dc608237a3.d97e3715f9.com
 0.0.0.0 dc7fe69926.99f7022009.com
@@ -7102,6 +7113,7 @@
 0.0.0.0 goodsamaritan-nsw.goasrv.com
 0.0.0.0 goodsstor.vip
 0.0.0.0 goofilythicket.cyou
+0.0.0.0 googleads.g.doubleclick.net
 0.0.0.0 goonsupper.com
 0.0.0.0 goose.accountsjs.com
 0.0.0.0 goose.markerchase.com
@@ -7160,6 +7172,7 @@
 0.0.0.0 grisseninfernoyukata.cfd
 0.0.0.0 grocerobelize.qpon
 0.0.0.0 grommetslip.qpon
+0.0.0.0 gromore.pangolin-sdk-toutiao.com
 0.0.0.0 gronatradar.go-static.info
 0.0.0.0 groovinews.com
 0.0.0.0 grottosrecover.cyou
@@ -8551,6 +8564,7 @@
 0.0.0.0 les-belles-femmes.go-static.info
 0.0.0.0 letgotravel2.go-static.info
 0.0.0.0 letshareus.com
+0.0.0.0 lf9-ad-union-sdk.pglstatp-toutiao.com
 0.0.0.0 lg.xxlvids.online
 0.0.0.0 lg5x95m6xb8t.uxviteyylmlj79jwlbm7kjl6.cfd
 0.0.0.0 lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd
@@ -8673,6 +8687,7 @@
 0.0.0.0 lodijoella.goaserv.com
 0.0.0.0 lody24.com
 0.0.0.0 lofreespeaker.goaserv.com
+0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log.ads-m.net
 0.0.0.0 log.bigroundass.net
 0.0.0.0 log.fapder.com
@@ -8841,6 +8856,7 @@
 0.0.0.0 login.xmlorbit.com
 0.0.0.0 login.zeusadx.com
 0.0.0.0 login.zorka.agency
+0.0.0.0 logrcv.yunxish.com
 0.0.0.0 lojlex3841t7e6w.89432tc8x7z3mmqqrlz39wr.cyou
 0.0.0.0 loli.sukaporn.com
 0.0.0.0 lolostan.com
@@ -9052,6 +9068,8 @@
 0.0.0.0 mcr5m226p1ykjb1nlfkgyf8mnl.cfd
 0.0.0.0 mcunhdjfpolpa.website
 0.0.0.0 mcurrentlysea.info
+0.0.0.0 md-cfg-u1.ubixioe.com
+0.0.0.0 md-data-u1.ubixioe.com
 0.0.0.0 mdfo3nlo.xyz
 0.0.0.0 mdj1234.go-static.info
 0.0.0.0 mdjjnuoynxfwr.site
@@ -9188,6 +9206,7 @@
 0.0.0.0 mngr.kcolb.site
 0.0.0.0 mnqh.429men.com
 0.0.0.0 mob.hr
+0.0.0.0 mobads-pre-config.cdn.bcebos.com
 0.0.0.0 mobads.baidu.com
 0.0.0.0 mobicom18.goasrv.com
 0.0.0.0 mobidram.goasrv.com
@@ -9352,6 +9371,7 @@
 0.0.0.0 n.hubhubhub.name
 0.0.0.0 n.qiq84w7jfg2u8i1njgu6v36e783.cyou
 0.0.0.0 n.russ-porno.net
+0.0.0.0 n.sigmob.cn
 0.0.0.0 n12005d40611.go-static.info
 0.0.0.0 n12007d25948.go-static.info
 0.0.0.0 n2.bvxjmuo6yw5lur5n2uyzg769n8o2z.cfd
@@ -9871,6 +9891,7 @@
 0.0.0.0 p4wxpiy.nolckeecn14rl4.cyou
 0.0.0.0 p5-lm.adkwai.com
 0.0.0.0 p5r6bvm.ll51v9eyyi2npo.cyou
+0.0.0.0 p66-ad.adkwai.com
 0.0.0.0 p6jz26hyq9m6wr466w4961.cfd
 0.0.0.0 p6p5.ej8ngv9zu2x7vb56bq.cyou
 0.0.0.0 p6w5tqi4.rhqjre576jfjl1.cyou
@@ -9885,6 +9906,7 @@
 0.0.0.0 packsitracks.com3419733.notifysrv.com
 0.0.0.0 pactioneastlin.com
 0.0.0.0 paganlycentiar.rest
+0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 paid.outbrain.com
 0.0.0.0 pakarurutbekam.goaserv.com
 0.0.0.0 paladini.goaserv.com
@@ -10022,8 +10044,10 @@
 0.0.0.0 pexels.com
 0.0.0.0 pfgutxljprkxq.website
 0.0.0.0 pfk76w8wt5fttrz9y.rest
+0.0.0.0 pgdt.ugdtimg.com
 0.0.0.0 pgfnciyodtbsm.store
 0.0.0.0 pghw.fapnow.xxx
+0.0.0.0 pglstatp-toutiao.com
 0.0.0.0 pgpacqrwlvosp.online
 0.0.0.0 ph-query-1.looksmart.com
 0.0.0.0 ph.53y58p9v68otrl.cfd
@@ -11746,6 +11770,7 @@
 0.0.0.0 scripts.eroticmv.com
 0.0.0.0 sdegwynml.bmaci.me
 0.0.0.0 sdg.fwtrck.com
+0.0.0.0 sdk-ab-config-cdn.yunxish.com
 0.0.0.0 sdk-demo.1rtb.net
 0.0.0.0 sdk-report.1rtb.com
 0.0.0.0 sdk.1rtb.net
@@ -11871,6 +11896,7 @@
 0.0.0.0 server7.notifysrv.com
 0.0.0.0 serveris.lnk.lt
 0.0.0.0 service.hotstar.com
+0.0.0.0 service.yunxish.com
 0.0.0.0 servicer.mgid.com
 0.0.0.0 serving.adopsify.com
 0.0.0.0 serving.alcancemg.com
@@ -11982,6 +12008,7 @@
 0.0.0.0 shortpixel.ai
 0.0.0.0 shottsjobsonharijan.cfd
 0.0.0.0 shovescushatsanglice.cyou
+0.0.0.0 show-api.yunxish.com
 0.0.0.0 shrewdywagesaflame.cfd
 0.0.0.0 shticksnorse.cfd
 0.0.0.0 shuckedremerge.cfd
@@ -13189,6 +13216,7 @@
 0.0.0.0 tlmsdioadia352.goasrv.com
 0.0.0.0 tlmxyprbziaip.site
 0.0.0.0 tlv.ui02.com
+0.0.0.0 tm.sigmob.cn
 0.0.0.0 tm55i5o43bfu4kl1ut6j.cfd
 0.0.0.0 tmansion.tbllad.com
 0.0.0.0 tmb.state.goaserv.com
@@ -13275,6 +13303,7 @@
 0.0.0.0 tp.2uncv38fn1lvnm.cyou
 0.0.0.0 tp.hit.stat24.com
 0.0.0.0 tpaletterecords.goaserv.com
+0.0.0.0 tpc.googlesyndication.com
 0.0.0.0 tpiwudolrna.in
 0.0.0.0 tpkrgoak.cyou
 0.0.0.0 tpx.tesseradigital.com
@@ -13501,6 +13530,7 @@
 0.0.0.0 tr.8zyw4o9hwxbm8v.cfd
 0.0.0.0 tr.letsgoporn.com
 0.0.0.0 tr.superporn.online
+0.0.0.0 tracelog-debug.yunxish.com
 0.0.0.0 tracemonitorusa.life
 0.0.0.0 track-campaing.club
 0.0.0.0 track.10bet.com
@@ -13812,6 +13842,7 @@
 0.0.0.0 upasiansex.com
 0.0.0.0 upbeatbut.com
 0.0.0.0 update-macosx.com
+0.0.0.0 update0.yunxish.com
 0.0.0.0 updateenow.com
 0.0.0.0 updatemobilee.com
 0.0.0.0 updatephone.club
@@ -13857,6 +13888,7 @@
 0.0.0.0 usfstpete.goaserv.com
 0.0.0.0 ushasfloosytrolls.cfd
 0.0.0.0 usinnc.goasrv.com
+0.0.0.0 usr-api.yunxish.com
 0.0.0.0 usrfiles.com
 0.0.0.0 ut7z5.m5imuxo841blm4oenkg1.cfd
 0.0.0.0 utlservice.com
@@ -14383,6 +14415,7 @@
 0.0.0.0 wfm1kkg.1q28pt1u1vlnn1qv7kvrnt55uliuk7.cyou
 0.0.0.0 wfvpdlyuqspjq.site
 0.0.0.0 wgno.com
+0.0.0.0 wgo.mmstat.com
 0.0.0.0 wgpartner.com
 0.0.0.0 wgu3bpzlzbvm.t6mjh7noi93992hc5q2uqq5p2b.cfd
 0.0.0.0 wgv.goaserv.com
@@ -16587,6 +16620,7 @@
 0.0.0.0 zn5k27612f97gjm.cfd
 0.0.0.0 zndresser.cyou
 0.0.0.0 zniwiarz.topagrar.pl
+0.0.0.0 znkfy9-skadsdk.appsflyersdk.com
 0.0.0.0 znthir9pjljnin2mzw.2ehvl111jccg2mg4824.cfd
 0.0.0.0 zo7eijbeo2k.2o7fn6gvj2c6l971mhx88okj8x5.cyou
 0.0.0.0 zoatjimiqcipg.website
