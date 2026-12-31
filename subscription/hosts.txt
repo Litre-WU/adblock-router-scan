@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16677
-# 更新: 2026-12-30 08:00 +08:00
+# 条目数: 16726
+# 更新: 2026-12-31 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 0.0.0.0 000c34b44b.1c3139f0ca.com
@@ -2502,6 +2502,7 @@
 0.0.0.0 ad.apl298.me
 0.0.0.0 ad.bitmedia.io
 0.0.0.0 ad.choicy.org
+0.0.0.0 ad.doubleclick.net
 0.0.0.0 ad.edugram.com
 0.0.0.0 ad.empressleak.biz
 0.0.0.0 ad.foxnetworks.com
@@ -2537,6 +2538,11 @@
 0.0.0.0 adamoads.com
 0.0.0.0 adamsads-static.midtc.com
 0.0.0.0 adamsads.midtc.com
+0.0.0.0 adashbc.ut.taobao.com
+0.0.0.0 adashx.m.taobao.com
+0.0.0.0 adashx.ut.amap.com
+0.0.0.0 adashx4yt.m.taobao.com
+0.0.0.0 adashxgc.ut.taobao.com
 0.0.0.0 adb.reallifecams.net
 0.0.0.0 adb.voyeur-house.org
 0.0.0.0 adbkacpmu.com
@@ -2717,12 +2723,15 @@
 0.0.0.0 advotionhot.com
 0.0.0.0 advserver.asiantb.com
 0.0.0.0 adwin.geenstijl.nl
+0.0.0.0 adx-api-cn.statisticslinks.com
 0.0.0.0 adx-bj.statisticslinks.com
 0.0.0.0 adx-cfg-u1.ubixioe.com
 0.0.0.0 adx-data-u1.ubixioe.com
 0.0.0.0 adx-strategy-api-cn.statisticslinks.com
 0.0.0.0 adx-tk-sz.statisticslinks.com
+0.0.0.0 adxbid.leadmoad.com
 0.0.0.0 adxfire.com
+0.0.0.0 adxserver.ad.cmvideo.cn
 0.0.0.0 adzblockersentinel.net
 0.0.0.0 adztech-console.reviveservers.com
 0.0.0.0 adztech-delivery.reviveservers.com
@@ -2900,6 +2909,7 @@
 0.0.0.0 api.metrike.com
 0.0.0.0 api.mintfunnel.co
 0.0.0.0 api.ngamgaixinh.art
+0.0.0.0 api.qd.alibaba.com
 0.0.0.0 api.revive-adserver.net
 0.0.0.0 api.rtnews.pro
 0.0.0.0 api.shinybirdwhispered.com
@@ -5321,6 +5331,7 @@
 0.0.0.0 diey.cbibie.site
 0.0.0.0 diggerscolarinhoarse.cfd
 0.0.0.0 digital.cic.goasrv.com
+0.0.0.0 dinamicx.alibabausercontent.com
 0.0.0.0 dingywearyfortress.com
 0.0.0.0 dinmontreoillobola.cyou
 0.0.0.0 direct-push.com
@@ -5334,9 +5345,13 @@
 0.0.0.0 disdainsneeze.com
 0.0.0.0 disdikjakarta.goasrv.com
 0.0.0.0 disney-xd.en.goasrv.com
+0.0.0.0 display-h5-sc.miguvideo.com
+0.0.0.0 display-h5-sc.miguvideo.com.wsglb0.com
+0.0.0.0 display-sc.miguvideo.com
 0.0.0.0 display.additionalmedia.com
 0.0.0.0 display.digitalclickstime.com
 0.0.0.0 display.lawbulletin.com
+0.0.0.0 display.miguvideo.com
 0.0.0.0 display.nativeads.com
 0.0.0.0 display.online-adnetwork.com
 0.0.0.0 display.pdn-1.com
@@ -5436,6 +5451,7 @@
 0.0.0.0 drwebmail.go-static.info
 0.0.0.0 ds.goasrv.com
 0.0.0.0 ds2br.go-static.info
+0.0.0.0 dsp-api-cn.statisticslinks.com
 0.0.0.0 dsp-api.xaprio.com
 0.0.0.0 dsp-east.nativeads.com
 0.0.0.0 dsp-eu.exe.bid
@@ -6903,15 +6919,21 @@
 0.0.0.0 gg12p4oo.4pxbxqzp98wmte.cfd
 0.0.0.0 gg5l7il.irxeb85h6ihvl2m.cyou
 0.0.0.0 ggadoffline.miguvideo.com
+0.0.0.0 ggc.miguvideo.com
+0.0.0.0 ggic01.miguvideo.com
 0.0.0.0 gginvasdk.miguvideo.com
+0.0.0.0 ggmk.miguvideo.com
 0.0.0.0 ggstaticcache.miguvideo.com
 0.0.0.0 ggu.rbtngqftrop3z72l8om.cyou
+0.0.0.0 ggv.miguvideo.com
+0.0.0.0 ggx01.miguvideo.com
 0.0.0.0 ggx04.miguvideo.com
 0.0.0.0 ggx05.miguvideo.com
 0.0.0.0 ggx06.miguvideo.com
 0.0.0.0 ggx07.miguvideo.com
 0.0.0.0 ggx08.miguvideo.com
 0.0.0.0 ggx09.miguvideo.com
+0.0.0.0 ggxwb.miguvideo.com
 0.0.0.0 ghaziesunfoxy.cfd
 0.0.0.0 ghmfl.3ov22hg4142w8tb77.cyou
 0.0.0.0 gi12ei6p.npmjlwi694tewi.cyou
@@ -8678,6 +8700,31 @@
 0.0.0.0 loc.nsfwadds.com
 0.0.0.0 loc.sexymilfspics.com
 0.0.0.0 loc.xtr2020.com
+0.0.0.0 local=/adsdk.richmob.cn/
+0.0.0.0 local=/adsmind.gdtimg.com/
+0.0.0.0 local=/api-fc.dutils.com/
+0.0.0.0 local=/api-fd.dutils.com/
+0.0.0.0 local=/apm-sdk.cmvideo.cn/
+0.0.0.0 local=/btrace.ysp.cctv.cn/
+0.0.0.0 local=/g-page-h1-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/g-page-h2-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/g-page-quic-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/ggc.cmvideo.cn/
+0.0.0.0 local=/ggic.cmvideo.cn/
+0.0.0.0 local=/ggx.cmvideo.cn/
+0.0.0.0 local=/imp.voiceads.cn/
+0.0.0.0 local=/k2-dy-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/k5-toutiao-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/l2-toutiao-quic-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+0.0.0.0 local=/m.mpl.dutils.com/
+0.0.0.0 local=/mssdk.volces.com/
+0.0.0.0 local=/mtrace.ysp.cctv.cn/
+0.0.0.0 local=/opendata.baidu.com/
+0.0.0.0 local=/px.ucweb.com/
+0.0.0.0 local=/sdkapi.richmob.cn/
+0.0.0.0 local=/tnc3-bjlgy.zijieapi.com/
+0.0.0.0 local=/v2.get.sogou.com/
+0.0.0.0 local=/ws-keyboard.shouji.sogou.com/
 0.0.0.0 localbitcoins.com
 0.0.0.0 localelover.com
 0.0.0.0 lochekurusalcyone.cfd
@@ -9401,6 +9448,7 @@
 0.0.0.0 na11.go-static.info
 0.0.0.0 na54.go-static.info
 0.0.0.0 na55.go-static.info
+0.0.0.0 na61-na62.wagbridge.alibaba.tanx.com.gds.alibabadns.com
 0.0.0.0 nabauxou.net
 0.0.0.0 nakedreel.com
 0.0.0.0 naminhatela.goasrv.com
@@ -12727,6 +12775,7 @@
 0.0.0.0 static1.andbeyond.media
 0.0.0.0 static1.viewdeos.com
 0.0.0.0 staticrtb.trackifyy.com
+0.0.0.0 statics.leadmoad.com
 0.0.0.0 staticz.hotpornfile.org
 0.0.0.0 station54k.brandnewapp.pro
 0.0.0.0 statistic.live.126.net
