@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16677
-# 更新: 2026-12-30 08:00 +08:00
+# 条目数: 16726
+# 更新: 2026-12-31 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 000c34b44b.1c3139f0ca.com
@@ -2502,6 +2502,7 @@ ad.360yield-basic.com
 ad.apl298.me
 ad.bitmedia.io
 ad.choicy.org
+ad.doubleclick.net
 ad.edugram.com
 ad.empressleak.biz
 ad.foxnetworks.com
@@ -2537,6 +2538,11 @@ ada8b397b6.f586988d17.com
 adamoads.com
 adamsads-static.midtc.com
 adamsads.midtc.com
+adashbc.ut.taobao.com
+adashx.m.taobao.com
+adashx.ut.amap.com
+adashx4yt.m.taobao.com
+adashxgc.ut.taobao.com
 adb.reallifecams.net
 adb.voyeur-house.org
 adbkacpmu.com
@@ -2717,12 +2723,15 @@ advmanager.techfun.pl
 advotionhot.com
 advserver.asiantb.com
 adwin.geenstijl.nl
+adx-api-cn.statisticslinks.com
 adx-bj.statisticslinks.com
 adx-cfg-u1.ubixioe.com
 adx-data-u1.ubixioe.com
 adx-strategy-api-cn.statisticslinks.com
 adx-tk-sz.statisticslinks.com
+adxbid.leadmoad.com
 adxfire.com
+adxserver.ad.cmvideo.cn
 adzblockersentinel.net
 adztech-console.reviveservers.com
 adztech-delivery.reviveservers.com
@@ -2900,6 +2909,7 @@ api.lhkmedia.in
 api.metrike.com
 api.mintfunnel.co
 api.ngamgaixinh.art
+api.qd.alibaba.com
 api.revive-adserver.net
 api.rtnews.pro
 api.shinybirdwhispered.com
@@ -5321,6 +5331,7 @@ diettedpeh.cyou
 diey.cbibie.site
 diggerscolarinhoarse.cfd
 digital.cic.goasrv.com
+dinamicx.alibabausercontent.com
 dingywearyfortress.com
 dinmontreoillobola.cyou
 direct-push.com
@@ -5334,9 +5345,13 @@ discousthraces.cyou
 disdainsneeze.com
 disdikjakarta.goasrv.com
 disney-xd.en.goasrv.com
+display-h5-sc.miguvideo.com
+display-h5-sc.miguvideo.com.wsglb0.com
+display-sc.miguvideo.com
 display.additionalmedia.com
 display.digitalclickstime.com
 display.lawbulletin.com
+display.miguvideo.com
 display.nativeads.com
 display.online-adnetwork.com
 display.pdn-1.com
@@ -5436,6 +5451,7 @@ drweb.goasrv.com
 drwebmail.go-static.info
 ds.goasrv.com
 ds2br.go-static.info
+dsp-api-cn.statisticslinks.com
 dsp-api.xaprio.com
 dsp-east.nativeads.com
 dsp-eu.exe.bid
@@ -6903,15 +6919,21 @@ gfny7e.v37cviyje9vwn37.cyou
 gg12p4oo.4pxbxqzp98wmte.cfd
 gg5l7il.irxeb85h6ihvl2m.cyou
 ggadoffline.miguvideo.com
+ggc.miguvideo.com
+ggic01.miguvideo.com
 gginvasdk.miguvideo.com
+ggmk.miguvideo.com
 ggstaticcache.miguvideo.com
 ggu.rbtngqftrop3z72l8om.cyou
+ggv.miguvideo.com
+ggx01.miguvideo.com
 ggx04.miguvideo.com
 ggx05.miguvideo.com
 ggx06.miguvideo.com
 ggx07.miguvideo.com
 ggx08.miguvideo.com
 ggx09.miguvideo.com
+ggxwb.miguvideo.com
 ghaziesunfoxy.cfd
 ghmfl.3ov22hg4142w8tb77.cyou
 gi12ei6p.npmjlwi694tewi.cyou
@@ -8678,6 +8700,31 @@ loc.hp250820.com
 loc.nsfwadds.com
 loc.sexymilfspics.com
 loc.xtr2020.com
+local=/adsdk.richmob.cn/
+local=/adsmind.gdtimg.com/
+local=/api-fc.dutils.com/
+local=/api-fd.dutils.com/
+local=/apm-sdk.cmvideo.cn/
+local=/btrace.ysp.cctv.cn/
+local=/g-page-h1-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/g-page-h2-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/g-page-quic-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/ggc.cmvideo.cn/
+local=/ggic.cmvideo.cn/
+local=/ggx.cmvideo.cn/
+local=/imp.voiceads.cn/
+local=/k2-dy-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/k5-toutiao-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/l2-toutiao-quic-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
+local=/m.mpl.dutils.com/
+local=/mssdk.volces.com/
+local=/mtrace.ysp.cctv.cn/
+local=/opendata.baidu.com/
+local=/px.ucweb.com/
+local=/sdkapi.richmob.cn/
+local=/tnc3-bjlgy.zijieapi.com/
+local=/v2.get.sogou.com/
+local=/ws-keyboard.shouji.sogou.com/
 localbitcoins.com
 localelover.com
 lochekurusalcyone.cfd
@@ -9401,6 +9448,7 @@ na.wpush.net
 na11.go-static.info
 na54.go-static.info
 na55.go-static.info
+na61-na62.wagbridge.alibaba.tanx.com.gds.alibabadns.com
 nabauxou.net
 nakedreel.com
 naminhatela.goasrv.com
@@ -12727,6 +12775,7 @@ static.zqwmedia.com
 static1.andbeyond.media
 static1.viewdeos.com
 staticrtb.trackifyy.com
+statics.leadmoad.com
 staticz.hotpornfile.org
 station54k.brandnewapp.pro
 statistic.live.126.net
