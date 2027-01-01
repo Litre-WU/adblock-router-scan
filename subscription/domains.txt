@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16726
-# 更新: 2026-12-31 08:00 +08:00
+# 条目数: 16742
+# 更新: 2027-01-01 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 000c34b44b.1c3139f0ca.com
@@ -3682,6 +3682,8 @@ bsa1.grandcoulee.com
 bsalehelp.goaserv.com
 bstatic.com
 bsxmuny.wp.pl
+bsync3-normal.zijieapi.com.queniuiq.com
+bsync3-normal.zijieapi.com.w.kunluncan.com
 bt.mt49opm1jnbvmogtw.cyou
 bt.murfcoin66v234gh8.cyou
 bt4.o7mtmyik4ucqefhq.cyou
@@ -3756,6 +3758,7 @@ bygda.go-static.info
 byluizaalfama.go-static.info
 byoeg.ck99n4uvwmi73uu.cyou
 byoung.goasrv.com
+bytereplay.zijieapi.com.bytedns1.com
 byvngx98ssphwzkrrtsjhnbyz5zss81dxygxvlqd05.com
 byvue.com
 byznys.goasrv.com
@@ -6772,6 +6775,9 @@ fz.qyihmrk7g81lqzr4.cyou
 fz.x6g5xvk3rvpwkwyx.cyou
 fz3.lxne5foxy7pyxim.cyou
 fzev75-rtbix.top
+g-page-h1-cloudcsp007.gslb.ygc007.cloudcsp.com
+g-page-h2-cloudcsp007.gslb.ygc007.cloudcsp.com
+g-page-quic-cloudcsp007.gslb.ygc007.cloudcsp.com
 g.ggoo8lgnve72qt73yxmew.cyou
 g.seksohub.com
 g16bppleh.ywkz83zbmecv7mqgl.cyou
@@ -6874,6 +6880,7 @@ gecelersuper.go-static.info
 gecko.me
 gecko.rrrelax.app
 gecko.withclarify.com
+gecko.zijieapi.com.queniusz.com
 gecouncil.goasrv.com
 geino63news.goasrv.com
 geinonews.goasrv.com
@@ -8237,6 +8244,7 @@ k.33p3v9fte86o99kl9gqf7wnb7eu3v85u.cfd
 k.j1ewk1l6obggtm125fqm1bo7qlm.cyou
 k15h3ogwkkl83.uzpxgfhwl3ejlegh1u4.cfd
 k1eei389elkn5vjhm8ln.rest
+k2-dy-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 k2e9u7.ukclugv21zero4vfwq6tz64wpue.cyou
 k2ke5u3yul673tbrb.57px99h5wi1g9gfm.cfd
 k2oez6.om7jm29izqk8wtfp2uzgiecxe2o.cyou
@@ -8246,6 +8254,7 @@ k3lu4jt5.y814vfu5uenqwo7cbjml71lcg.cyou
 k3on.com
 k4byy75y57mipgrkfn8pvfhq5nct.cfd
 k4jf249qq1.ynx1f66v5trpiumu1orcbcm.cyou
+k5-toutiao-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou
 k5ij14j54iqlpzr.olio4n1jxvcntcw867.cyou
 k5z3cp5wpm.h6h9yzcu9ftohe16vcbxcpw.cfd
@@ -8486,6 +8495,7 @@ l1h6k1g8tfq4gu.rest
 l1jvl.goaserv.com
 l1oeoguxy.fwq52gimb2cbp2r6uifzp46kpntltth.cyou
 l1v2m4fnuz8ce7955b72xb.16eq4pk9zxgzu4vojk.cyou
+l2-toutiao-quic-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 l6.6184ehzrirx6ph.cyou
 l6.y6zo8ygj7jebbt.cyou
 l7xk21bftn2imgt.rest
@@ -9113,6 +9123,7 @@ mckeesecon.goasrv.com
 mcoletmcadloh.online
 mcp.exoclick.com
 mcr5m226p1ykjb1nlfkgyf8mnl.cfd
+mcs.zijieapi.com.bytedns1.com
 mcunhdjfpolpa.website
 mcurrentlysea.info
 md-cfg-u1.ubixioe.com
@@ -9291,6 +9302,7 @@ molttenglobins.casa
 mon.toutiao.com
 mon.toutiaocloud.com
 mon.toutiaocloud.net
+mon.zijieapi.com.51296c5e.c.cdnhwc2.com
 moncoerbb.com
 moneey.christmas
 monetiza.co
@@ -9310,6 +9322,7 @@ mooragemisos.cyou
 moose.octo.app
 mopuscabin.qpon
 morchafazing.cfd
+mores.statisticslinks.com
 morseytv3.goaserv.com
 morthgarudadragoon.cfd
 mosapps.goaserv.com
@@ -9347,6 +9360,7 @@ mrwinkeysadultstories.goasrv.com
 ms5500.goasrv.com
 msk.go-static.info
 msoken.go-static.info
+mssdk.volces.com
 mt.avellinfo.sbs
 mt.ssai.peacocktv.com
 mtakodlari.goaserv.com
@@ -13271,6 +13285,7 @@ tmansion.tbllad.com
 tmb.state.goaserv.com
 tmsblssafbnxn.space
 tn.porngo.xxx
+tnc3-bjlgy.zijieapi.com
 tnkexchange.com
 tnportal.go-static.info
 tnsgzlbrotxir.store
@@ -14035,6 +14050,7 @@ vbnmsilenitmanby.info
 vbuy.goasrv.com
 vc.6wnybybh121q1jn9y3cfqb8ijym.cfd
 vcbyrg.w5hn2yxmyzq6woxw6b5mwww.cyou
+vcs.zijieapi.com.bytedns1.com
 vczvg.yjpuhv7e4hxmk83rnqh1jb84.cyou
 vd.7vid.net
 vda.goaserv.com
