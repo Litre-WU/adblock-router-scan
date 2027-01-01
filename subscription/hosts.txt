@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16726
-# 更新: 2026-12-31 08:00 +08:00
+# 条目数: 16742
+# 更新: 2027-01-01 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 0.0.0.0 000c34b44b.1c3139f0ca.com
@@ -3682,6 +3682,8 @@
 0.0.0.0 bsalehelp.goaserv.com
 0.0.0.0 bstatic.com
 0.0.0.0 bsxmuny.wp.pl
+0.0.0.0 bsync3-normal.zijieapi.com.queniuiq.com
+0.0.0.0 bsync3-normal.zijieapi.com.w.kunluncan.com
 0.0.0.0 bt.mt49opm1jnbvmogtw.cyou
 0.0.0.0 bt.murfcoin66v234gh8.cyou
 0.0.0.0 bt4.o7mtmyik4ucqefhq.cyou
@@ -3756,6 +3758,7 @@
 0.0.0.0 byluizaalfama.go-static.info
 0.0.0.0 byoeg.ck99n4uvwmi73uu.cyou
 0.0.0.0 byoung.goasrv.com
+0.0.0.0 bytereplay.zijieapi.com.bytedns1.com
 0.0.0.0 byvngx98ssphwzkrrtsjhnbyz5zss81dxygxvlqd05.com
 0.0.0.0 byvue.com
 0.0.0.0 byznys.goasrv.com
@@ -6772,6 +6775,9 @@
 0.0.0.0 fz.x6g5xvk3rvpwkwyx.cyou
 0.0.0.0 fz3.lxne5foxy7pyxim.cyou
 0.0.0.0 fzev75-rtbix.top
+0.0.0.0 g-page-h1-cloudcsp007.gslb.ygc007.cloudcsp.com
+0.0.0.0 g-page-h2-cloudcsp007.gslb.ygc007.cloudcsp.com
+0.0.0.0 g-page-quic-cloudcsp007.gslb.ygc007.cloudcsp.com
 0.0.0.0 g.ggoo8lgnve72qt73yxmew.cyou
 0.0.0.0 g.seksohub.com
 0.0.0.0 g16bppleh.ywkz83zbmecv7mqgl.cyou
@@ -6874,6 +6880,7 @@
 0.0.0.0 gecko.me
 0.0.0.0 gecko.rrrelax.app
 0.0.0.0 gecko.withclarify.com
+0.0.0.0 gecko.zijieapi.com.queniusz.com
 0.0.0.0 gecouncil.goasrv.com
 0.0.0.0 geino63news.goasrv.com
 0.0.0.0 geinonews.goasrv.com
@@ -8237,6 +8244,7 @@
 0.0.0.0 k.j1ewk1l6obggtm125fqm1bo7qlm.cyou
 0.0.0.0 k15h3ogwkkl83.uzpxgfhwl3ejlegh1u4.cfd
 0.0.0.0 k1eei389elkn5vjhm8ln.rest
+0.0.0.0 k2-dy-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 0.0.0.0 k2e9u7.ukclugv21zero4vfwq6tz64wpue.cyou
 0.0.0.0 k2ke5u3yul673tbrb.57px99h5wi1g9gfm.cfd
 0.0.0.0 k2oez6.om7jm29izqk8wtfp2uzgiecxe2o.cyou
@@ -8246,6 +8254,7 @@
 0.0.0.0 k3on.com
 0.0.0.0 k4byy75y57mipgrkfn8pvfhq5nct.cfd
 0.0.0.0 k4jf249qq1.ynx1f66v5trpiumu1orcbcm.cyou
+0.0.0.0 k5-toutiao-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 0.0.0.0 k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou
 0.0.0.0 k5ij14j54iqlpzr.olio4n1jxvcntcw867.cyou
 0.0.0.0 k5z3cp5wpm.h6h9yzcu9ftohe16vcbxcpw.cfd
@@ -8486,6 +8495,7 @@
 0.0.0.0 l1jvl.goaserv.com
 0.0.0.0 l1oeoguxy.fwq52gimb2cbp2r6uifzp46kpntltth.cyou
 0.0.0.0 l1v2m4fnuz8ce7955b72xb.16eq4pk9zxgzu4vojk.cyou
+0.0.0.0 l2-toutiao-quic-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com
 0.0.0.0 l6.6184ehzrirx6ph.cyou
 0.0.0.0 l6.y6zo8ygj7jebbt.cyou
 0.0.0.0 l7xk21bftn2imgt.rest
@@ -9113,6 +9123,7 @@
 0.0.0.0 mcoletmcadloh.online
 0.0.0.0 mcp.exoclick.com
 0.0.0.0 mcr5m226p1ykjb1nlfkgyf8mnl.cfd
+0.0.0.0 mcs.zijieapi.com.bytedns1.com
 0.0.0.0 mcunhdjfpolpa.website
 0.0.0.0 mcurrentlysea.info
 0.0.0.0 md-cfg-u1.ubixioe.com
@@ -9291,6 +9302,7 @@
 0.0.0.0 mon.toutiao.com
 0.0.0.0 mon.toutiaocloud.com
 0.0.0.0 mon.toutiaocloud.net
+0.0.0.0 mon.zijieapi.com.51296c5e.c.cdnhwc2.com
 0.0.0.0 moncoerbb.com
 0.0.0.0 moneey.christmas
 0.0.0.0 monetiza.co
@@ -9310,6 +9322,7 @@
 0.0.0.0 moose.octo.app
 0.0.0.0 mopuscabin.qpon
 0.0.0.0 morchafazing.cfd
+0.0.0.0 mores.statisticslinks.com
 0.0.0.0 morseytv3.goaserv.com
 0.0.0.0 morthgarudadragoon.cfd
 0.0.0.0 mosapps.goaserv.com
@@ -9347,6 +9360,7 @@
 0.0.0.0 ms5500.goasrv.com
 0.0.0.0 msk.go-static.info
 0.0.0.0 msoken.go-static.info
+0.0.0.0 mssdk.volces.com
 0.0.0.0 mt.avellinfo.sbs
 0.0.0.0 mt.ssai.peacocktv.com
 0.0.0.0 mtakodlari.goaserv.com
@@ -13271,6 +13285,7 @@
 0.0.0.0 tmb.state.goaserv.com
 0.0.0.0 tmsblssafbnxn.space
 0.0.0.0 tn.porngo.xxx
+0.0.0.0 tnc3-bjlgy.zijieapi.com
 0.0.0.0 tnkexchange.com
 0.0.0.0 tnportal.go-static.info
 0.0.0.0 tnsgzlbrotxir.store
@@ -14035,6 +14050,7 @@
 0.0.0.0 vbuy.goasrv.com
 0.0.0.0 vc.6wnybybh121q1jn9y3cfqb8ijym.cfd
 0.0.0.0 vcbyrg.w5hn2yxmyzq6woxw6b5mwww.cyou
+0.0.0.0 vcs.zijieapi.com.bytedns1.com
 0.0.0.0 vczvg.yjpuhv7e4hxmk83rnqh1jb84.cyou
 0.0.0.0 vd.7vid.net
 0.0.0.0 vda.goaserv.com
