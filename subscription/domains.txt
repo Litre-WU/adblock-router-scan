@@ -1,6 +1,6 @@
 # 路由器广告域名订阅源
-# 条目数: 16742
-# 更新: 2027-01-01 08:00 +08:00
+# 条目数: 16751
+# 更新: 2027-01-02 08:00 +08:00
 # 来源: https://github.com/Litre-WU/adblock-router-scan
 # 说明: 覆盖番茄小说/高德/萤石/央视频/咪咕/酷安/抖音短剧等 App 的广告域名
 000c34b44b.1c3139f0ca.com
@@ -2486,6 +2486,7 @@ achiotetyphia.cyou
 aclinicmangyan.cyou
 acolousjustify.rest
 acquaintjokinglyscoring.com
+acs.fcbox.com
 acs.m.taobao.com
 actinondistent.cyou
 aculturerpa.info
@@ -2673,10 +2674,14 @@ ads.viralize.tv
 ads.wetpussy.sexy
 ads.worldofshowjumping.com
 ads.xtra.ca
+ads3-normal-lf.zijieapi.com
+ads3-normal.zijieapi.com
+ads5-normal-hl.zijieapi.com
 ads5-normal.zijieapi.com
 adsbid.leadmoad.com
 adsbreak.com
 adsbuyclick.com
+adsdk.richmob.cn
 adsenseguard.com
 adserv1.mannixmarketing.com
 adserve.adradar.io
@@ -2696,6 +2701,7 @@ adserwer.xwords.pl
 adsfirm.com
 adskpak.com
 adslop.com
+adsmind.gdtimg.com
 adsmind.ugdtimg.com
 adsmodern.com
 adsplex.com
@@ -2886,6 +2892,8 @@ api-access.pangolin-sdk-toutiao-b.com
 api-access.pangolin-sdk-toutiao.com
 api-access.pangolin-sdk-toutiao1.com
 api-ao.adison.co
+api-fc.dutils.com
+api-fd.dutils.com
 api-feed.com
 api.140proof.com
 api.ad.logic-prod.viasat.io
@@ -2924,6 +2932,7 @@ api.tinypass.com
 api.trafficfactory.com
 api.valuemedia-ltd.com
 api.vrumeads.com
+api.yidianlingyi.cn
 api.yunxish.com
 api1.golink.cc
 api2.tbepc.com
@@ -2931,6 +2940,7 @@ apiads.gg.pl
 apifox.it.com
 apionloadmedia.com
 apkxkrkoqtsmt.website
+apm-sdk.cmvideo.cn
 app.189tutors.com
 app.mirozen.com
 app.noviclick.com
@@ -3690,6 +3700,7 @@ bt4.o7mtmyik4ucqefhq.cyou
 bt9.o6q6w648xbzllw9e.cyou
 btjqclzkvudyr.space
 btpnav.com
+btrace.ysp.cctv.cn
 btz.4wank.com
 bu48ms35.goasrv.com
 bu9.26qqrwuxr7zjz1k9.cyou
@@ -5664,6 +5675,7 @@ edge.ads.twitch.tv
 edge.atmtd.com
 edge.xtriks.com
 edgeadserver-delivery.reviveservers.com
+edms.fcbox.com
 educa.goaserv.com
 educa.tonala.goasrv.com
 educacion-ou.webs.goaserv.com
@@ -6926,13 +6938,16 @@ gfny7e.v37cviyje9vwn37.cyou
 gg12p4oo.4pxbxqzp98wmte.cfd
 gg5l7il.irxeb85h6ihvl2m.cyou
 ggadoffline.miguvideo.com
+ggc.cmvideo.cn
 ggc.miguvideo.com
+ggic.cmvideo.cn
 ggic01.miguvideo.com
 gginvasdk.miguvideo.com
 ggmk.miguvideo.com
 ggstaticcache.miguvideo.com
 ggu.rbtngqftrop3z72l8om.cyou
 ggv.miguvideo.com
+ggx.cmvideo.cn
 ggx01.miguvideo.com
 ggx04.miguvideo.com
 ggx05.miguvideo.com
@@ -7819,6 +7834,7 @@ ilythiir.go-static.info
 image.cdend.com
 image.uczzd.cn
 image.webtoon168.com
+image.yidianlingyi.cn
 images.addurance.com
 images.cavalier-romand.ch
 images.cricketworld.com
@@ -7862,6 +7878,7 @@ imobileporn.com
 imoznjl9k3n1i2ipyum85q7.rest
 imp-adedge.i-mobile.co.jp
 imp.accesstra.de
+imp.voiceads.cn
 impala.kenleyar.ai
 impala.vnv.nl
 impassableretainerexplained.com
@@ -8710,31 +8727,6 @@ loc.hp250820.com
 loc.nsfwadds.com
 loc.sexymilfspics.com
 loc.xtr2020.com
-local=/adsdk.richmob.cn/
-local=/adsmind.gdtimg.com/
-local=/api-fc.dutils.com/
-local=/api-fd.dutils.com/
-local=/apm-sdk.cmvideo.cn/
-local=/btrace.ysp.cctv.cn/
-local=/g-page-h1-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/g-page-h2-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/g-page-quic-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/ggc.cmvideo.cn/
-local=/ggic.cmvideo.cn/
-local=/ggx.cmvideo.cn/
-local=/imp.voiceads.cn/
-local=/k2-dy-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/k5-toutiao-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/l2-toutiao-quic-ipv6-ml-cloudcsp007.gslb.ygc007.cloudcsp.com/
-local=/m.mpl.dutils.com/
-local=/mssdk.volces.com/
-local=/mtrace.ysp.cctv.cn/
-local=/opendata.baidu.com/
-local=/px.ucweb.com/
-local=/sdkapi.richmob.cn/
-local=/tnc3-bjlgy.zijieapi.com/
-local=/v2.get.sogou.com/
-local=/ws-keyboard.shouji.sogou.com/
 localbitcoins.com
 localelover.com
 lochekurusalcyone.cfd
@@ -9006,6 +8998,7 @@ m.hue11.com
 m.investir.go-static.info
 m.jagbani.go-static.info
 m.kireibox.xyz
+m.mpl.dutils.com
 m.optidigital.com
 m.paladini.go-static.info
 m.podroze.go-static.info
@@ -9366,6 +9359,7 @@ mt.ssai.peacocktv.com
 mtakodlari.goaserv.com
 mtbvmwgp3xern3j4.rest
 mtowxcwnvhrnr.store
+mtrace.ysp.cctv.cn
 mtsu.go-static.info
 mtt1uj.nq95ihw6l9bwzuy.cfd
 mtur.goasrv.com
@@ -9824,8 +9818,10 @@ opass.goaserv.com
 ope.jb7jn7p8icg9njfw33zu81rzl2wpj6pbl.cfd
 open-withlsdebat.org
 open.e.kuaishou.com
+openacs.m.taobao.com
 openadserving.com
 openalternative.co
+opendata.baidu.com
 openlyscuftviti.cyou
 openmeck.click
 openrtb.tds.bid
@@ -9989,6 +9985,7 @@ panel.bcnmonetize.com
 panel.notifysrv.com
 panelghostscontractor.com
 panfultopplyunfool.cyou
+pangolin-dsp-toutiao.com
 panstwowpanstwie.go-static.info
 panther.codyhatfield.me
 panther.familytools.app
@@ -10489,6 +10486,7 @@ pwkc.qk2fqqtx7p3r7nl.cfd
 pwtreetampicuris.cyou
 px.8yfpe8h8ym534jk7g8.cyou
 px.f89mnmlqrkpj3uk82v.cfd
+px.ucweb.com
 px9.nuderedtube.com
 pxk7je.nrpzhgjuxccy8z.cfd
 python.casuallyprivate.com
@@ -11837,6 +11835,7 @@ sdk-demo.1rtb.net
 sdk-report.1rtb.com
 sdk.1rtb.net
 sdk.e.qq.com
+sdkapi.richmob.cn
 sdnstatistic.com
 sdr.ifuckedyourgf.com
 sds.goaserv.com
@@ -13996,8 +13995,11 @@ v1.go-static.info
 v1.sellbuy.click
 v1.statelinear.com
 v1.tbllzon.com
+v13-hm-ad.qznovelvod.com
+v13-hm-ad.qznovelvod.com.a.bdydns.com
 v1yt91ogqjgwxffj.g7ow7zvyqzvmufkve4.cfd
 v2.brandnewapp.pro
+v2.get.sogou.com
 v2.goaserv.com
 v250.goaserv.com
 v2z.kpjpu8m6p9bj685b7ijlewh7bb4o4q2v.cfd
@@ -14006,13 +14008,18 @@ v3n3.goot2kvjzb9ej3hegytk53qouhmtbjt.cfd
 v48lg7pj9bt4c5kknjz6p9kyqp4.rest
 v4w6xvx8eh5elzgi3.rest
 v4zrn.ztcpeelqlprfbowg1ii1rmb68wefry.cfd
+v5-hm-ad.qznovelvod.com
+v5-hm-ad.qznovelvod.com.volcgslb.com
 v57ujb9puiy3mcg7y48etyk9c.rest
 v5mtuln578i8c2lir91754i77z.cfd
+v6-hm-ad.qznovelvod.com
 v6rxv5coo5.com
 v6u93gblzhwkjc.jyz2kzz8otz9w381o215iv.cfd
 v6xoubbuu18r6p2xj88.85qzom7qel7uv5c6h.cyou
 v83766654.goasrv.com
 v8tzeu2ocv8wpl9kv11x.rest
+v95-aw-hm-ad.qznovelvod.com
+v95-aw-hm-ad.qznovelvod.com.ctlcdn.cn
 v9565z.c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd
 v96h34w.lo417jfyll1kr32enmppbolh7egj4.cyou
 v9k8cqwo86jq.r58wpz94qxgegevg9o2cm6gi.cfd
@@ -14653,6 +14660,7 @@ wriestunvote.com
 wrmcfyzl.com
 wroxhambarns.go-static.info
 wrsdhtrdooilq.site
+ws-keyboard.shouji.sogou.com
 ws133.goasrv.com
 ws19.goasrv.com
 ws94.goasrv.com
@@ -14846,6 +14854,7 @@ www.notifysrv.com
 www.omarrare.goaserv.com
 www.online-adnetwork.com
 www.ovc.goasrv.com
+www.pangolin-dsp-toutiao.com
 www.panoramy360.go-static.info
 www.phlcontracts.goasrv.com
 www.phuket.go-static.info
